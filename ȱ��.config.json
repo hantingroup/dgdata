@@ -1,0 +1,15 @@
+{
+  "info":{
+    "词典名称":"缺词",
+    "来源":"大家",
+    "q":1,
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0],
+  "citiao":[0],
+  "mohu":0,
+  "fancha":0,
+  "paiming":0
+}
