@@ -1,0 +1,15 @@
+{
+  "info":{
+    "词典名称":"天拆",
+    "来源":"宋天",
+    "q":[2195980494],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":["Unicode",0,"拆分"],
+  "citiao":[0,"词典名称","Unicode","拆分"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0
+}
