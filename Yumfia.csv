@@ -4,11 +4,11 @@ meunako,めうなこ,,可爱的立方体,cute cube,,,,,
 yeper,え͐ぱ͐,n,八面体,octahedron,,,,,
 shemi,しぇみ,n,花,flower,,,,mi,
 soche,そちぇ,n,草,grass,,,,,
-yaha,やは,n,蓝色,blue,,,,ha,
+yaha,やは,n,蓝色,blue,,,,ha,あお
 seper,せぱ͐,n,四面体,tetrahedron,,,,,
 shi,し,n,树叶,leaf,,,,shi,
 shitsum,しつㇺ,专,叶纺,,,,,,
-hem,へㇺ,v,讨厌,dislike,,,,,
+hem,へㇺ,v,讨厌,dislike,,,,hem,嫌い
 hemo,へも,adj,讨厌的,disliked,,,,,
 sim,し͐ㇺ,v,喜欢,like,,,,sim,好き
 ame,あめ,n,妹妹,,,,,,
@@ -17,7 +17,7 @@ hawe,はゑ,n,天空,sky,,,,hae,そら
 yumu,ゆむ,n,梦,dream,ゆめ,,,yum,夢
 halamom,はらもㇺ,地名,神望,,,,,,
 Delupa,でるぱ,地名,,,,Yumfia国的首都,,,
-Mana,まな,人名,茉凪,,,,,,
+Mana,まな,人名,,,ma-na热情的.温柔的-女名后缀,oc主人公的名字,,,茉凪
 Kosame,こさめ,人名,小雨,,,,,,
 Hanada,はなだ,人名,花田,,,,,,
 gurlilu,ぐʓりる,专,水铃,,,,,,
@@ -163,7 +163,7 @@ far,わ°ʓ,v,读,read,,,,far,
 phar,ふぁʓ,v,唱歌,sing,,,,phar,
 lefus,れう°ㇲ,v,跳舞,dance,,,,lef,
 sernas,さ͐なㇲ,v,制作,make,,,,sern,
-azi,あじ͐,n,红色,red,,,,az,
+azi,あじ͐,n,红色,red,,,,az,あか
 soaz,そあㇲ゙,n,橙色,orange,,,,swaz,
 sowi,そゐ,n,黄色,yellow,,,,so,
 delu,でる,n,绿色,green,,,,de,
@@ -177,9 +177,9 @@ kyushtemuhaseh,きゅၬてむはせʊ,v,因为用竹子制作的八面体的月
 nukujkujtetefias,ぬくၬﾞくၬﾞててゐ°あㇲ,v,把Yumfia语的元音结尾的231个音节排列成三角形，然后用四面体八面体堆积法排列成八面体，然后用立方体堆积法排列成八面体,,,,非正式词汇，妹士式造词,,
 susulilutsum,すすりるつㇺ,v,把21个水铃文字排列成三角形，把10个叶纺文字排列成三角形然后排列成四面体,,,,非正式词汇，妹士式造词,,
 nerlpekipilaf,な͐ʓぺきぴらぅ°,v,在菱形十二面体的星形化多面体的面上写平假名,,,,非正式词汇，妹士式造词,,
-hime,ひめ,n,春天,spring,,,,myeh,
-semi,せみ,n,夏天,summer,,,,syam,
-chinu,ちぬ,n,秋天,autumn,,,,chun,
+hime,ひめ,n,春天,spring,,,,myeh,春
+semi,せみ,n,夏天,summer,,,,syam,夏
+chinu,ちぬ,n,秋天,autumn,,,,chun,秋
 wa,わ,n,上,"above,upside",,,,wa,
 taji,たじ,n,左,left,,,,taj,
 nabo,なぼ,n,右,right,,,,nab,
@@ -189,14 +189,14 @@ muku,むく,n,"未来,后（时间）","later,future",,,,muk,
 uku,うく,n,"过去,前（时间）","before,past",,,,uku,
 hasu,はす,n,时间,time,,,,has,
 ojihalo,おじはろ,n,空间,space,,,,jah,
-abo,あぼ,n,东,east,,,,abo,
+abo,あぼ,n,东,east,,,,abo,ひがし
 pete,ぺて,n,西,west,,,,pyet,
 wona,をな,n,南,south,,,,wo,
 kili,きり,n,北,north,,,,lik,
 shime,しめ,n,季节,season,,,,shem,
 phuwer,ふわ͐,n,白色,white,,,,phu,
 phuazu,ふあず,n,粉色,pink,phu-azu白-红,,,phaz,
-phuli,ふり,n,冬天,winter,,,,liph,
+phuli,ふり,n,冬天,winter,,,,liph,冬
 phumo,ふも,n,云,cloud,雲(くも),,,phom,
 sho,しょ,aux,吗,,,,,,
 ne,ね,aux,(只是助词)...ね!,,,,,,
@@ -256,3 +256,10 @@ Hasuleyu,はすれゆ,地名,时海,,,Yumfia国第二大城市,,,
 Yumfia,ゆㇺゐ°あ,地名,,,,Halader地区的岛国，Mana的故乡,,,
 Muhamohsili,むはもʊし͐り,地名,月思川,,,Yumfia国最有名的河,,,
 Someha Halumi,そめは はるみ,人名,初蓝Harumi,,,Yumfia语作者,,,
+aem,あえㇺ,v,爱,love,爱,,,em,愛する
+uzu,うず,n,之间,,,,,u,あいだ
+yahao,やはお,adj,蓝色的,blue,,,,ha,青い
+azio,あじ͐お,adj,红色的,red,,,,az,赤い
+yayu,やゆ,n,,,,,,iyu,明かり、闇の中で光ること
+heerm,へあ͐ㇺ,v,,,,,,herm,飽きる
+hah,はʊ,v,开,open,,,,hah,開く
