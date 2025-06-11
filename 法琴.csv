@@ -5654,8 +5654,7 @@ Järndrt,,,,,Järndrt,,n,,,,(国际历法的)世纪
 Järnþjarka,,,,,Järnþjarka,铁儡,n,,,,铁傀儡
 Järnþjarxklapsägt,,,,,Järnþjarxklapsägt,铁儡之形礻之蛋卩,n,,,,铁傀儡刷怪蛋
 Järnkrúk,,,,,Järnkrúk,铁盆,n,,,,炼药锅
-Jamerol,,,,,Jamerol,,n,,,,把汽油浇到玛卡龙上混合着十几种精神药物一口吃掉的感觉
-Jamerol2,,,,,Jamerol,やめろ,n,,,,把汽油浇到马卡龙上混合十几种精神药物一口吃掉的感觉
+Jamerol,,,,,Jamerol,やめろ,n,,,,把汽油浇到马卡龙上混合十几种精神药物一口吃掉的感觉
 Java,,,,,Java,,n,,,,伤害药水
 Jana,,,H,,Jana,椰奶,n,,,,椰奶
 Jaþrieh,,,,,Jaþrieh,,n,,,,边缘，郊外，外围地区
@@ -7791,7 +7790,7 @@ limböy,,,,,limböy,,"s,hn",,,,林北，老子，我
 þé,,,,thie,þé,士丨,"s,hn",,,"you, thee",你(单数，一般用于宾格)
 þé2,,,,,þé,,"s,hn",,,,妳/你(宾格，用于性格为E的)
 hän,,,,,hän,佗,"s,hn",,,,他(半雄性)
-han2,,,,han,han,他,"s,hn",,,he (nominative case),他(主格)
+han2,,,,han,han,他,"s,hn",,,he (nominative case),他(主格，一般用于指死尸或强调雄性)
 han3,,,,,han,他,"s,hn",,,he,他(阳性代词主格)
 hån,,,,,hån,亻她,"s,hn",,,"she or he (for human, often subjective case, epicene)",亻她(通性代词主格)
 hån2,,,,haan,hån,亻她,"s,hn",,,"she or he (often subjective case, epicene)",他或她(主格，不清楚性别时使用)
@@ -8233,7 +8232,6 @@ Kóschegris,,,,,,,,,,,自相矛盾
 Markjonan,,,,,,,,,,,用艾滋病用过的刀自残
 然,,,,,,,,,,,
 tjåna,,,,,,三な,,,,,三
-Apstöyjalscelt,,,,,,아ꥲힽퟜ엝,,,,,在试图改变语序避免分割歧义时目睹屋顶上被雨水冲掉的瓦片被像素化就把车底下撒娇的细菌碎尸万段磨成妨碍咱的渣渣导致一大堆车库被犹太人侵略而爆装备散落在地的拿铁被从天而降的可乐化学反应产生的石灰岩颗粒
 skanst,,,,,,,,,,,
 fåstvecht,,,,,,,,,,,尾部音增生
 priscinak,,,,,,,,,,,天花板已经塌陷的废墟
@@ -8367,3 +8365,8 @@ Kruntzel,,,,,,㘲,,,,,坚硬的成人用品
 smart,,,,,,ᄱᅡᆴ,,,,,聪明到沉鱼落雁闭月羞花连天地万物都为之娇羞的
 palt,,,,,,팙,,,,,聪明到计算机系统代码都崩溃的
 häls,,,,,,濑,,,,,(溪流在岩石等地形里)冲出狭窄水道
+Hrenkey,,,,,,净键,,,,Just intonation,纯律
+Melnkey,,,,,,间键,,,,equal temperament,平均律
+Kjökbrincharn,,,,,,炊燃棺,,,,,正在炖煮积雪的燃烧的棺材
+cienarlon,,,,,,惬抽奣,,,,,把希格斯波色子放进一锅婚外恋里加入一串氢氧化冤案来煮夸克胶子汤
+Weinberxtanþ,,,,,,酒梅の齿,,,,,葡萄牙

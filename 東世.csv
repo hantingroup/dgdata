@@ -78,7 +78,7 @@
 2. confrontation","
 1. 대국, 바둑을 두다
 2. 대립",,
-國際正韻,gэkdzɘi–jɑ̴ŋᴜn,,合成、固有 n.,国际音标（IPA）,国際音声記号,International Phonetic Alphabet（IPA）,국제 음성 기호,軒主御製記述音圖。音讀字鑑異乎國際正韻，與文字不相流通。惜哉學語者有所欲言而終不得伸其情多矣！予為此憫然，修此記述音圖。欲使人々易習便於日用耳。,"記述音與IPA間呼應
+國際正韻,gэkdzəi–jɑ̴ŋᴜn,,合成、固有 n.,国际音标（IPA）,国際音声記号,International Phonetic Alphabet（IPA）,국제 음성 기호,軒主御製記述音圖。音讀字鑑異乎國際正韻，與文字不相流通。惜哉學語者有所欲言而終不得伸其情多矣！予為此憫然，修此記述音圖。欲使人々易習便於日用耳。,"記述音與肄派（IPA）間呼應
 ·單母音
 a（ɑ）
 ɑ̴（æ）
@@ -116,40 +116,52 @@ u（u）
 ·諸子音
 b（p）
 p（pʰ）
+ᵽ（bʱ）
 ƀ（b）
 m（m）
 bh（f）
 ph（fʰ）
+ᵽh（vʱ）
 ƀh（v）
 d（t）
 t（tʰ）
+ŧ（dʱ）
 đ（d）
 n（n）
 dr（ʈ）
 tr（ʈʰ）
+ŧr（ɖʱ）
 đr（ɖ）
 η（ɳ）
 dz（ts）
 ts（tsʰ）
+tƨ（dzʱ）
 dƶ（dz）
 s（s）
+ƨ（zʱ）
 z（z）
 jr（tʂ）
 cr（tʂʰ）
+c̴r（dʐʱ）
 ɉr（dʐ）
 sr（ʂ）
+ƨr（ʐʱ）
 zr（ʐ）
 j（tɕ）
 ch（tɕʰ）
+c̴h（dʑʱ）
 ɉ（dʑ）
 sh（ɕ）
-ʒ（ʑ）
+ƨh（ʑʱ）
+ȷ（ʑ）
 g（k）
 k（kʰ）
+ʞ（gʱ）
 ǥ（ɡ）
 ŋ（ŋ）
 h（x）
-ħ（ɣ）
+ɧ（ʁ）
+ɦ（ɣ）
 q（ʔ）
 w（wu）
 ɥ（wi）
@@ -157,7 +169,13 @@ w（wu）
 y（j）
 ɥ̵（ɥ）
 l（l）
-n̶（ɲ）"
+n̶（ɲ）
+·極拓音
+i̴（i:）
+ɪ̴（ɨ:）
+ᴜ̴（ʷɨ:）
+u̴（u:）
+ą（ɑ:）"
 滅蠱,mɘtgo,,單語 n. v.,缉毒、禁毒,麻薬撲滅,counternarcotics,마약 단속,,
 滅茶,mɘđđrɑ̴,關西之訛變,單語 adv.,"
 1. 不合情理，胡闹，荒谬，杂乱无章 
@@ -174,41 +192,52 @@ https://kdocs.cn/l/cqO3KP8lWoqL?f=301
 [文件]東世溯源（輕裝）.xlsx
 可复制链接到WPS Office中打开文档"
 徙柬,sɘgɜn,,單語 adj.,申请臆想症已经有很长时间的,臆病を申請してから随分時間が経ったこと,have been applying for delusions for a long time,억측증을 신청한 지 오래다.,欲申臆病久經者,
-切韻白擬成型正則,"切韻白擬重製成型（R5）
+切韻白擬成型正則,"切韻白擬重製成型（R6）
 記述音
 幫 b
 滂 p
-並 ƀ
+首並 ᵽ
+末並 ƀ
 明 m
 端 d
 透 t
-定 đ
+首定 ŧ
+末定 đ
 泥 n
 知 dr
 徹 tr
-澄 đr
+首澄 ŧr
+末澄 đr
 孃 η
 精 dz
 清 ts
-從 dƶ
+首從 tƨ
+末從 dƶ
 心 s
-邪 z
+首邪 ƨ
+末邪 z
 莊 jr
 初 cr
-崇 ɉr
+首崇 c̴r
+末崇 ɉr
 生 sr
-俟 zr
+首俟 ƨr
+末俟 zr
 章 j
 昌 ch
-常 ɉ
+首常 c̴h
+末常 ɉ
 書 sh
-船 ʒ
+首船 ƨh
+末船 ʒ
 見 g
 溪 k
-群 ǥ
+首群 ʞ
+末群 ǥ
 疑 ŋ
 曉 h
-匣 ħ
+首匣 ɧ
+末匣 ɦ
 影 q
 云 w
 以 y
@@ -265,7 +294,7 @@ https://kdocs.cn/l/cqO3KP8lWoqL?f=301
 真B合 ᴜn
 諄 yɥn
 諄A ɥn
-臻 rɪn
+臻 rin
 欣 ɪn
 文 un
 元開 ɔn
@@ -333,140 +362,6 @@ https://kdocs.cn/l/cqO3KP8lWoqL?f=301
 咸 ɜm
 銜 α̴m
 嚴 ɔm
-凡 ɒm
-
-
-東（dσŋ）downg
-屋（σk）owk
-冬（doŋ）dong
-沃（ok）ok
-鍾（jɯŋ）juong
-燭（jɯk）juok
-江（gɔŋ）goang
-覺（gɔk）goak
-支（je）je
-脂（ji）jy
-之（jɪ）ji
-微（mui）muy
-魚（ŋɔ）ghieo
-虞（ŋɯ）ghuo
-模（mo）mo
-齊（dƶei）dzzei
-祭（dzɘi）dzyei
-泰（tai）tai
-佳（gɜ）gea
-卦（gɞ）gwea
-皆（gɜi）geai
-怪（gɞi）gweai
-夬（gɶi）gwaei
-灰（hэi）hweoi
-咍（həi）heoi
-廢（bhəi）bueoi
-真（jin）jyn
-質（jit）jyt
-諄（jɥn）jwyn
-術（ʒɥt）dhwyt
-臻（jrɪn）jrin
-櫛（jrɪt）jrit
-文（mun）mun
-物（mut）mut
-欣（hɪn）hin
-迄（hɪt）hit
-元（ŋɒn）ghueon
-月（ŋɒt）ghueot
-魂（ħэn）khweon
-沒（mэt）mweot
-痕（ħən）kheon
-麧（ħət）kheot
-寒（ħan）khan
-曷（ħat）khat
-桓（ħʌn）khwan
-末（mʌt）mwat
-刪（srɑ̴n）sraen
-鎋（ħɑ̴t）khaet
-山（srɜn）srean
-黠（ħɜt）kheat
-先（sen）sen
-屑（set）set
-仙（sɘn）syen
-薛（sɘt）syet
-蕭（seu）seu
-宵（sɘu）syeu
-餚（ħɑ̴u）khaeu
-豪（ħau）khau
-歌（ga）ga
-戈（gʌ）gwa
-麻（mɑ̴）mae
-花（hɶ）hwae
-陽（yaŋ）yang
-藥（yak）yak
-唐（đaŋ）ddang
-鐸（đak）ddak
-庚（gɑ̴ŋ）gaeng
-陌（mɑ̴k）maek
-耕（gɜŋ）geang
-麥（mɜk）meak
-清（tsɑ̶ŋ）tsyaeng
-昔（sɑ̶k）syaek
-青（tseŋ）tseng
-迥（ħøŋ）khweng
-錫（sek）sek
-蒸（jɪŋ）jing
-職（jɪk）jik
-登（dəŋ）deong
-德（dək）deok
-尤（u）wu
-侯（ħσ）khow
-幽（ʉ）yu
-侵（tsim）tsym
-緝（dƶip）dzzyp
-覃（đəm）ddeom
-合（ħəp）kheop
-談（đam）ddam
-盍（ħap）khap
-鹽（yem）yem
-葉（yep）yep
-添（tem）tem
-怗（tep）tep
-咸（ħɜm）kheam
-洽（ħɜp）kheap
-銜（ħɑ̴m）khaem
-狎（ħɑ̴p）khaep
-嚴（ŋɔm）ghieom
-業（ŋɔp）ghieop
-凡（ƀhəm）bbueom
-乏（ƀhəp）bbueop
-
-
-ɘ＝ye
-
-ɑ̶＝yae
-ɶ＝wae
-ɞ＝wea
-э＝weo
-ø＝we
-ɑ̴＝ae
-ɜ＝ea
-ɥ＝wy
-œ＝wye
-ᴔ＝wyae
-
-ʌ＝wa
-ᴀ＝ua
-ə＝eo
-ɔ＝oa
-σ＝ow
-ɒ＝yo
-ɯ＝uo
-ʉ＝yu
-
-ɰ＝iy
-（ɪ＝i）
-（ɐ＝ia）
-（ɵ＝ie）
-（ᵻ＝ir）
-（ᵾ＝irae）
-（ᴜ＝wr）
-（ᴔ̶＝wrae）",,,,,,,,
+凡 ɒm",,,,,,,,
 邦用日蕃,bɔŋɥ̵oŋ–n̶itbhən,,合成 n.,GDP增长,GDP伸び率,GDP growth,GDP 성장,GDP（國內總生產）上行也,
 記述音,gɪʒɥch–ɪm,,固有 合成 n.,记述音（以记录东世音系为主的表音字符）,記述音（ぎじゅつおん）,Gizhwichim（The unique phonetic script of the OL）,기술음,東世慣用擬音字,
