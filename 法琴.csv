@@ -2733,7 +2733,7 @@ förklar,,,,,förklar,,d,,,,澄清，解释
 förgög,,,,,förgög,,d,,,to hook up,色诱
 föhräx,,,,förhäxa,föhräx,为⿰礻砍,d,,,to bewitch,迷住，施巫术
 Ferkey,,,Fiel,,Ferkey,方歧,d,,,,因为领土扩张/西部大开发而导致曾经被视为边端的城市变成里面
-fár,,,,,fár,,d,,,,旅行; 航海
+fár,,,,,fár,,d,TP,far,,旅行; 航海
 fins,,,S,Finns,fins,存之,d,,,,存在
 fiskn,,,,,fiskn,鱼刂,d,,,,钓鱼
 Fikep,,,,,Fikep,,d,,,,弱奸
@@ -3275,7 +3275,7 @@ tær,,,A,,tær,,"d,dp",,,,隔绝，撕裂，分离，断绝关系，绝交
 Téterschämper,,,,,Téterschämper,,"d,dp",,,,抹除……的存在迹象；使非人化
 Téterschämpr,,,,,Téterschämpr,,"d,dp",,,,抹除……的存在迹象; 剥夺……的人权
 tjanlé,,,,Tjanley,tjanlé,建立,"d,dp",,,"to establish, to found",建立
-träf,,,,,träf,遇,"d,dp",,,,遇见
+träf,,,,,träf,遇,"d,dp",FP,tref,,遇见
 troða,,,,Trodda,troða,踩,"d,dp",,,,踩
 tricer,,,,,tricer,,"d,dp",,,,点燃; 引爆; 打破; (通过一件小事)击垮
 trvix,,,,,trvix,车阵,"d,dp",,,to array,摆阵，排列
@@ -6577,7 +6577,7 @@ Slútländt,,,,,Slútländt,末地,n,,,The End,末地
 Slústav,,,,,Slústav,终杖,n,,,,末地烛
 Slústegl,,,,,Slústegl,终砖,n,,,,末地砖
 Slústein,,,,,Slústein,终岩,n,,,,末地石
-Slúþastiheit,,,,Sluþastigeheit,Slúþastiheit,终急状,n,,,,终端速度
+Slúþastiheit,,,,Sluþastigeheit,Slúþastiheit,终急丨质,n,,,,终端速度
 Slytning,,,,,Slytning,,n,,,hillside; a gentle or steep slope of a mountain,山坡
 Slytschkrin,,,F,,Slytschkrin,须均,n,,,,75度角
 Sleip,,,,,Sleip,,n,,,,台阶，半砖，光滑的木材
@@ -8094,7 +8094,6 @@ svant,棱汉音,汉字,Leh,,svant,殇,han,,,,
 hvit,棱汉音,汉字,Leh,,hvit,汇,han,,,,
 Neled,棱汉音,,Lenn,,Neled,讷ゑ^*,n,,,,对立液体
 Fermbljov,熟字训,煤气,,,Fermbljov,封洛,n,,,antique pavilion built by sand that is angry for Minecraft account getting banned,因为Minecraft账号被封导致沙子生气然后建造的古风阁
-Gúlðrachtern,训音读,煤气,,,Gúlðrachtern,金正恩,n,,,,以坚定的自主信念钢铁般的胆略和废寝忘食的奉献领导千方百计地加强将永远可靠捍卫神圣的我国主权和发展权的全球最强的战略实力绝对威力、努力开创强军建设全盛期的伟大的我们党和国家和人民尊严以及胜利和光荣的象征
 Pratmöyrn,音读,煤气,,,Pratmöyrn,"剿陌, 讲陌",d,,,,把性感时尚的通缉犯加入购物车
 kunð,,Suffix,A,,-kunð,,ap,,,"(denotes nature, kind, origin)",……的本质
 klisie,,实用,,,klisie,,e,,,,弹蓝调钢琴时在最高的八度加的装饰音
@@ -8343,7 +8342,6 @@ Riler,,,,,,,,,,,镰刀
 kvafti-,,,,,,,,,,,非常，……哭了(例:Kvaftiräð吓哭了)
 Bjatzys,,,,,,,,,,,前列腺
 Goþcóðr,,,Fiel,,,,,,,,哥特风的程序员；甲方的要求搞死程序员
-sfaf,,,重构,,,,,,,,用风把……的头发搞的乱七八糟
 Frækschnel,,,,,,颠捷,,,,,煤气文学
 Oschslisæp,,,泯语,,,,,,,,定叫他有来无回；我们必须使他死亡
 skröyn,,,,,,𡞫,,,,,喝高级二氧化汞导致眼睛得阑尾炎
@@ -8399,3 +8397,44 @@ spröt,,,,,,芽,v,,,,发芽
 declein,,,,,,拒彡,n,,,,用于阻断非法入境的措施
 Slatanska,,,,,,スラ坦语,,,,,汾安语
 Þeoðnað,,,,,,,,,,,动词变位
+Grös,,,,,,,,,,,尺寸，大小
+längväglig,,,,,,,,,,,无聊
+Fárkart,,,,,,,,,,,票
+fahr,,,,,,,,FJ,far,,漂流，航行
+fär,,,,,,,,FP,far,,告别，航行，旅行
+far,,,,,,,,TJ,far,,远去，离开，航行，启程
+Förspäting,,,,,,,,,,,延误
+trif,,,,,,,,TP,tref,,撞见，碰见
+Cräftungl,,,,,,,,,,,人造卫星
+Tungl,,,,,,旸,,,,,卫星
+Kninie,,,,,,,,,,,细菌
+Khimñisun,,,,,,金日成,,,,,被囚禁在不连续性的谱系里导致深海少女的酿造场源源不断供应黄金、烈焰粉、西瓜和下界疣导致……一直窒息而不死
+Khimborachtern,,,,,,金歪恩,,,,,就像腹泻的股票一样更换纸尿布时突发性渐冻症自燃死亡
+Khimborachtñit,,,,,,金歪日,,,,,凭借策略之强，无论是江河日下还是圣洁无比，都把……一步一步逼疯，并且用完所有纸巾，咬碎所有词根
+Tschásymæsöl,,,,,,朝鲜万岁,,,,,在朝鲜看韩国电影；在汉朝把朱元璋缝成八面体；在减数分裂时被命名为美国总统；在系统中看见崩溃的网易并将其杀死
+Hangölmæsöl,,,,,,韩国万岁,,,,,在韩国看朝鲜电影
+dýsforig,,,,,,,,,,,嗜血成性的
+Residyal,,,,,,,,,,,余泄究
+Maytomprinklat,,,,,,,,,,,覆盖了绿草般update字样的泥土方块；古代无厘头但看上去很好玩的传统构造(比如mojang早期搞的砖块金字塔、水源方块、挖煤掉落石台阶等)；由于数据错误而被搅扰到一起的像素；架子上无法识别的异域货物(由于用旧版进新版世界所致)
+övdröfarlstab,,,,,,,,,,,拿起一瓶瓶储存在煤油里的金属铯-137向……扔去
+Þrór,,,,,,,,,,,殉道者，烈士
+Upknok,,,,,,,,,,,让……怀孕
+upknokt,,,,,,,,,,,怀孕的
+Schmertz,,,,,,,,,,,疼痛
+Freikkewjorðú,,,,,,む萌地乂,,,,,舞萌DX
+freik,,,,,,む,,,,,跳舞
+Äm,,,,,,茹,,,,,香菇
+syteker,,,,,,,,,,,在俗的和未开化的人间被称为……的
+Visnekertz,,,,,,,,,,,棕种人和黄种人混血后和白种人的混血
+Galvegas,,,,,,巅导示,,,,,加勒维加斯(地名，位于醇士兰以东南各6000米)
+Clorga,,,,,,,,,,,啃帘岛(醇士兰地名)
+Ömarip,,,,,,,,,,,桧叶屿(醇士兰地名)
+ömarip,,,,,,,,,,,长满了各种乱七八糟的东西的烂渣渣的小岛(通常癫狂清爽的地下附带豪华地下城兼墓园，以海绵著称，也可以比喻在做事前不仔细考虑后果，和做事没有计划慌乱应对的人)
+Mampljognet,,,,,,,,,,,ままぴにりおりねと
+Soweirgöv,,,,,,忄そ扌略,,,,,在十二个世纪前领取最佳机器人奖，由绝地武士希特勒颁发，令人震惊
+erlatj,,,,,,烳,,,,,给……戴绿帽子，把……绿了
+stanzip,,,,,,,,,,,总是抓住最接地气/善解人意的作品众人都能轻易理解但是又十分出人意料非常好玩的天才艺术家
+Jonðhæm,,,,,,,,,,,又神圣又亵渎的
+Ñikawoxak,,,,,,日川岡坂,,,,to fuck through a steel plate,日穿钢板
+Okðör,,,,,,岡门,,,,,屁股
+Hakwökðör,,,,,,有关岡门,,,,,有关部门
