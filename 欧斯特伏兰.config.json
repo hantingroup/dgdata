@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"欧斯特伏兰",
+    "来源":"@HARDCOREHenry",
+    "q":[3200330955],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"词性","释义"],
+  "citiao":[0,"词典名称","词性","释义"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_meaning":"释义",
+  "word_guess_letters":"abcdefghijklmnopqrstuvwxyzğéèêàâæäáíöœøóôōšžûúü"
+}

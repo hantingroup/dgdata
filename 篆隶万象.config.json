@@ -1,0 +1,15 @@
+{
+  "info":{
+    "词典名称":"篆隶万象",
+    "来源":"qq",
+    "q":[985401449],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":["TB_radical",0,"Entry_type","Entry_diff","TB_def","TB_remarks"],
+  "citiao":[0,"词典名称","TB_radical","Entry_type","Entry_diff","TB_def","TB_remarks"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0
+}

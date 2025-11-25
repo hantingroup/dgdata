@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"4",
+    "来源":"DD",
+    "q":[2195980494],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"音标","释义"],
+  "citiao":[0,"词典名称","音标","释义"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_meaning":"释义",
+  "word_guess_letters":"abcdefghijklmnopqrstuvwxyz"
+}

@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"ang",
+    "来源":"https://wordbook.anglish.org/",
+    "q":[2195980494],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"MEANING","KIND"],
+  "citiao":[0,"词典名称","MEANING","KIND"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_meaning":"MEANING",
+  "word_guess_letters":"abcdefghijklmnopqrstuvwxyz"
+}

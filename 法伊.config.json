@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"法伊",
+    "来源":"Hydrogen",
+    "q":[3678164629],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":["氢文",0,"西里尔","词类","中文","英文"],
+  "citiao":[0,"词典名称","氢文","西里尔","词类","中文","英文"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_letters":"pbh'tdkgṫḋṭḍfvszṡżṣẓmnŋaeioujwr",
+  "word_guess_meaning":"中文"
+}

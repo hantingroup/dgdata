@@ -11,5 +11,7 @@
   "citiao":[0,"词典名称","1","2","3","4","5","6","7","8","9"],
   "mohu":1,
   "fancha":1,
-  "paiming":0
+  "paiming":0,
+  "word_guess_meaning":"9",
+  "word_guess_letters":"aeoiupbfvtdszkgnrmwljhycqx . , ! ;"
 }
