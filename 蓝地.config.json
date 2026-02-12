@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"蓝地",
+    "来源":"kikomas",
+    "q":[1474705162],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"含义","动词因况","文字","加字","异体","名称含义","音译","备注"],
+  "citiao":[0,"词典名称","含义","动词因况","文字","加字","异体","名称含义","音译","备注"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_letters":"abcdefghijklmnopqrstuwxyz",
+  "word_guess_meaning":"含义"
+}

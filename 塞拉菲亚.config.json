@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"塞拉菲亚",
+    "来源":"sammy欧内的手",
+    "q":[917269608],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"释义","词类","变形"],
+  "citiao":[0,"词典名称","释义","词类","变形"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_meaning":"释义",
+  "word_guess_letters":"abcdefghijklmnopqrstuvwxyz"
+}

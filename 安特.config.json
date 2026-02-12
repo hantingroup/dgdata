@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"安特",
+    "来源":"андрей安德烈",
+    "q":[3674253112],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"音","释义","来源"],
+  "citiao":[0,"词典名称","音","释义","来源"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_meaning":"释义",
+  "word_guess_letters":"abcdefghijklmnopqrstuvwxyz"
+}

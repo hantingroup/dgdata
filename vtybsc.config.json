@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"vtybsc",
+    "来源":"tsiem tsheng",
+    "q":[3776193513],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"基础释义","常用引申释义","状态","标记","示例","发音"],
+  "citiao":[0,"词典名称","基础释义","常用引申释义","状态","标记","示例","发音"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_meaning":"基础释义",
+  "word_guess_letters":"abcdefghijklmnopqrstuvwxyz"
+}

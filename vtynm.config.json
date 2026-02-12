@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"vtynm",
+    "来源":"tsiem tsheng",
+    "q":[3776193513],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"维塔尔罕音读/拼写"],
+  "citiao":[0,"词典名称","维塔尔罕音读/拼写"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_meaning":"维塔尔罕音读/拼写",
+  "word_guess_letters":"abcdefghijklmnopqrstuvwxyz"
+}

@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"科斯莫伊",
+    "来源":"Henry Utrai",
+    "q":[3200330955],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"释义","笔画","词性"],
+  "citiao":[0,"词典名称","释义","笔画","词性"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_meaning":"释义",
+  "word_guess_letters":"ςερτυθιοπασδφγηξκλζχψωβνμάόίύώήέϊϋΐΰ"
+}

@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"HNF",
+    "来源":"云霞_Kasumi",
+    "q":[3961052564],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"释义","词类","3","4"],
+  "citiao":[0,"词典名称","释义","词类","3","4"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_meaning":"释义",
+  "word_guess_letters":"abcdefghijklmnopqrstuvwxyz"
+}
