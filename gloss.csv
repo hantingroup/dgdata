@@ -1,0 +1,84 @@
+1,first person,第一人称
+2,second person,第二人称
+3,third person,第三人称
+A,agent-like argument of canonical transitive verb,典型及物动词的施事
+ABL,ablative,离格/夺格/从格
+ABS,absolutive,通格/绝对格
+ACC,accusative,宾格
+ADJ,adjective,形容词
+ADV,adverb(ial),副词（状语）
+AGR,agreement,一致
+ALL,allative,向格
+ANTIP,antipassive,反被动语态
+APPL,applicative,应动语态
+ART,article,冠词
+AUX,auxiliary,助词
+BEN,benefactive,利益格
+CAUS,causative,使役
+CLF,classifier,量词/分类词
+COM,comitative,伴随格
+COMP,complementizer,补语化成分
+COMPL,completive,补语
+COND,conditional,条件
+COP,copula,系动词
+CVB,converb,副动词
+DAT,dative,与格/给格
+DECL,declarative,陈述
+DEF,definite,定指
+DEM,demonstrative,指示
+DET,determiner,限定词
+DIST,distal,远指
+DISTR,distributive,分配/分格
+DU,dual,双数
+DUR,durative,持续体
+ERG,ergative,作格/施格
+EXCL,exclusive,排除性
+F,feminine,阴性
+FOC,focus,焦点
+FUT,future,将来时
+GEN,genitive,属格
+IMP,imperative,命令式
+INCL,inclusive,包含性
+IND,indicative,陈述式
+INDF,indefinite,不定
+INF,infinitive,不定式
+INS,instrumental,工具格
+INTR,intransitive,不及物
+IPFV,imperfective,未完成体
+IRR,irrealis,非现实式
+LOC,locative,方位格
+M,masculine,阳性
+N,neuter,中性
+N-,"non- (e.g. NSG nonsingular, NPST nonpast)",非-（如NSG 非单数，NPST 非过去时）
+NEG,"negation, negative",否定
+NMLZ,nominalizer/nominalization,名词化
+NOM,nominative,主格
+OBJ,object,宾语
+OBL,oblique,间接格/斜格/旁格
+P,patient-like argument of canonical transitive verb,典型及物动词的受事
+PASS,passive,被动语态
+PFV,perfective,完整体
+PL,plural,复数
+POSS,possessive,所有格
+PRED,predicative,表语[2]
+PRF,perfect,完成体
+PRS,present,现在时
+PROG,progressive,进行体
+PROH,prohibitive,禁止
+PROX,proximal/proximate,近指
+PST,past,过去时
+PTCP,participle,分词
+PURP,purposive,目的格
+Q,question particle/marker,疑问
+QUOT,quotative,引用
+RECP,reciprocal,相互
+REFL,reflexive,反身
+REL,relative,关系词
+RES,resultative,结果格
+S,single argument of canonical intransitive verb,典型非及物动词的单一事
+SBJ,subject,主语
+SBJV,subjunctive,虚拟语气
+SG,singular,单数
+TOP,topic,主题
+TR,transitive,及物
+VOC,vocative,呼格

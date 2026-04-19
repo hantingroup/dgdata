@@ -11,5 +11,7 @@
   "citiao":[0,"词典名称","假名","purshi","词性","中文","英文","日文","词源","注释","其他"],
   "mohu":1,
   "fancha":1,
-  "paiming":0
+  "paiming":0,
+  "word_guess_meaning":"中文",
+  "word_guess_letters":"abcdefghijklmnoprstuvwyz"
 }
