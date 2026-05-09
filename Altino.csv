@@ -1,0 +1,528 @@
+o,I
+fronto,you
+como,we
+malo,he
+femalo,she
+ocomo,they
+ito,it
+azrum,sky
+terum,"ground, soil"
+anuerum,person
+letere,read
+ecanvere,write
+conterum,city
+linterum,countryside
+ilioum,home
+ifemum,sister
+imelum,brother
+mifemo,younger sister
+mafemo,elder sister
+mimelo,younger brother
+mamelo,elder brother
+cylas,day
+cylat,year
+cylad,month
+septum,week
+unium,one
+duonum,two
+trionum,three
+quadronum,four
+quintinum,five
+sexanum,six
+septinum,seven
+octonum,eight
+novinum,nine
+decinum,ten
+unio,one (num)
+duo,two (num); two (calc)
+trio,three (num)
+quadro,four (num)
+quinto,five (num)
+sexo,six (num)
+septo,seven (num)
+octo,eight (num)
+novo,nine (num)
+uno,one (calc)
+tro,three (calc)
+quo,four (calc)
+qui,five (calc)
+seo,six (calc)
+spo,seven (calc)
+ot,eight (calc)
+no,nine (calc)
+ced,ten (desc number)
+twed,hundred
+cryionum,eleven
+fanionum,twelve
+kalum,thousand
+halum,million
+nolum,billion
+falum,trillion
+quoctum,quadrillion
+synolum,quintillion
+triquintum,sextillion
+syfalum,septillion
+duocubum,octillion
+ultum,nonillion
+inpos,this
+opos,that
+conpos,these
+copos,those
+passopos,last
+foropos,next
+briorayum,nature; biosphere
+aqurum,water
+aroum,air
+monomum,animal
+vitonum,plants
+brium,living things
+solum,sun
+lumonum,moon
+lumotum,star
+sylumotum,costellations
+glorofum,sand; desert
+vitoclonostum,cactus
+syvitum,forest
+meswum,swamp
+avium,bird
+scendroavium,butterfly
+aquoswum,fish
+Uniodem,January
+Duodem,Febrary
+Triodem,March
+Quadrodem,April
+Quintidem,May
+Sexadem,June
+Septadem,July
+Octodem,August
+Novadem,September
+Deciadem,October
+Cryiodem,November
+Faniodem,December
+Inocylas,Monday
+Duocylas,Tuesday
+Tricylas,Wednesday
+Quacylas,Thursday
+Quicylas,Friday
+Hexilas,Saturday
+Sepsilas,Sunday
+twio,hour
+decexo,minute
+rapo,second
+uniose,first
+duose,second
+triose,third
+quase,fourth
+quise,fifth
+sexa,sixth
+sepse,seventh
+octose,eighth
+novose,ninth
+dese,tenth
+crise,eleventh
+fanise,twelfth
+auberum,up
+suberum,down
+leverum,left
+roverum,right
+asporec,north
+evenrec,south
+purrec,east
+lakorec,west
+adiloca,to
+foriloca,front; before
+exoloca,out
+passeloca,after; back
+deloca,downward
+auboloca,up; on; above
+intoloca,in
+adofere,of; for
+abi,and
+oboloca,against
+abiloca,by; beside
+posectum,insect
+octasectum,spider
+antholum,flower
+maqum,sea
+filirum,river
+oxarium,oxygen
+nitarium,nitrogen
+flirum,liquid
+stirum,solid
+arium,gas
+cylum,circle
+rayocylum,ball; spheroid
+cyloclonum,column; cylinder
+sido,half
+linum,line
+flanum,plane
+trilinum,triangle
+quadrolinum,quadrilateral
+baroquadrolinum,parallelogram
+seqrum,square
+qualotrilinum,equilateral triangle
+rectum,rectangle
+auborectum,obtuse
+suborectum,acute
+stum,angle
+aubostum,majot angle
+subostum,minor angle
+linostum,straight angle
+trilinclonum,triangular prism
+quarolinclonum,quadrilateral prism
+segrolinclonum,right prism
+segrum,vertical
+gresum,cross
+segrere,make vertical
+gresere,make cross
+barum,parallel
+barere,make parallel
+yete,hello; hi
+persta,how
+eare,yes
+nere,no
+eanes,if; yes-or-no
+pereanes,really?
+temos,recently
+persto,who
+perstrum,what
+aubo,good; well
+subo,mad; sad; poorly
+exo,"more, better"
+exola,"most, best"
+ino,less
+inola,least
+persquo,why
+relo,but
+persloca,where
+delocere,live
+sylocum,neighborhood
+locum,location
+locere,locate
+intemos,now
+linodestum,road; street
+segrodestum,crossroad
+hesobitum,museum
+monophorum,cinema
+lirotobitum,library
+lirotomesum,bookstore
+mesum,fair; market; shop
+coromesum,clothes store
+cesolocum,reataurant
+loriquorum,school
+lirotum,book
+lorium,knowledge
+mumolocum,park; forum
+remorum,hospital; to cure
+costrantilocum,station
+cosetum,bus
+strantum,bus stop
+bitere,have; hold
+bis,'s
+persbis,whose
+tanorum,bag
+destolum,shoes
+destocum,socks
+ecorum,coat
+colocorum,sweater
+cylogorum,scarf
+aubopridum,hat
+criocorum,T-shirt
+heamo,hot
+cryo,cold
+cryamas,cruel; indifferent
+himo,warm
+himas,warmhearted
+crio,cool
+criamas,cool; fashionable
+mako,big; mega
+makamas,great; memorable
+tino,small; micro
+tinamas,insignificant
+emako,giant
+itino,tiny
+coyo,full; filled
+vaco,empty; zero
+aubosy,happy
+subosy,sad
+sowosy,sorry
+mimosy,worried
+coyotempus,busy
+cavotempus,free of time
+vacosy,hollow; boring
+deto,very
+numas,even
+merostrum,nothing
+abilus,too; also
+corere,wear
+cesere,eat
+destere,walk
+raprere,run
+decorere,put off clothes
+rostere,spin
+strantere,stand
+setere,sit
+esonere,speak
+bissonere,listen
+monere,move
+limonobitere,understand
+ibitere,get; grab
+iminere,sleeo
+stactere,build
+sonere,make sounds; sounds
+loriquorere,study; learn
+sequere,chase
+sarpum,table
+sarpumas,frank; spatial; broad
+imodum,bed
+imodumas,soothing; relaxing
+celinum,chair
+celinumas,reliable; trustworthy
+indirum,door
+indirumas,connected; solvable; accessible
+bralum,wall
+bralumas,defensive; barrier; setback
+lucum,light
+lucumas,inspiration; faint hope; savior
+golbum,cup
+golbumas,tolerant
+pelvum,bowl
+pelvumas,large capacity; capable
+cetilum,pot
+pridum,head
+pridumas,lead; essential
+olosum,eye
+olosumas,good eyesight; keen; observant
+slonum,ear
+slonumas,informative
+nusum,nose
+nusumas,good-olfactory
+glibum,mouth
+glubumas,weathered; gourmet
+candum,hand
+candumas,flexible; manufactorative
+tesum,feet
+tesumas,able to run well; practical
+divum,bone
+divumas,close relationship; tough; persistive
+nakum,skin
+nakumas,superficial; brief; skimmy
+coninum,heart
+coninumas,vital; crucial; nuclear
+flimum,blood
+flimumas,bloody; shocking; scary
+meltum,health
+meltumas,healthy; optimistic; immune
+gitum,meat
+gitumas,meaty; profitable; tempting
+trobum,bread
+vitilum,fruit
+vitilumas,healthy; refreshing; slivery; concise
+vitrisum,vegetable
+glimum,milk
+plotum,egg
+grium,oil; fat
+torum,salt
+zulbum,sugar
+zinkas,sweet
+zinkumas,sweet; romantic; good
+grofas,sour
+grofumas,envy; sad; guilty
+crelas,bitter
+crelumas,hard-to-undergo
+tiras,salty
+sniras,fresh; umami
+snitumas,fresh; refreshing; new
+plodere,boil
+trascere,roast
+trascumas,agonizing; enduring
+socere,fry
+snevere,cut
+sivum,noon
+tropum,cookings
+strulum,cloud
+dequrum,rain
+dequrumas,rainy; hardshipful; weathered
+grevum,snow
+flaroum,wind
+flaroumas,windy; refreshing; flood-like
+karlum,thunder
+karlumas,threatening
+karnum,lightning
+bliaroum,fog
+bliaroumas,foggy; vague; mysterious
+aquonum,dew
+destaqum,hail
+alvum,dawn
+alvumas,upcoming; hopeful; new
+dilvum,dusk
+dilvumas,ending; aging; senior; old
+baldum,mountain
+baldumas,far; hard-to-reach; memorable
+valbum,valley
+valbumas,bottleneck; not-progressing
+glenum,island
+unigumas,isolated; abandoned; lonely
+merqum,lake
+vitilum2,forest; manmade forest
+amorum,love
+glestum,hate
+klonum,fear
+groslum,courage
+plindum,surprise
+greblum,anger
+skrilum,shame
+fondum,hope
+belnum,very hate; disgust
+zulnum,envy
+sertum,time (abstract)
+vitum,life
+stragum,power; force
+lindum,beauty
+labronum,truth
+plenum,peace
+plenumas,peaceful; balanced
+crastum,war
+flenum,free
+liogrum,fate
+sprindum,memory
+systrum,friends
+obostrum,enemy
+ilocum,family
+sodum,society
+raldum,rule; law
+darnum,generosity
+crompum,greedyness
+lirenum,wise
+glopum,goolish
+pladum,kindness
+glerum,evilness
+tablum,honesty
+gibum,cheating
+ternum,patience
+gordum,proudness
+inisum,humility
+grestum,disaster
+eloriere,teach
+terium,to grow
+raldere,to dominate; to reign
+edestanum,guard
+stelum,guard
+stelumas,kept; safe; defensed
+glintum,key
+brosum,hammer
+snevum,knife
+plintum,pliers
+plintumas,controled
+iflum,spoon
+sivotum,dice
+prentum,flag
+prentumas,ambitious; organized
+aubophorum,flag (esp eyecatching)
+lonum,lesson
+clistum,character
+flinum,page
+melcum,singing; voicing
+phirum,drawing
+trentum,dancing
+trentumas,flexible; well-coordinated
+lindomonum,dancing (esp graceful like ballet)
+lindoclistum,poem (esp masterpiece)
+cletum,poem
+fintum,creation (esp literal ones)
+mironum,play; opera
+tendum,wood
+stironum,stone
+stilum,iron
+feastirum,iron (as chem element)
+glinum,gold; very expensive things
+auastirum,gold (as chem element)
+glidum,silver
+agastirum,silver (as chem element)
+caldum,cuprum
+cuastirum,cuprum (as chem element)
+clocum,glass
+clocumas,vulnerable; weak; care-needed
+faldum,cloth (esp as ingredient)
+coronum,cloth (esp as material)
+bolgum,leather
+tilotum,clay
+dolum,length
+brecum,shortage
+brecumas,short
+flutum,breadth
+iniglum,lowerity; lack
+iniglumas,lacked
+troscum,weight; heaviness
+flindum,lightness
+tronum,thickness
+tindum,thinness
+slogum,slowness
+raprum,speed; fastness
+estuctum,buildings
+thetum,holy things
+forocylas,morning
+sivocylas,noon (esp a period of time)
+sidocylas,midnight
+passocylas,afternoon
+forocesum,breakfast
+sivocesum,lunch
+passocesum,dinner
+eloranum,teacher
+moranum,doctor
+loriquoanum,student
+terianum,farmer
+stactanum,builder
+mesanum,businessman
+tropanum,cook
+raldanum,ruler; dominater
+foroloranum,lecturer; instructor
+aubogrestum,feeling happy for others' disaster
+pridocandum,finger
+tesocandum,toe
+nakoglibum,lip
+rostolum,wheel
+intostrum,among
+iminostuctum,bedroom
+sertibitum,watch; timer
+ilirum,ism
+esivilirum,communism
+adoconterilirum,revisionism
+conterilirum,egocentrism; egoism
+lintilirum,marginalism
+sodilirum,socialism
+raldilirum,rule-of-law
+felinilirum,liberalism
+plenilirum,pacifism
+trecilirum,hegemonism
+brovilirum,veritism
+thetilirum,theocratism
+sertilirum,time-superemacy
+lintum,edge; limit
+raldoterum,country; nation
+teranum,citizen
+tevere,can; able to
+burere,must
+velere,want to
+dutere,do (stress/emphasis)
+iloriere,think; consider
+sesere,feel; sense
+esivere,distribution
+adocontere,adjust
+aubostrantere,stand up
+aubofere,upward
+passefere,backward
+eanesa,if
+de la,simple present indc
+be la,simple past indc
+fe la,simple future indc
+pe las,past continuous indc
+bep las,present continuous indc
+di las,present perfect indc
+fi las,future perfect indc
+intocanvere,carve
+forolorere,give lessons
+sivere,divide; distrubute
+sertistragum,spacetime
+destraganum,betrayals
+intogibum,inner spy

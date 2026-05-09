@@ -11,5 +11,7 @@
   "citiao":[0,"词典名称","假名","ipa","释义","词源","例句","备注","标签"],
   "mohu":1,
   "fancha":1,
-  "paiming":0
+  "paiming":0,
+  "word_guess_meaning":"释义",
+  "word_guess_letters":"abcdefghijklmnoprstuvwxyz"
 }

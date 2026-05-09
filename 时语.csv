@@ -1,20 +1,415 @@
-0,1,2,3
-时语词典帮助,时语词典帮助,轻音1平音2或不写重音3短音4连—音延音*,时语单词的IPA注音
-Ka,状语介词—方式,Ka,kʰɑ˥˥
-Nu,状语介词—工具,nu,nuː
-Lo,状语介词—对象,lo,loː
-Po,状语介词—原因,po,pʰo˥
-Tu,状语介词—地点,tu,tʰu
-So,状语介词—目的,so,suo˥
-Bi,状语介词—条件,bi,pʰeɪ˥
-De,状语介词—比较,de,də̌
-kapu,敬语—感谢,ka3'pu1,ka˥“”puː
-tapu,敬语—请求(用在句末时不可与kapu连用，用在句首时，可将kapu置于句末),ka3pu1,tʰa51“”puː
-tumoer,敬语—表示关怀、问候,tu2mo2er2,tʰuː“”mo˥˥“”ɚ˧˨˦
-tulu,敬语—致歉、因自己行为对对方造成扰动,tu2lu2,tʰu“”lu˥˥
-dochi,敬语—赞赏人,do2chi1,to“”tʂʰ
-to,敬语—赞赏物体、景致等非人类事物,to,tʰo
-su,量词介词,su2,su
-tate,连词—然后、于是、所以、故等,ta2te1,tʰa51 t
-Timege Dictionary Help,Timege Dictionary Help,Light 1 flat 2 or no stress 3 short 4 continuous-extended *,IPA phonetic notation for timege words
-是,,,
+ka,ka,介词-方式,/,T5词
+nu,nu,介词-工具,/,T5词
+tu,tu ,介词-地点,/,T5词
+po,po,介词-原因,/,T5词
+lo,lo ,介词-对象,/,T5词
+so,so,介词-目的,/,T5词
+bi,bi,介词-条件,/,T5词
+de,de,介词-比较,/,T5词
+kapu,"ka¡ pu""",敬语-感谢,/,T5词
+tapu,"ta¡ pu""",敬语-请求,/,T5词
+tumoer,tu mo er,敬语-用于表示关心、关怀、问候,/,T5词
+tulu,tu lu,敬语-致歉，因自己行为对对方造成扰动,/,T5词
+dochi,"do chi""",敬语-赞赏人,/,T5词
+tochi,"to chi""",敬语-赞善非人事物,/,T5词
+su,su,量词介词-（无翻译意义）,/,T5词
+a,a,语气助词-啊,/,T5词
+o,o,语气助词-哦,/,T5词
+heyi,he-yi,语气助词-嘿,/,T5词
+eyi,e-yi,语气助词-诶,/,T5词
+qyi,qyi',语气助词-嘁,/,T5词
+na qyi,na qyi',语气助词-呸,/,T5词
+xyu,xyu',语气助词-嘘,/,T5词
+eng,e-ng,语气助词-嗯,/,T5词
+yasi,ya si,助词-表示动作完成或状态变化,/,T5词
+mowu,mo wu,助词-表示过去的动作、事物,/,T5词
+hawa,ha wa,助词-…得，补语标记,/,T5词
+le,le,助词-表示动作或状态的持续,/,T5词
+ge,ge,连词-和、与,/,T5词
+tate,ta te',连词-于是、然后、所以、故,/,T5词
+date,da te',连词-但,/,T5词
+piku,pi ku',连词-如果、或是、若,/,T5词
+yi,yi,名词-我,/,T5词
+yo,yo,名词-你，您(句末使用敬语时),/,T5词
+doka,do ka',名词-他,/,T5词
+dopo,do po',名词-她,/,T5词
+do,do,名词-它,/,T5词
+ti,ti,名词-这，这个，这里，这边,/,T5词
+wasi,wa si',名词-谁,/,T5词
+gosi,go si',名词-什么，怎么,/,T5词
+hosi,ho si',名词-哪里,/,T5词
+yidi,yi  di,名词-我们,我-们,T5词
+yodi,yo di,名词-你们,你-们,T5词
+dokadi,do ka' di,名词-他们,他-们,T5词
+dopodi ,do po' di,名词-她们,她-们,T5词
+dodi,dodi,名词-它们,它-们,T5词
+si,si,介词-连接来源；从，自，离,/,T5词
+ha,ha,介词-连接时间；在，当，于,/,T5词
+ga,ga,名词-嘎；介词-连接伴随；和，随，同,/,T5词
+hu,hu,名词-呼；介词-主格,/,T5词
+me,me,助词-…地，状语标记,/,T5词
+ce,ce,助词-…的，定语标记,/,T5词
+nimu,ni¡ mu',比较级-更、比,/,T5词
+tati,ta ti,比较级-一样,/,T5词
+mako,ma' ko',比较级-最,/,T5词
+la,la,动词-被,/,T5词
+micu,"mi"" cu'",名词-天空,/,T5词
+shacu,sha¡ cu',名词-大地、地面,/,T5词
+yang,ya-ng,名词-太阳,/,T5词
+kong,ko-ng,名词-月亮,/,T5词
+cekeer,ce ke-er√,名词-星星,/,T5词
+anghayi,a-ng ha-yi√,名词-山,/,T5词
+bun,bu n,名词-水,/,T5词
+losi,lo¡ si',名词-火,/,T5词
+hufu,hu fu',名词-风,/,T5词
+micubun,mi cu bu n,名词-雨,天空-水,T5词
+gosiyi,go¡ si-yi,名词-石头,/,T5词
+bushi,bu¡ shi',名词-树，树木,/,T5词
+chaci,cha ci',名词-金属,/,T5词
+podeng,po de-ng,名词-泥土；土地,/,T5词
+pante,pa n te',名词-植物,/,T5词
+bide,bi de',形容词-美，漂亮,/,T5词
+bade,ba de',形容词-丑；形容词-丑陋的,/,T5词
+wade,wa de',副词-快,/,T5词
+pode,po de',副词-慢,/,T5词
+dopu,do pu',形容词-热,/,T5词
+hapu,ha pu',形容词-冷,/,T5词
+yepu,ye pu',形容词-新,/,T5词
+hopu,ho pu',形容词-旧,/,T5词
+gateo,ga te-o,形容词-中(中间),/,T5词
+oneng,o ne-ng,数词-零,/,T5词
+won,wo n,数词-一,/,T5词
+neo,ne o,数词-二,/,T5词
+koer ,ko er,数词-三,/,T5词
+muer,mu er,数词-四,/,T5词
+cuer,cu er,数词-五,/,T5词
+yado,ya do',数词-六,/,T5词
+ota,o ta,数词-七,/,T5词
+eta,e ta,数词-八,/,T5词
+yingne,yi-ng ne,数词-九,/,T5词
+ming,mi-ng,数词-十,/,T5词
+wo ka,wo ka,数词-百,/,T5词
+du yi,du yi,数词-千,/,T5词
+zhe do,zhe do,数词-万,/,T5词
+mingzhedo,ming zhe do,数词-十万,/,T5词
+wokazhedo,wo ka zhe do,数词-百万,/,T5词
+duyizhedo,duyizhedo,数词-千万,/,T5词
+chasi," cha si""",数词-亿,/,T5词
+mingchasi,ming cha si,数词-十亿,/,T5词
+wokachssi,wo ka cha si,数词-百亿,/,T5词
+duyichasi,duyichasi,数词-千亿,/,T5词
+zhedochssi,zhedochasi,数词-万亿,/,T5词
+panzhe,pa n zhe,名词-人,/,T5词
+kashi,"ka¡ shi""",名词-男，男性；形容词-男的,/,T5词
+poshi,"po¡ shi""",名词-女，女性；形容词-女的,/,T5词
+mashite,"ma shi te""",名词-身体,/,T5词
+naosi,na o si,名词-手,/,T5词
+paosi,"pa o si""",名词-脚；足。,/,T5词
+engosi,eng o si,名词-头,/,T5词
+moosi,mo o si,名词-眼睛,/,T5词
+eosi,e o si,名词-耳朵,/,T5词
+angosi,ang o si,名词-鼻子,/,T5词
+ponggosi,pong go si,名词-心，内心,/,T5词
+guching ,gu ching,名词-时间,/,T5词
+koong,ko ong,名词-空间,/,T5词
+tateo,ta te-o,名词-上面；副词-向上,/,T5词
+wuteo,wu te-o,名词-下面；副词-向下,/,T5词
+siteo,si te-o,名词-前面；副词-向前,/,T5词
+coteo,co  te-o,名词-后面；副词-向后,/,T5词
+miteo,mi te-o,名词-左边；副词-向左,/,T5词
+guteo,gu te-o,名词-右边；副词-向右,/,T5词
+suteo,su te-o,名词-里面，内部；副词-向内,/,T5词
+buteo,bu te-o,名词-外面，外部；副词-向外,/,T5词
+cekeergu,ce ke-er gu,名词-星期,星-时间词根,T5词
+yanggu,ya-ng gu,名词-(时间)天；日子,太阳-时间词根,T5词
+cekeerguwon,ce ke-er gu wo n,名词-星期一，周一,星-时间词根-一,T5词
+cekeerguneo,ce ke-er gu ne o,名词-星期二，周二,星-时间词根-二,T5词
+cekeergukoer,ce ke-er gu ko er,名词-星期三，周三,星-时间词根-三,T5词
+cekeergumuer,ce ke-er gu mu er,名词-星期四，周四,星-时间词根-四,T5词
+cekeergucuer,ce ke-er gu cu er,名词-星期五，周五,星-时间词根-五,T5词
+cekeerguyado,ce ke-er gu ya do',名词-星期六，周六,星-时间词根-六,T5词
+cekeerguota,ce ke-er gu o ta,名词-星期天，周日,星-时间词根-七,T5词
+kongguwon,ko-ng gu wo n,名词- 一月,月-时间词根-一,T5词
+kongguneo,ko-ng gu ne o,名词- 二月,月-时间词根-二,T5词
+konggukoer,ko-ng gu ko er,名词- 三月,月-时间词根-三,T5词
+konggumuer,ko-ng gu mu er,名词- 四月,月-时间词根-四,T5词
+konggucuer,ko-ng gu cu er,名词- 五月,月-时间词根-五,T5词
+kongguyado,ko-ng gu ya do',名词- 六月,月-时间词根-六,T5词
+kongguota,ko-ng gu o ta,名词-七月,月-时间词根-七,T5词
+konggueta,ko-ng gu e ta,名词-八月,月-时间词根-八,T5词
+kongguyingne,ko-ng gu yi-ng ne,名词-九月,月-时间词根-九,T5词
+kongguming,kong gu mi-ng ,名词-十月,月-时间词根-十,T5词
+konggumingwon,ko-ng gu mi-ng wo n,名词-十一月,月-时间词根-十-一,T5词
+konggumingneo,ko-ng gu mi-ng ne o,名词-十二月,月-时间词根-十-二,T5词
+wuteowonsu,wu te o wo n su,名词-下一个,下面-一-量词介词,T5词
+podenggu,po de-ng gu,名词-年,土地-时间,T5词
+yangtateo ,ya-ng gu ta te-o,名词-早上，上午,太阳-时间词根-上,T5词
+yanggateo,ya-ng gu ga te-o,名词-中午，正午,太阳-时间词根-中,T5词
+yangwuteo,ya-ng gu wu te-o,名词-下午，午后,太阳-时间词根-下,T5词
+kongtateo,ko-ng gu ta te-o,名词-傍晚,月-时间词根-上,T5词
+konggateo,ko-ng ga te-o,名词-（通指）夜晚;晚上,月-时间词根-中,T5词
+kongwuteo,ko-ng wu te-o,名词-凌晨;拂晓,月-时间词根-下,T5词
+yanggusiteo,ya-ng gu si te-o,名词-昨天，昨日,太阳-时间词根-前,T5词
+yanggucoteo,ya-ng gu co te-o,名词-明天，明日，次日,太阳-时间词根-后,T5词
+yanggutasi,ya-ng gu ta si,名词-前天,太阳-时间词根-前-身体部位词根,T5词
+yanggucosi,ya-ng gu co si,名词-后天,太阳-时间词根-后-身体部位词根,T5词
+gu shi,gu shi',名词-…点；…时；小时,“时间”词gu-无意义音节shi,T5词
+jyang,jya-ng,动词-跳,/,T5词
+fung,fu-ng,动词-唱,/,T5词
+xyang,xya-ng,动词-飞,/,T5词
+pangzhene,pa-ng zhe ne',名词-家；家人,人际前缀-“人”的首音-无意义的ne,T5词
+pangce,pa-ng ce',名词-国家；…国,人际前缀-无意义的ce,T5词
+Zhongpangce,zho-ng pa-ng ce',名词-中国,中(音译)-“国家”词,T5词
+pangzhece,pa-ng zhe ce',名词-人民；子民,人际前缀-“人”的首音-“国家”的尾音,T5词
+ZhongHua'pangzhece,zho-ng hu a pa-ng zhe ce',名词-中华民族,中华(音译)-民族,T5词
+Amelikapangce,a me li ka pa-ng ce',名词-美国,阿么力卡(America音译)-“国家”词,T5词
+shacugu,sha cu gu,名词-季节；(序数词)季度,大地-时间词根,T5词
+hushacugu,hu sha cu gu,名词-冬季,无意义的hu-大地-时间词根,T5词
+fushacugu,fu sha cu gu,名词-春季,无意义的fu-大地-时间词根,T5词
+xyoshacugu,xyo sha cu gu,名词-夏季,无意义的xyo-大地-时间词根,T5词
+hoshacugu,ho sha cu gu,名词-秋季,无意义的ho-大地-时间词根,T5词
+chong,cho-ng,序数词前缀-第(几),/,T5词
+chongwon'shacugu,cho-ng wo n sha cu gu',名词-第一季度,序数词前缀-一-大地-时间词根,T5词
+nabo,na bo,名词-语言,/,T5词
+hunghoda,hu-ng ho da,动词-定义,“想法”的首音-做-“想法”的尾音,T4词
+tabuteo,ta bu te-o,形容词-遥远,/,T5词
+mesuteo,me su te-o,形容词-接近,/,T5词
+ku,ku,介词-是,/,T5词
+na,na,动词-存,/,T5词
+ho,ho,动词-做,/,T5词
+yu,yu',动词-来,/,T5词
+yepusi,"ye' pu si""",动词-去,/,T5词
+mu,mu,动词-站、立,/,T5词
+shan,sha n,动词-坐,/,T5词
+mo,mo,动词-看,/,T5词
+cu,cu,动词-写,/,T5词
+bo,bo,动词-说,/,T5词
+pawu,pa wu,动词-躺,/,T5词
+tingwu,ti-ng wu,动词-叫,/,T5词
+hung,hu-ng,动词-思考；名词-思想,/,T5词
+hungda,hu-ng da,动词-想；认为,/,T5词
+puwu,puwu,动词-知道,/,T5词
+teole,te-o le,动词-爱,/,T5词
+guyi,gu yi,动词-生；产生,/,T5词
+dayi,da yi,动词-死；终止,/,T5词
+aode,a o de,形容词-大的,/,T5词
+wuode,wu o de,形容词-小的,/,T5词
+woerke,wo-er ke”,形容词-好,/,T5词
+basike,"ba si ke""",形容词-坏,/,T5词
+sitike,"si ti ke""",名词-物体,/,T5词
+metike,"me ti ke""",名词-表面,/,T5词
+ne,ne,名词-点,/,T5词
+te,te,名词-块,/,T5词
+cekewo,ce ke wo,形容词-巨大,/,T5词
+nekemo,ne ke mo,形容词-微小,/,T5词
+oso,o' so,名词-圆形,/,T5词
+goer,go er,名词-方形,/,T5词
+sayisi,"sa yi si""",形容词-柔软的,/,T5词
+dunsi,"du n di""",形容词-坚硬的,/,T5词
+co,co,形容词-平坦,/,T5词
+fushu,fu shu,形容词-粗,/,T5词
+siwu,si wu,形容词-细,/,T5词
+punto,pu n to,形容词-生命,/,T5词
+koxyo,ko xyo,形容词-死亡,/,T5词
+enimo,e ni mo,形容词-移动的,/,T5词
+BuyiJying,be-yi jyi-ng,名词-北京,/,T5词
+ShangHayi,sha-ng ha-yi,名词-上海,/,T5词
+toyanggu,to ya-ng gu,名词-今天,现在-太阳-时间词根,T5词
+pangzhena,pa-ng zhe na,名词-民族,人际前缀-“人”的尾音-“语言”的首音,T5词
+sayo,sa yo,名词-门,/,T5词
+buteng,bu te-ng,名词-河；江,/,T5词
+pomoer,pomoer,动词-照(指光照射),/,T5词
+lingsu,li-ng su,名词-开心；快乐,/,T5词
+paposi,"pa po si""",名词-花,/,T5词
+bakesu,"ba ke"" su",名词-伤心、难过,/,T5词
+bokofu,"bo ko fu""",名词-狗,/,T5词
+mika,mi ka',名词-猫,/,T5词
+cuna,cu na,名词-文字,/,T5词
+lobu,"lo bu""",动词-学习；名词-…学,/,T5词
+boculobu,boculobu,名词-语文,/,T5词
+NaboGuching,na bo gu chi-ng,名词-时语(另一译为“时间语”),/,T5词
+NaboHan,na bo ha-n,名词-汉语,/,T5词
+kase,ka se,动词-换；更换,/,T5词
+xyiga,xyi ga,名词-行,/,T5词
+kate,"ka te""",动词-分,/,T5词
+shi,shi,形容词-短,/,T5词
+shina,shi na,名词-词语,/,T5词
+kasexyiga,"ka se"" xyi ga",名词-换行,/,T5词
+kateshina,"ka te"" shi na",名词-分词,/,T5词
+gota,go ta,形容词-正的,/,T5词
+coshi,"co shi""",形容词-平常的,/,T5词
+cunasi,cu na si,名词-字体,/,T5词
+pulu,pulu,动词-洗,/,T5词
+gotacunasi,go ta cu na si,名词-正体,/,T5词
+coshicunasi,co shi cu na si,名词-平体,/,T5词
+to,to,名词-现在；此刻；如今,/,T5词
+tanghayi,ta-ng ha-yi,名词-顶部；形容词-最顶部,/,T5词
+longying,lo-ng yi-ng,名词-底部；形容词-最低部,/,T5词
+poshite,po shi te,名词-所有,/,T5词
+kangda,ka-ng da ,名词-多,/,T5词
+shiyida,shi-yo da,名词-少,/,T5词
+akada,a ka da ,名词-一些,/,T5词
+boyisi,"bo yi si""",名词-其他,/,T5词
+yina,yi na',名词-不,/,T5词
+oying,o ying,名词-长,/,T5词
+poang,po ang,名词-宽,/,T5词
+huoshi,hu o shi,名词-厚,/,T5词
+tong,to-og,名词-重,/,T5词
+yiyi,yi yi,名词-窄,/,T5词
+kapa,ka pa,名词-薄,/,T5词
+huang,hu-a-ng,名词-红色,/,T5词
+miyide,"mi yi de""",名词-蓝色,/,T5词
+shiya,shi ya,名词-绿,/,T5词
+yangke,"yang ke""",名词-黄色,/,T5词
+mibun,bi bu n,名词-白色,/,T5词
+angke,a-ng ke,名词-黑色,/,T5词
+wodehapu,wo de ha pu,名词-暖,/,T5词
+pumi,pu mi,名词-满的,/,T5词
+sitikedayi,si ti ke da-yi,名词-腐,/,T5词
+fushi,fu shi,名词-脏,/,T5词
+lingying,li-ng yi-ng,名词-直,/,T5词
+gajyi,ga jyi,名词-尖,/,T5词
+pangpong,pa-ng po-ng,名词-顿,/,T5词
+fuyi,fu-yi,名词-滑,/,T5词
+bungo,bu-n go,名词-湿,/,T5词
+buyang,bi ya-ng,名词-干,/,T5词
+haya,ha ya,名词-对,/,T5词
+pada,pa da,名词-错,/,T5词
+pane,pa ne,名词-孩子,/,T5词
+pakashi,"pa ka¡ shi""",名词-夫,/,T5词
+paposhi,"pa po¡ shi""",名词-妻,/,T5词
+paengosi,pa e-ng o si,名词-父,/,T5词
+paponggosi,pa po-ng go si,名词-母,/,T5词
+enimositike,"e ni mo si ti ke""",名词-动物,/,T5词
+fashi,"fa shi""",名词-鱼,/,T5词
+huniyi,hu ni-yi,名词-鸟,/,T5词
+pusi,"pu si""",名词-蛇,/,T5词
+chiyo,chi-yo,名词-虫,/,T5词
+akangbushi,"a ka-ng bu shi""",名词-森林,/,T5词
+podengshi,po de-ng shi,名词-草,/,T5词
+bushido,bu shi do,名词-果,/,T5词
+bushiya,bu shi ya,名词-叶,/,T5词
+bushiyi,bu shi yi,名词-枝,/,T5词
+bushilongying,bu shi lo-ng yi-ng,名词-根,/,T5词
+bushimitike,"bu shi mi ti ke""",名词-树皮,/,T5词
+bushipaosi,"bu shi ba o si""",名词-种子,/,T5词
+naengosi,"na e-ng o si""",名词-手指,/,T5词
+pubu,"pu bu si""",名词-嘴,/,T5词
+kasi,"ka si""",名词-牙齿,/,T5词
+tudu,"tu du si""",名词-舌,/,T5词
+nadopu,"na do pu""",名词-护甲；保护盾,/,T5词
+pogeyisi,"po ge-yi si""",名词-腿,/,T5词
+naengosinadopu,na e-ng o si na do pu,名词-指甲,/,T5词
+pugeyitasi,"pu ge yi ta si""",名词-膝,/,T5词
+yifu,yi fu,名词-尾,/,T5词
+bakesi,"ba ke""si""",名词-肉,/,T5词
+bakosi,"ba ko si""",名词-骨,/,T5词
+aloke,"a lo ke""",名词-脂,/,T5词
+osoye,o so ye ,名词-蛋,/,T5词
+talu,ta lu,名词-角,/,T5词
+yuyi,yu yi,名词-羽,/,T5词
+tososi,"to so si""",名词-毛发,/,T5词
+huxyu,hu xyu,名词-翅,/,T5词
+wunasi,"wu-n a si""",名词-腹,/,T5词
+yisinosi,"yi si no si""",名词-肠,/,T5词
+kalisi,"ka li si""",名词-颈,/,T5词
+niwusi,"ni wu si""",名词-乳,/,T5词
+pachisi,"pa chi"" si""",名词-背,/,T5词
+tamanasi,"ta ma na si""",名词-肝,/,T5词
+tiyi,ti yi,名词-绳,/,T5词
+sabun,sa bu-n,名词-湖,/,T5词
+hayibun,ha yi bu-n,名词-海,/,T5词
+tesa,te sa,名词-沙,/,T5词
+tansa,ta-n sa,名词-盐,/,T5词
+hubun,hu bu-n,名词-雾,/,T5词
+kengbun,ke-ng bu-n,名词-冰,/,T5词
+mianbun,mi an bu-n,名词-雪,/,T5词
+hulijya,hu li jya,名词-烟,/,T5词
+niying,ni yi-ng,名词-灰,/,T5词
+gano,ga no,名词-名字,/,T5词
+hucu,hu cu,名词-云,/,T5词
+pudang,pu da-ng,动词-拍（打）,/,T5词
+payo,pa yo,动词-敲,/,T5词
+tasani,ta sa ni,名词-灰尘、尘土,/,T5词
+padeke,"pa de ke""",名词-走,/,T5词
+padekesha,pa de ke sha,名词-路,/,T5词
+tosigu,to si gu,名词-以前,/,T5词
+tocogi,to co gu,名词-以后,/,T5词
+midin,mi di-n,动词-听,/,T5词
+xyino,xyino,动词-闻；嗅,/,T5词
+jyiowu,jyi o wu,动词-尝,/,T5词
+kanjyi,ka-n jyi',名词-动词-感觉、感受,/,T5词
+lute,"lu te""",动词-吃,/,T5词
+ocun,o cu n,名词-喝,/,T5词
+fushipu,fu shi pu,动词-睡；睡觉,/,T5词
+shibihuao,shi bi hu a-o,名词、动词-呼吸,/,T5词
+padeshka,"pa de shi"" ka",名词-兄弟,/,T5词
+padeshipu,"pa de shi"" pu",名词-姐妹,/,T5词
+hudali,hu da li,副词-轻,/,T5词
+munati,mu na ti,形容词-空,/,T5词
+momidina,mo mi di-n a',名词-见闻,/,T5词
+mo mi di-n,mo mi di-n,动词-听闻,/,T5词
+yepumomidina,ye pu mo mi di-n a,名词-新闻,/,T5词
+mopanzhe,mo pa n zhe,名词-看客;观众,/,T5词
+tumopu,"tu mo pu""",名词-欢迎,/,T5词
+yuusi,"yu-u si""",名词-马,/,T5词
+sikashite,"si ka shi te""",名词-车,/,T5词
+sikashitene,"si ka shi te"" ne",名词-车站；站点,/,T5词
+sente,se-n te,名词-秒,/,T5词
+kao,ka o,动词-打开,/,T5词
+dowu,do-wu,动词-关,/,T5词
+tocuguyu,to cu gu yu,名词-将来；未来,/,T5词
+andou,a-n do wu,名词-北,/,T5词
+keluwu,ke lu wu,名词-南,/,T5词
+mahayiwu,ma ha yi wu,名词-西,/,T5词
+niyangwu,niyangwu,名词-东,/,T5词
+losisikashite,"lo si si ka shi te""",名词-火车,/,T5词
+shacusikashite,"sha cu' si ka shi te""",名词-地铁；地下铁路车,/,T5词
+kaosikashite,ka o si ka shi te,名词-发车（发动车辆）,/,T5词
+jyinchi,jyi n chi,动词-进,/,T5词
+alo,a lo,动词-出,/,T5词
+pewun,pe wu n,名词-笔,/,T5词
+hagachi,ha ga chi,动词-给予,/,T5词
+yuto,yu to,名词-到达；动词-到达,/,T5词
+oto,o to,名词-开始；副词-开始,/,T5词
+ao,a o√,助词-很,/,T5词
+poso,poso,连词-表示因,/,T5词
+yinapote,yi na po te,副词-不一定,/,T5词
+lofayi,lo fa yi,动词-疯；疯狂,/,T5词
+mayifa,ma yi fa,动词-抖,/,T5词
+angpi,ang pi,动词-摇,/,T5词
+sidaer,si da-er,动词-闪,/,T5词
+gosiye,go si-ye,名词-爱人,/,T5词
+towane,to wa ne,名词-相同,/,T5词
+nanewa,na ne wa,名词-不同；异类,/,T5词
+kashitowanneteole,ka shi¡ to wa ne te-o le,名词-男同性恋,/,T5词
+towaneteolea,to wa ne te-o le a,名词-同性恋群体,/,T5词
+poshitowanneteole,po shi to wa ne te-o le,名词-女同性恋,/,T5词
+nanewateolea,na ne wa te-o le a,名词-异性恋,/,T5词
+tocusigu,to cu si gu,名词-永远,/,T5词
+naositiyi,na o si ti yi,名词-手绳,/,T5词
+cekeerbuncupangce,ce ke-er bu-n cu pa-ng ce',名词-星汐国（官方中译）,/,T5词
+pangtu,pa-ng tu,名词-聚落；村子,/,T5词
+pangtotu, pa-ng to tu,名词-城市,/,T5词
+mifu,mi fu,名词-（时间）分,/,T5词
+fue,fu-e,名词-铁,/,T5词
+fuexyisi,fu-e xyi si,名词-钢,/,T5词
+fuexyisipewun,fu-e xyi si pe wu-n,名词-钢笔,/,T5词
+pangdang,pa-ng da-ng,动词-落下,/,T5词
+pangdangmicubun,pangdangmicubun,名词-降雨,/,T5词
+tolua,to lu a,名词-实际；事实,/,T5词
+pandaho,pa n da ho,动词-伤害,/,T5词
+bakeleo,ba ke le o,动词-憎恨,/,T5词
+hujyinang,hu jyi n ang,动词-,/,T5词
+anglu,ang lu,动词-震；名词-震动,/,T5词
+shacuanglu,sha cu a-ng lu,名词-地震,大地-震动,T5词
+tege,"te ge""",动词-送,/,T5词
+dangle ,da-ng le,动词-放,/,T5词
+tegedangle,te ge da-ng le,名词-放送,放-送,T5词
+pangshi,pa-ng shi,名词-团；组织；会,人际前缀-“森林”的尾音,T5词
+hoge,ho ge',名词-合作；协作；一同做…,做-介词“和”,T5词
+hogapangshi,ho ga' pa-ng shi,名词-协会,协作-会,T5词
+cekeerbuncupangce tegedangle hogapangshi ,ce ke-er bu-n cu pa-ng ce' te ge da-ng le ho ga' pa-ng shi,名词-星汐国放送协会,“星汐”-国-放-送-协作-会,T5词
+CTH,"xyi ti e-yi chi""",名词-CTH(星汐国放送协会缩写),纯时语注音缩写无意义,T5词
+moge,mo ge',名词-综合,/,T4词
+cubo,cu bo,名词-情报,/,T4词
