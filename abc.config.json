@@ -1,0 +1,15 @@
+{
+  "info":{
+    "词典名称":"abc",
+    "来源":"Hydrogen",
+    "q":[3678164629],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"cn"],
+  "citiao":[0,"词典名称","cn"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0
+}
