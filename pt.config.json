@@ -1,0 +1,16 @@
+{
+  "info":{
+    "词典名称":"pt",
+    "来源":"༭༄༆༒ZXZ༒༆༄༭",
+    "q":[2901466299],
+    "词量":10,
+    "正字法":"左：字母 右：ipa s=s z=z m=m n=n e=ɛ a=ɑ a2=æ l=ɭ i=ɪ o=ɔ u=ʊ y=y p t k为对应不送气清音 d g b为不送气浊音 r=ɾ f=f v=v j=j w=w h=h"
+},
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"1","2","释义"],
+  "citiao":[0,"词典名称","1","2","释义"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0
+}

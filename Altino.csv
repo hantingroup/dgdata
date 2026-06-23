@@ -8,8 +8,8 @@ ito,it
 azrum,sky
 terum,"ground, soil"
 anuerum,person
-letere,read
-ecanvere,write
+letir,read
+ecanvir,write
 conterum,city
 linterum,countryside
 ilioum,home
@@ -33,24 +33,24 @@ septinum,seven
 octonum,eight
 novinum,nine
 decinum,ten
-unio,one (num)
-duo,two (num); two (calc)
-trio,three (num)
-quadro,four (num)
-quinto,five (num)
-sexo,six (num)
-septo,seven (num)
-octo,eight (num)
-novo,nine (num)
-uno,one (calc)
-tro,three (calc)
-quo,four (calc)
-qui,five (calc)
-seo,six (calc)
-spo,seven (calc)
-ot,eight (calc)
-no,nine (calc)
-ced,ten (desc number)
+unio,one [num]
+duo,two [num]; two [calc]
+trio,three [num]
+quadro,four [num]
+quinto,five [num]
+sexo,six [num]
+septo,seven [num]
+octo,eight [num]
+novo,nine [num]
+uno,one [calc]
+tro,three [calc]
+quo,four [calc]
+qui,five [calc]
+seo,six [calc]
+spo,seven [calc]
+ot,eight [calc]
+no,nine [calc]
+ced,ten [desc number]
 twed,hundred
 cryionum,eleven
 fanionum,twelve
@@ -79,7 +79,7 @@ brium,living things
 solum,sun
 lumonum,moon
 lumotum,star
-sylumotum,costellations
+sylumotum,constellations
 glorofum,sand; desert
 vitoclonostum,cactus
 syvitum,forest
@@ -88,7 +88,7 @@ avium,bird
 scendroavium,butterfly
 aquoswum,fish
 Uniodem,January
-Duodem,Febrary
+Duodem,February
 Triodem,March
 Quadrodem,April
 Quintidem,May
@@ -165,18 +165,18 @@ rectum,rectangle
 auborectum,obtuse
 suborectum,acute
 stum,angle
-aubostum,majot angle
+aubostum,major angle
 subostum,minor angle
 linostum,straight angle
 trilinclonum,triangular prism
 quarolinclonum,quadrilateral prism
 segrolinclonum,right prism
 segrum,vertical
-gresum,cross
-segrere,make vertical
-gresere,make cross
+gresum,cross; vector cross product
+segrir,make vertical
+gresir,make cross
 barum,parallel
-barere,make parallel
+barir,make parallel
 yete,hello; hi
 persta,how
 eare,yes
@@ -195,10 +195,10 @@ inola,least
 persquo,why
 relo,but
 persloca,where
-delocere,live
+delocir,live
 sylocum,neighborhood
 locum,location
-locere,locate
+locir,locate
 intemos,now
 linodestum,road; street
 segrodestum,crossroad
@@ -208,7 +208,7 @@ lirotobitum,library
 lirotomesum,bookstore
 mesum,fair; market; shop
 coromesum,clothes store
-cesolocum,reataurant
+cesolocum,restaurant
 loriquorum,school
 lirotum,book
 lorium,knowledge
@@ -217,7 +217,7 @@ remorum,hospital; to cure
 costrantilocum,station
 cosetum,bus
 strantum,bus stop
-bitere,have; hold
+bitir,have; hold
 bis,'s
 persbis,whose
 tanorum,bag
@@ -254,24 +254,24 @@ deto,very
 numas,even
 merostrum,nothing
 abilus,too; also
-corere,wear
-cesere,eat
-destere,walk
-raprere,run
-decorere,put off clothes
-rostere,spin
-strantere,stand
-setere,sit
-esonere,speak
-bissonere,listen
-monere,move
-limonobitere,understand
-ibitere,get; grab
-iminere,sleeo
-stactere,build
-sonere,make sounds; sounds
-loriquorere,study; learn
-sequere,chase
+corir,wear
+cesir,eat
+destir,walk
+raprir,run
+decorir,put off clothes
+rostir,spin
+strantir,stand
+setir,sit
+esonir,speak
+bissonir,listen
+monir,move
+limonobitir,understand
+ibitir,get; grab
+iminir,sleep
+stactir,build
+sonir,make sounds; sounds
+loriquorir,study; learn
+sequir,chase
 sarpum,table
 sarpumas,frank; spatial; broad
 imodum,bed
@@ -304,7 +304,7 @@ candumas,flexible; manufactorative
 tesum,feet
 tesumas,able to run well; practical
 divum,bone
-divumas,close relationship; tough; persistive
+divumas,close relationship; tough; persistent
 nakum,skin
 nakumas,superficial; brief; skimmy
 coninum,heart
@@ -317,7 +317,7 @@ gitum,meat
 gitumas,meaty; profitable; tempting
 trobum,bread
 vitilum,fruit
-vitilumas,healthy; refreshing; slivery; concise
+vitilumas,healthy; refreshing; concise
 vitrisum,vegetable
 glimum,milk
 plotum,egg
@@ -333,16 +333,16 @@ crelumas,hard-to-undergo
 tiras,salty
 sniras,fresh; umami
 snitumas,fresh; refreshing; new
-plodere,boil
-trascere,roast
+plodir,boil
+trascir,roast
 trascumas,agonizing; enduring
-socere,fry
-snevere,cut
+socir,fry
+snevir,cut
 sivum,noon
 tropum,cookings
 strulum,cloud
 dequrum,rain
-dequrumas,rainy; hardshipful; weathered
+dequrumas,rainy; hard; weathered
 grevum,snow
 flaroum,wind
 flaroumas,windy; refreshing; flood-like
@@ -364,7 +364,7 @@ valbumas,bottleneck; not-progressing
 glenum,island
 unigumas,isolated; abandoned; lonely
 merqum,lake
-vitilum2,forest; manmade forest
+vitirum,forest; manmade forest
 amorum,love
 glestum,hate
 klonum,fear
@@ -375,7 +375,7 @@ skrilum,shame
 fondum,hope
 belnum,very hate; disgust
 zulnum,envy
-sertum,time (abstract)
+sertum,[abstract] time
 vitum,life
 stragum,power; force
 lindum,beauty
@@ -390,11 +390,11 @@ systrum,friends
 obostrum,enemy
 ilocum,family
 sodum,society
-raldum,rule; law
+radum,rule; law
 darnum,generosity
-crompum,greedyness
+crompum,greediness
 lirenum,wise
-glopum,goolish
+glopum,foolish
 pladum,kindness
 glerum,evilness
 tablum,honesty
@@ -403,9 +403,9 @@ ternum,patience
 gordum,proudness
 inisum,humility
 grestum,disaster
-eloriere,teach
+elorir,teach
 terium,to grow
-raldere,to dominate; to reign
+radir,to dominate; to reign
 edestanum,guard
 stelum,guard
 stelumas,kept; safe; defensed
@@ -439,8 +439,8 @@ glinum,gold; very expensive things
 auastirum,gold (as chem element)
 glidum,silver
 agastirum,silver (as chem element)
-caldum,cuprum
-cuastirum,cuprum (as chem element)
+caldum,copper
+cuastirum,copper (as chem element)
 clocum,glass
 clocumas,vulnerable; weak; care-needed
 faldum,cloth (esp as ingredient)
@@ -475,7 +475,7 @@ terianum,farmer
 stactanum,builder
 mesanum,businessman
 tropanum,cook
-raldanum,ruler; dominater
+radanum,ruler; dominator
 foroloranum,lecturer; instructor
 aubogrestum,feeling happy for others' disaster
 pridocandum,finger
@@ -491,39 +491,182 @@ adoconterilirum,revisionism
 conterilirum,egocentrism; egoism
 lintilirum,marginalism
 sodilirum,socialism
-raldilirum,rule-of-law
+radilirum,rule-of-law
 felinilirum,liberalism
 plenilirum,pacifism
 trecilirum,hegemonism
 brovilirum,veritism
 thetilirum,theocratism
-sertilirum,time-superemacy
+sertilirum,time-supermacy
 lintum,edge; limit
-raldoterum,country; nation
+radoterum,country; nation
 teranum,citizen
-tevere,can; able to
-burere,must
-velere,want to
-dutere,do (stress/emphasis)
-iloriere,think; consider
-sesere,feel; sense
-esivere,distribution
-adocontere,adjust
-aubostrantere,stand up
+tevir,can; able to
+burir,must
+elir,want to
+dutir,do (stress/emphasis)
+ilorir,think; consider
+sesir,feel; sense
+esivir,distribution
+adocontir,adjust
+aubostrantir,stand up
 aubofere,upward
 passefere,backward
 eanesa,if
-de la,simple present indc
-be la,simple past indc
-fe la,simple future indc
-pe las,past continuous indc
-bep las,present continuous indc
-di las,present perfect indc
-fi las,future perfect indc
-intocanvere,carve
-forolorere,give lessons
-sivere,divide; distrubute
+des,simple present indc
+bes,simple past indc
+fes,simple future indc
+peso,past continuous indc
+bepso,present continuous indc
+diso,present perfect indc
+fiso,future perfect indc
+intocanvir,carve
+forolorir,give lessons
+sivir,divide; distribute
 sertistragum,spacetime
 destraganum,betrayals
 intogibum,inner spy
-monostragoloritum,
+crenoloritum,genetics
+monostragoloritum,science about kinetics
+monoloritum,kinematics
+stragoloritum,mechanics
+loritum,science; logic; sophistication
+kenoloritum,electricity
+aucitum,magnet
+aucitir,attract with magnet; attractive; tempting
+aucitoloritum,science about magnet
+cenoaucitoloritum,electromagnetism
+iquonir,take a bath
+psoquir,wash
+frioum,hair
+cenosonum,electronic music
+ado,add
+abo,subtract
+sgo,multiply; time (math product)
+aso,divide (math product)
+aubin,power
+slin,root; square root
+lans,logarithm
+imo,imaginary number unit
+snio,fraction
+max,larger than (math)
+tix,smaller than (math)
+qual,equal
+nex,negative number
+doc,absolute value
+ectir,"to do, to make"
+sinerum,language
+nistir,play (game)
+estir,"to display, to play videos"
+tinosinir,to derive (function)
+sunir,to integrate (function)
+torisum,geometry
+milum,algorithm
+sicum,"middle, middle point"
+ulum,fire
+srum,"base, basis"
+srir,to be based on
+netum,quantity
+netium,[science] quantum
+netas,many
+noras,less; few
+clitas,hard; difficult; tricky
+dorsum,"format, form"
+lexum,poem
+loxum,"poem, poem-songs"
+Sploctum,spring
+Auctum,summer
+Gloctum,"autumn, fall"
+Croctum,winter
+siperas,excessive (prefix. spr-)
+doperas,lacking (prefix. dopr-)
+coxum,justice
+noxum,virtue
+notum,metal
+notas,hard; resilient; flexible
+notumas,adorable; cute; weak
+natas,delicate; respecting
+nato,"respected, dear (formal)"
+authum,paradise; heaven
+fir,refer; point at
+gnotum,thank; gratitude
+adum,trust
+ixir,understand
+crir,to run; to compete; to race
+splas,vital; hopeful; natural
+autas,dynamic; crazy; progressive
+glotas,harvest; rich; enriching
+crotas,peaceful; vulnerable; serene; adorable
+itoc,"them (it, pl.)"
+visir,to look; to glance at; to visit
+iphir,to stare; to look desperately
+fisas,easy
+cintir,to look
+conatir,to glance at
+ciphatir,to stare at
+nophacum,micro vision
+maphacum,macro vision
+nophacanum,microscope
+nophacoloritum,science on micro view
+maphacoloritum,cosmology; science on macro view
+maphacium,universe
+sucontir,to undervalue; to look down on
+cenisir,avoid the glance from person you looked at
+macitas,popular
+macitum,popularity
+ticitas,unpopular; ignored
+ticitum,minority
+citum,crowd; irrational commenters
+citetum,reputation; fame
+cafum,[music] score
+catum,note
+tum,point
+uoctum,[science] sound
+uoctoloritum,acoustic
+sonoloritum,lingual phonetics
+auqum,wave; sound wave; ocean wave; [game] wave
+auqir,oscillate; swing
+watir,to swing; to wag; to sway
+per,[oral] what; which; who; how
+pero,pardon
+novas,new
+atas,trending; viral
+naticas,newfound; [formal] new
+nosum,a group of people
+nosoloritum,theory of groups
+conitum,club
+coboanuerum,association; organization
+nutrir,to constrict
+nutroterum,peninsula
+ensum,mucus
+inetum,apple
+acbum,watermelon
+enodum,banana
+clacum,[fruit] orange
+blum,[oral] red
+clacum2,[oral] orange
+elaxum,[oral] yellow
+plagum,[oral] green
+ipsum,"[oral] light blue, blue"
+esnum,"[oral] purple, violet"
+nocum,[oral] black
+eclasum,[oral] brown; [formal] brown
+alorum,[oral] pink
+vacsum,[oral] white
+iniblasum,[formal] red
+claclusum,[formal] orange
+elacsum,[formal] yellow
+blaglosum,[formal] green
+hiblesum,"[formal] light blue, blue"
+azrocysum,skyblue
+esnesum,"[formal] purple, violet"
+noglosecum,[formal] black
+alorotinum,[formal] pink
+vaclosum,[formal] white
+sintlum,[formal] grey
+cysum,color
+cysas,colorful; fun; boosting
+cysumas,happy; rich life; meaningful; conclusive
+lininum,light color (prefix. linim-)
+reblum,dark color (prefix. rebl-)
+scedum,belt
