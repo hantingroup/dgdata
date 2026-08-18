@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"ez",
+    "来源":"DD",
+    "q":[2195980494],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"释义","构词","派生","词源","5","6","7","8","9","10"],
+  "citiao":[0,"词典名称","释义","构词","派生","词源","5","6","7","8","9","10"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_meaning":"释义",
+  "word_guess_letters":"abcdefghijklmnopqrstuvwxyz"
+}

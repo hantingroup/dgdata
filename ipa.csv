@@ -1,361 +1,385 @@
-a,元音,开前不圆唇元音,open front unrounded vowel,U+0061
-e,元音,半闭前不圆唇元音,close-mid front unrounded vowel,U+0065
-i,元音,闭前不圆唇元音,close front unrounded vowel,U+0069
-o,元音,半闭后圆唇元音,close-mid back rounded vowel,U+006F
-u,元音,闭后圆唇元音,close back rounded vowel,U+0075
-y,元音,闭前圆唇元音,close front rounded vowel,U+0079
-æ,元音,次开前不圆唇元音,near-open front unrounded vowel,U+00E6
-ø,元音,半闭前圆唇元音,close-mid front rounded vowel,U+00F8
-œ,元音,半开前圆唇元音,open-mid front rounded vowel,U+0153
-ɐ,元音,次开央不圆唇元音,near-open central vowel,U+0250
-ɑ,元音,开后不圆唇元音,open back unrounded vowel,U+0251
-ɒ,元音,开后圆唇元音,open back rounded vowel,U+0252
-ɔ,元音,半开后圆唇元音,open-mid back rounded vowel,U+0254
-ɘ,元音,半闭央不圆唇元音,close-mid central unrounded vowel,U+0258
-ə,元音,中央元音,mid central vowel,U+0259
-ɛ,元音,半开前不圆唇元音,open-mid front unrounded vowel,U+025B
-ɜ,元音,半开央不圆唇元音,open-mid central unrounded vowel,U+025C
-ɞ,元音,半开央圆唇元音,open-mid central rounded vowel,U+025E
-ɤ,元音,半闭后不圆唇元音,close-mid back unrounded vowel,U+0264
-ɨ,元音,闭央不圆唇元音,close central unrounded vowel,U+0268
-ɪ,元音,次闭次前不圆唇元音,near-close near-front unrounded vowel,U+026A
-ɯ,元音,闭后不圆唇元音,close back unrounded vowel,U+026F
-ɵ,元音,半闭央圆唇元音,close-mid central rounded vowel,U+0275
-ɶ,元音,开前圆唇元音,open front rounded vowel,U+0276
-ʉ,元音,闭央圆唇元音,close central rounded vowel,U+0289
-ʊ,元音,次闭次后圆唇元音,near-close near-back rounded vowel,U+028A
-ʌ,元音,半开后不圆唇元音,open-mid back unrounded vowel,U+028C
-ʏ,元音,次闭次前圆唇元音,near-close near-front rounded vowel,U+028F
-◌͜◌,其他符号,下连音符,tie bar (below),U+035C
-◌͡◌,其他符号,上连音符,tie bar (above),U+0361
-*,其他音(ExtIPA),无可用符号的音,sound with no available symbol,U+002A
-C,发声类型(VoQS),嘎裂,creak,U+0043
-C!,发声类型(VoQS),糙嘎裂,harsh creak,U+0043 U+0021
-F,发声类型(VoQS),假声,falsetto,U+0046
-F!,发声类型(VoQS),糙假声,harsh falsetto,U+0046 U+0021
-F̣,发声类型(VoQS),耳语假声,whispery falsetto,U+0046 U+0323
-F̰,发声类型(VoQS),嘎裂假声,creaky falsetto,U+0046 U+0330
-F̰̣,发声类型(VoQS),耳语嘎裂假声,whispery creaky falsetto,U+0046 U+0330 U+0323
-F̰̣!,发声类型(VoQS),糙耳语嘎裂假声,harsh whispery creaky falsetto,U+0046 U+0330 U+0323 U+0021
-V,发声类型(VoQS),常态浊声,modal voice,U+0056
-V!,发声类型(VoQS),糙声,harsh voice,U+0056 U+0021
-V̤,发声类型(VoQS),气声,breathy voice,U+0056 U+0324
-V̬‼,发声类型(VoQS),复音,diplophonia,U+0056 U+032C U+203C
-V̰,发声类型(VoQS),嘎裂声,creaky voice,U+0056 U+0330
-V̰!,发声类型(VoQS),糙嘎裂声,harsh creaky voice,U+0056 U+0330 U+0021
-V̰̣,发声类型(VoQS),耳语嘎裂声,whispery creaky voice,U+0056 U+0330 U+0323
-V̰̣!,发声类型(VoQS),糙耳语嘎裂声,harsh whispery creaky voice,U+0056 U+0330 U+0323 U+0021
-V͈,发声类型(VoQS),挤喉发声/紧声,pressed phonation/tight voice,U+0056 U+0348
-V͉,发声类型(VoQS),弛/松声,slack/lax voice,U+0056 U+0349
-V‼,发声类型(VoQS),室襞性发声,ventricular phonation,U+0056 U+203C
-V𐞀,发声类型(VoQS),杓状会厌襞性发声,aryepiglottic phonation,U+0056 U+10780
-W,发声类型(VoQS),耳语,whisper,U+0057
-И,发声类型(VoQS),电子喉发声,electrolarynx phonation,U+0418
-Ṿ,发声类型(VoQS),耳语声,whispery voice,U+1E7E
-Ṿ!,发声类型(VoQS),糙耳语声,harsh whispery voice,U+1E7E U+0021
-Ṿ‼,发声类型(VoQS),耳语室襞性发声,whispery ventricular phonation,U+1E7E U+203C
-ꟿ,发声类型(VoQS),痉挛性发声障碍,spasmodic dysphonia,U+A7FF
-Vʷ,喉上形态：唇部形态(VoQS),唇化声（闭圆唇）,labialized voice (close rounded) ,U+0056 U+02B7
-V͍,喉上形态：唇部形态(VoQS),展唇声,spread-lip voice,U+0056 U+034D
-Vᶹ,喉上形态：唇部形态(VoQS),唇齿化声,labio-dentalized voice ,U+0056 U+1DB9
-Vꟹ,喉上形态：唇部形态(VoQS),唇化声（开圆唇）,labialized voice (open rounded),U+0056 U+A7F9
-Vʲ,喉上形态：舌部形态(VoQS),腭化声,palatalized voice,U+0056 U+02B2
-Vʶ,喉上形态：舌部形态(VoQS),小舌化声,uvularized voice,U+0056 U+02B6
-V˞ ,喉上形态：舌部形态(VoQS),卷舌声,retroflex voice,U+0056 U+02DE U+0020
-Vˠ,喉上形态：舌部形态(VoQS),软腭化声,velarized voice ,U+0056 U+02E0
-Vˤ,喉上形态：舌部形态(VoQS),咽化声,pharyngealized voice ,U+0056 U+02E4
-V̙ˤ,喉上形态：舌部形态(VoQS),喉–咽化声,laryngo-pharyngealized voice,U+0056 U+0319 U+02E4
-V̪,喉上形态：舌部形态(VoQS),齿化声,dentalized voice ,U+0056 U+032A
-V̺,喉上形态：舌部形态(VoQS),舌尖化声,linguo-apicalized voice,U+0056 U+033A
-V̻,喉上形态：舌部形态(VoQS),舌叶化声,linguo-laminalized voice ,U+0056 U+033B
-V͇,喉上形态：舌部形态(VoQS),龈化声,alveolarized voice,U+0056 U+0347
-V͇ʲ,喉上形态：舌部形态(VoQS),腭–龈化声,palato-alveolarized voice ,U+0056 U+0347 U+02B2
-Vꟸ,喉上形态：舌部形态(VoQS),咽门化声,faucalized voice ,U+0056 U+A7F8
-V͊,喉上形态：软腭状态(VoQS),去鼻化声,denasalized voice ,U+0056 U+034A
-Ṽ,喉上形态：软腭状态(VoQS),鼻化声,nasalized voice,U+1E7C
-J̝,喉上形态：颌和舌的形态(VoQS),颌位偏闭声,close-jaw voice ,U+004A U+031D
-J̞,喉上形态：颌和舌的形态(VoQS),颌位偏开声,open-jaw voice,U+004A U+031E
-J̟,喉上形态：颌和舌的形态(VoQS),颌位突出声,protruded-jaw voice,U+004A U+031F
-J͔,喉上形态：颌和舌的形态(VoQS),颌位偏右声,right offset-jaw voice,U+004A U+0354
-J͕,喉上形态：颌和舌的形态(VoQS),颌位偏左声,left offset-jaw voice ,U+004A U+0355
-Θ,喉上形态：颌和舌的形态(VoQS),舌突出声,protruded-tongue voice,U+0398
-L̝,喉位高度(VoQS),喉位偏高声,raised-larynx voice,U+004C U+031D
-L̞,喉位高度(VoQS),喉位偏低声,lowered-larynx voice,U+004C U+031E
-²,声调(非官方),低平调(数字式声调),low level tone (Numeric Tone),U+00B2
-³,声调(非官方),中平调(数字式声调),mid level tone (Numeric Tone),U+00B3
-³⁴²,声调(非官方),升降调(数字式声调),rising-falling contour tone (Numeric Tone),U+00B3 U+2074 U+00B2
-³⁵,声调(非官方),高升调(数字式声调),high-rising contour tone (Numeric Tone),U+00B3 U+2075
-¹,声调(非官方),超低平调(数字式声调),extra low level tone (Numeric Tone),U+00B9
-¹³,声调(非官方),低升调(数字式声调),low rising contour tone (Numeric Tone),U+00B9 U+00B3
-¹⁵,声调(非官方),升调(数字式声调),rising contour tone (Numeric Tone),U+00B9 U+2075
-⁴,声调(非官方),高平调(数字式声调),high level tone (Numeric Tone),U+2074
-⁵,声调(非官方),超高平调(数字式声调),extra high level tone (Num,U+2075
-⁵¹,声调(非官方),降调(数字式声调),rising contour tone,U+2075 U+00B9
-˥,声调与词重调,超高平调(赵元任声调),extra high level tone (Chao Letter),U+02E5
-˥˩,声调与词重调,降调(赵元任声调),falling contour tone (Chao Letter),U+02E5 U+02E9
-˦,声调与词重调,高平调(赵元任声调),high level tone (Chao Letter),U+02E6
-˧,声调与词重调,中平调(赵元任声调),mid level tone (Chao Letter),U+02E7
-˧˥,声调与词重调,高升调(赵元任声调),high rising contour tone (Chao Letter),U+02E7 U+02E5
-˧˦˨,声调与词重调,升降调(赵元任声调),rising-falling contour tone (Chao Letter),U+02E7 U+02E6 U+02E8
-˨,声调与词重调,低平调(赵元任声调),low level tone (Chao Letter),U+02E8
-˩,声调与词重调,超低平调(赵元任声调),extra low level tone (Chao Letter),U+02E9
-˩˥,声调与词重调,升调(赵元任声调),rising contour tone (Chao Letter),U+02E9 U+02E5
-˩˧,声调与词重调,低升调(赵元任声调),low rising contour tone (Chao Letter),U+02E9 U+02E7
-↗,声调与词重调,整体上升,global rise,U+2197
-↘,声调与词重调,整体下降,global fall,U+2198
-◌̀,声调与词重调,低平调(附标式声调),low level tone (Accent Mark),U+0300
-◌́,声调与词重调,高平调(附标式声调),high level tone (Accent Mark),U+0301
-◌̂,声调与词重调,降调(附标式声调),rising contour tone (Accent Mark),U+0302
-◌̄,声调与词重调,中平调(附标式声调),mid level tone (Accent Mark),U+0304
-◌̋,声调与词重调,超高平调(附标式声调),extra high level tone (Accent Mark),U+030B
-◌̌,声调与词重调,升调(附标式声调),rising contour tone (Accent Mark),U+030C
-◌̏,声调与词重调,超低(附标式声调),extra low level tone (Accent Mark),U+030F
-◌᷄,声调与词重调,高升调(附标式声调),high rising contour tone (Accent Mark),U+1DC4
-◌᷅,声调与词重调,低升调(附标式声调),low rising contour tone (Accent Mark),U+1DC5
-◌᷈,声调与词重调,升降调(附标式声调),rising-falling contour tone (Accent Mark),U+1DC8
-ꜛ,声调与词重调,升阶,upstep,U+A71B
-ꜜ,声调与词重调,降阶,downstep,U+A71C
-Œ,气流类型(VoQS),食管气流,œsophageal airstream,U+0152
-Ю,气流类型(VoQS),气管–食管言语,tracheo-œsophageal speech,U+042E
-ↀ,气流类型(VoQS),颊气流,buccal airstream,U+2180
-ʰ◌,清浊与送气(ExtIPA),前送气,pre-aspiration,U+02B0
-ˬ◌,清浊与送气(ExtIPA),前浊化,pre-voicing,U+02EC
-◌ˬ,清浊与送气(ExtIPA),后浊化,post-voicing,U+02EC
-◌˭,清浊与送气(ExtIPA),不送气,unaspirated,U+02ED
-◌᪽̥,清浊与送气(ExtIPA),部分清化,partial devoicing,U+1ABD U+0325
-◌᪽̬,清浊与送气(ExtIPA),部分浊化,partial voicing,U+1ABD U+032C
-◌᫃̥,清浊与送气(ExtIPA),头部清化,initial partial devoicing,U+1AC3 U+0325
-◌᫃̬,清浊与送气(ExtIPA),头部浊化,initial partial voicing,U+1AC3 U+032C
-◌᫄̥,清浊与送气(ExtIPA),尾部清化,final partial devoicing,U+1AC4 U+0325
-◌᫄̬,清浊与送气(ExtIPA),尾部浊化,final partial voicing,U+1AC4 U+032C
-(()),节奏、不确定音等(ExtIPA),无关发音,extraneous noise,U+0028 U+0028 U+0029 U+0029
-(),节奏、不确定音等(ExtIPA),静默发音,silent articulation,U+0028 U+0029
-(.),节奏、不确定音等(ExtIPA),短停顿,short pause,U+0028 U+002E U+0029
-(..),节奏、不确定音等(ExtIPA),中停顿,medium pause,U+0028 U+002E U+002E U+0029
-(...),节奏、不确定音等(ExtIPA),长停顿,long pause,U+0028 U+002E U+002E U+002E U+0029
-allegro,节奏、不确定音等(ExtIPA),快速言语,fast speech,U+0061 U+006C U+006C U+0065 U+0067 U+0072 U+006F
-{accelerando accelerando},节奏、不确定音等(ExtIPA),渐快言语,accelerando speech,U+007B U+0061 U+0063 U+0063 U+0065 U+006C U+0065 U+0072 U+0061 U+006E U+0064 U+006F U+0020 U+0061 U+0063 U+0063 U+0065 U+006C U+0065 U+0072 U+0061 U+006E U+0064 U+006F U+007D
-{crescendo crescendo},节奏、不确定音等(ExtIPA),渐强言语,crescendo speech,U+007B U+0063 U+0072 U+0065 U+0073 U+0063 U+0065 U+006E U+0064 U+006F U+0020 U+0063 U+0072 U+0065 U+0073 U+0063 U+0065 U+006E U+0064 U+006F U+007D
-{diminuendo diminuendo},节奏、不确定音等(ExtIPA),渐弱言语,diminuendo speech,U+007B U+0064 U+0069 U+006D U+0069 U+006E U+0075 U+0065 U+006E U+0064 U+006F U+0020 U+0064 U+0069 U+006D U+0069 U+006E U+0075 U+0065 U+006E U+0064 U+006F U+007D
-{f f},节奏、不确定音等(ExtIPA),大声言语,loud speech,U+007B U+0066 U+0020 U+0066 U+007D
-{ff ff},节奏、不确定音等(ExtIPA),更大声言语,louder speech,U+007B U+0066 U+0066 U+0020 U+0066 U+0066 U+007D
-{lento lento},节奏、不确定音等(ExtIPA),慢速言语,slow speech,U+007B U+006C U+0065 U+006E U+0074 U+006F U+0020 U+006C U+0065 U+006E U+0074 U+006F U+007D
-{p p},节奏、不确定音等(ExtIPA),小声言语,quiet speech,U+007B U+0070 U+0020 U+0070 U+007D
-{pp pp},节奏、不确定音等(ExtIPA),更小声言语,quieter speech,U+007B U+0070 U+0070 U+0020 U+0070 U+0070 U+007D
-{ralentando ralentando},节奏、不确定音等(ExtIPA),渐慢言语,ralentando speech,U+007B U+0072 U+0061 U+006C U+0065 U+006E U+0074 U+0061 U+006E U+0064 U+006F U+0020 U+0072 U+0061 U+006C U+0065 U+006E U+0074 U+0061 U+006E U+0064 U+006F U+007D
-Ⓒ,节奏、不确定音等(ExtIPA),不确定的辅音,indeterminate consonant,U+24B8
-Ⓕ,节奏、不确定音等(ExtIPA),不确定的擦音,indeterminate fricative,U+24BB
-Ⓖ,节奏、不确定音等(ExtIPA),不确定的滑音,indeterminate glide,U+24BC
-Ⓛ,节奏、不确定音等(ExtIPA),不确定的流音,indeterminate liquid,U+24C1
-Ⓝ,节奏、不确定音等(ExtIPA),不确定的鼻音,indeterminate nasal,U+24C3
-Ⓟ,节奏、不确定音等(ExtIPA),不确定的爆发音,indeterminate plosive,U+24C5
-Ⓡ,节奏、不确定音等(ExtIPA),不确定的r类音或共鸣音,indeterminate rhotic/resonant,U+24C7
-Ⓢ,节奏、不确定音等(ExtIPA),不确定的咝音,indeterminate sibilant,U+24C8
-Ⓣ,节奏、不确定音等(ExtIPA),不确定的声调,indeterminate tone,U+24C9
-Ⓥ,节奏、不确定音等(ExtIPA),不确定的元音,indeterminate vowel,U+24CB
-○,节奏、不确定音等(ExtIPA),不确定的音,indeterminate sound,U+25CB
-辅音,调音方式,,consonant,U+8F85 U+97F3
-元音,调音方式,,vowel,U+5143 U+97F3
-塞音,调音方式,,stop,U+585E U+97F3
-擦音,调音方式,,fricative,U+64E6 U+97F3
-爆发音,调音方式,,plosive,U+7206 U+53D1 U+97F3
-塞擦音,调音方式,,affricate,U+585E U+64E6 U+97F3
-鼻音,调音方式,,nasal,U+9F3B U+97F3
-近音,调音方式,,approximant,U+8FD1 U+97F3
-颤音,调音方式,,trill,U+98A4 U+97F3
-拍音,调音方式,,tap,U+62CD U+97F3
-闪音,调音方式,,flap,U+95EA U+97F3
-啧音,调音方式,,click,U+5567 U+97F3
-内爆音,调音方式,,implosive,U+5185 U+7206 U+97F3
-喷音,调音方式,,ejective,U+55B7 U+97F3
-前,调音部位,,front,U+524D
-央,调音部位,,central,U+592E
-后,调音部位,,back,U+540E
-次前,调音部位,,near-front,U+6B21 U+524D
-次后,调音部位,,near-back,U+6B21 U+540E
-闭,调音部位,,close,U+95ED
-次闭,调音部位,,near-close,U+6B21 U+95ED
-半闭,调音部位,,close-mid,U+534A U+95ED
-中,调音部位,,mid,U+4E2D
-半开,调音部位,,open-mid,U+534A U+5F00
-次开,调音部位,,near-open,U+6B21 U+5F00
-开,调音部位,,open,U+5F00
-会厌,调音部位,舌根+会厌,epiglottal,U+4F1A U+538C
-卷舌,调音部位,舌冠+硬腭,retroflex,U+5377 U+820C
-双唇,调音部位,下唇+上唇,bilabial,U+53CC U+5507
-咽,调音部位,舌根+咽,pharyngeal,U+54BD
-唇齿,调音部位,下唇+上齿,labiodental,U+5507 U+9F7F
-喉,调音部位,喉,glottal,U+5589
-小舌,调音部位,舌体+小舌,uvular,U+5C0F U+820C
-硬腭,调音部位,舌体+硬腭,palatal,U+786C U+816D
-软腭,调音部位,舌体+软腭,velar,U+8F6F U+816D
-齿,调音部位,舌冠+齿,dental,U+9F7F
-龈,调音部位,舌冠+龈,alveolar,U+9F88
-龈后,调音部位,舌冠+龈后,postalveolar,U+9F88 U+540E
-双齿,调音部位(ExtIPA),下齿+上齿,bidental,U+53CC U+9F7F
-唇龈,调音部位(ExtIPA),下唇+上龈,labioalveolar,U+5507 U+9F88
-舌唇,调音部位(ExtIPA),舌冠+上唇,linguolabial,U+820C U+5507
-齿唇,调音部位(ExtIPA),下齿+上唇,dentolabial,U+9F7F U+5507
-齿间,调音部位(ExtIPA),舌冠+齿间,interdental,U+9F7F U+95F4
-.,超音段,音节间隔,syllable break,U+002E
-|,超音段,小(音步)组块,minor (foot) group,U+007C
-ˈ,超音段,重音,primary stress,U+02C8
-ˌ,超音段,次重音,secondary stress,U+02CC
-ː,超音段,长,long,U+02D0
-ˑ,超音段,半长,half-lang,U+02D1
-‖,超音段,大(语调)组块,major (intonation) group,U+2016
-◌̆,超音段,超短,extra-short,U+0306
-◌‿◌,超音段,连接(间隔不出现),linking (absence of break),U+203F
-b,辅音,双唇浊爆发音,voiced bilabial plosive,U+0062
-c,辅音,硬腭清爆发音,voiceless palatal plosive,U+0063
-d,辅音,齿/龈浊爆发音,voiceed dental/alveolar plosive,U+0064
-f,辅音,唇齿清擦音,voiceless labiodental fricative,U+0066
-g,辅音,软腭浊爆发音,voiced velar plosive,U+0067
-h,辅音,喉清擦音,voiceless glottal fricative,U+0068
-j,辅音,硬腭浊近音,voiced palatal approximant,U+006A
-k,辅音,软腭清爆发音,voiceless velar plosive,U+006B
-l,辅音,齿/龈边浊近音,voiced dental/alveolar lateral approximant,U+006C
-m,辅音,双唇浊鼻音,voiced bilabial nasal,U+006D
-n,辅音,齿/龈浊鼻音,voiced dental/alveolar nasal,U+006E
-p,辅音,双唇清爆发音,voiceless bilabial plosive,U+0070
-q,辅音,小舌清爆发音,voiceless uvular plosive,U+0071
-r,辅音,齿/龈浊颤音,voiced dental/alveolar trill,U+0072
-s,辅音,龈清擦音,voiceless alveolar fricative,U+0073
-t,辅音,齿/龈清爆发音,voiceless dental/alveolar plosive,U+0074
-v,辅音,唇齿浊擦音,voiced labiodental fricative,U+0076
-x,辅音,软腭清擦音,voiceless velar fricative,U+0078
-z,辅音,龈浊擦音,voiced alveolar fricative,U+007A
-ç,辅音,硬腭清擦音,voiceless palatal fricative,U+00E7
-ð,辅音,齿浊擦音,voiced dental fricative,U+00F0
-ħ,辅音,咽清擦音,voiceless pharyngeal fricative,U+0127
-ŋ,辅音,软腭浊鼻音,voiced velar nasal,U+014B
-ɖ,辅音,卷舌浊爆发音,voiced retroflex plosive,U+0256
-ɟ,辅音,硬腭浊爆发音,voiced palatal plosive,U+025F
-ɡ,辅音,软腭浊爆发音,voiced velar plosive,U+0261
-ɢ,辅音,小舌浊爆发音,voiced uvular plosive,U+0262
-ɣ,辅音,软腭浊擦音,voiced velar fricative,U+0263
-ɦ,辅音,喉浊擦音,voiced glottal fricative,U+0266
-ɬ,辅音,齿/龈边清擦音,voiceless dental/alveolar lateral fricative,U+026C
-ɭ,辅音,卷舌边浊近音,voiced retroflex lateral approximant,U+026D
-ɮ,辅音,齿/龈边浊擦音,voiced dental/alveolar lateral fricative,U+026E
-ɰ,辅音,软腭浊近音,voiced velar approximant,U+0270
-ɱ,辅音,唇齿浊鼻音,voiced labiodental nasal,U+0271
-ɲ,辅音,硬腭浊鼻音,voiced palatal nasal,U+0272
-ɳ,辅音,卷舌浊鼻音,voiced retroflex nasal,U+0273
-ɴ,辅音,小舌浊鼻音,voiced uvular nasal,U+0274
-ɸ,辅音,双唇清擦音,voiceless bilabial fricative,U+0278
-ɹ,辅音,齿/龈浊近音,voice dental/alveolar approximant,U+0279
-ɻ,辅音,卷舌浊近音,voiced retroflex approximant,U+027B
-ɽ,辅音,卷舌浊闪音,voiced retroflex flap,U+027D
-ɾ,辅音,齿/龈浊拍音,voiced dental/alveolar tap,U+027E
-ʀ,辅音,小舌浊颤音,voiced uvular trill,U+0280
-ʁ,辅音,小舌浊擦音,voiced uvular fricative,U+0281
-ʂ,辅音,卷舌清擦音,voiceless retroflex fricative,U+0282
-ʃ,辅音,龈后清擦音,voiceless postalveolar fricative,U+0283
-ʈ,辅音,卷舌清爆发音,voicless retroflex plosive,U+0288
-ʋ,辅音,唇齿浊近音,voiced labiodental approximant,U+028B
-ʎ,辅音,硬腭边浊近音,voiced palatal lateral approximant,U+028E
-ʐ,辅音,卷舌浊擦音,voiced retroflex fricative,U+0290
-ʒ,辅音,龈后浊擦音,voiced postalveolar fricative,U+0292
-ʔ,辅音,喉爆发音,glottal plosive,U+0294
-ʕ,辅音,咽浊擦/近音,voiced pharyngeal fricative/approximant,U+0295
-ʙ,辅音,双唇浊颤音,voiced bilabial trill,U+0299
-ʝ,辅音,硬腭浊擦音,voiced palatal fricative,U+029D
-ʟ,辅音,软腭边浊近音,voiced velar lateral approximant,U+029F
-β,辅音,双唇浊擦音,voiced bilabial,U+03B2
-θ,辅音,齿清擦音,voiceless dental fricative,U+03B8
-χ,辅音,小舌清擦音,voiceless uvular fricative,U+03C7
-ⱱ,辅音,唇齿浊闪音,voiced labiodental flap,U+2C71
-ʩ,辅音(ExtIPA),腭咽清擦音,voiceless velo-pharyngeal fricative,U+02A9
-ʪ,辅音(ExtIPA),龈边央清擦音,voiceless alveolar lateral and median fricative,U+02AA
-ʫ,辅音(ExtIPA),龈边央浊擦音,voiced alveolar lateral and median fricative,U+02AB
-ʬ,辅音(ExtIPA),双唇清碰击音,voiceless bilabial percussive,U+02AC
-ʭ,辅音(ExtIPA),双齿清碰击音,voiceless bidental percussive,U+02AD
-ꞎ,辅音(ExtIPA),卷舌边清擦音,voiceless retroflex lateral fricative,U+A78E
-ꞯ,辅音(ExtIPA),咽清爆发音,voiceless (upper)pharyngeal plosive,U+A7AF
-𝼀,辅音(ExtIPA),腭咽清颤音,voiceless velopharyngeal trill,U+1DF00
-𝼂,辅音(ExtIPA),咽浊爆发音,voiced (upper)pharyngeal plosive,U+1DF02
-𝼄,辅音(ExtIPA),软腭边清擦音,voiceless velar lateral fricative,U+1DF04
-𝼅,辅音(ExtIPA),卷舌边浊擦音,voiced retroflex lateral fricative,U+1DF05
-𝼆,辅音(ExtIPA),硬腭边清擦音,voiceless palatal lateral fricative,U+1DF06
-w,辅音(其他符号),唇-软腭浊近音,voiced labial-velar approximant,U+0077
-ɕ,辅音(其他符号),龈-腭清擦音,voiceless alveolo-palatal fricative,U+0255
-ɥ,辅音(其他符号),唇-硬腭浊近音,voiced labial-palatal approximant,U+0265
-ɧ,辅音(其他符号),龈后-软腭清擦音,voiceless postalveolar-velar fricative,U+0267
-ɺ,辅音(其他符号),龈边浊闪音,voiced alveolar lateral flap,U+027A
-ʍ,辅音(其他符号),唇-软腭清擦音,voiceless labial-velar fricative,U+028D
-ʑ,辅音(其他符号),龈-腭浊擦音,voiced alveolo-palatal fricative,U+0291
-ʜ,辅音(其他符号),会厌清擦音,voiceless epiglottal fricative,U+029C
-ʡ,辅音(其他符号),会厌爆发音,epiglottal plosive,U+02A1
-ʢ,辅音(其他符号),会厌浊擦/近音,voiced epiglottal fricative/approximant,U+02A2
-¡,辅音(其他音，ExtIPA),舌叶下-下龈碰击音,sublaminal lower alveolar percussive,U+00A1
-𝼁,辅音(其他音，ExtIPA),软腭-舌面浊塞音,voiced velodorsal stop,U+1DF01
-𝼃,辅音(其他音，ExtIPA),软腭-舌面清塞音,voiceless velodorsal stop,U+1DF03
-𝼇,辅音(其他音，ExtIPA),软腭-舌面浊鼻塞音,voiced velodorsal nasal stop,U+1DF07
-ȡ,辅音(非官方),龈-腭浊爆发音,voiced alveolo-palatal plosive,U+0221
-ȵ,辅音(非官方),龈-腭浊鼻音,voiced alveolo-palatal nasal,U+0235
-ȶ,辅音(非官方),龈-腭清爆发音,voiceless alveolo-palatal plosive,U+0236
-ɿ,辅音(非官方),成音节齿/龈浊近音(舌尖前不圆唇元音),syllabic voiced dental/alveolar approximant,U+027F
-ʅ,辅音(非官方),成音节卷舌浊近音(舌尖后不圆唇元音),syllabic voiced retroflex approximant,U+0285
-ʮ,辅音(非官方),成音节唇化齿/龈近音(舌尖前圆唇元音),syllabic labialized voiced dental/alveolar approximant,U+02AE
-ʯ,辅音(非官方),成音节唇化卷舌近音(舌尖后圆唇元音),syllabic labialized voiced retroflex approximant,U+02AF
-kʼ,辅音(非肺部气流),软腭喷音,velar ejective,U+006B U+02BC
-pʼ,辅音(非肺部气流),双唇喷音,bilabial ejective,U+0070 U+02BC
-sʼ,辅音(非肺部气流),龈擦喷音,alveolar fricative ejective,U+0073 U+02BC
-tʼ,辅音(非肺部气流),齿/龈喷音,dental/alveolar ejective,U+0074 U+02BC
-ǀ,辅音(非肺部气流),齿啧音,dental click,U+01C0
-ǁ,辅音(非肺部气流),龈边啧音,alveolar lateral click,U+01C1
-ǂ,辅音(非肺部气流),腭龈啧音,palatoalveolar click,U+01C2
-ǃ,辅音(非肺部气流),龈(后)啧音,(post)alveolar click,U+01C3
-ɓ,辅音(非肺部气流),双唇浊内爆音,voiced bilabial implosive,U+0253
-ɗ,辅音(非肺部气流),齿/龈浊内爆音,voiced dental/alveolar implosive,U+0257
-ɠ,辅音(非肺部气流),软腭浊内爆音,voiced velar implosive,U+0260
-ʄ,辅音(非肺部气流),硬腭浊内爆音,voiced palatal implosive,U+0284
-ʘ,辅音(非肺部气流),双唇啧音,bilabial click,U+0298
-ʛ,辅音(非肺部气流),小舌浊内爆音,voiced uvular implosive,U+029B
-◌ʰ,附加符号,送气,aspirated,U+02B0
-◌ʲ,附加符号,腭化,palatalized,U+02B2
-◌ʷ,附加符号,唇化,labialized,U+02B7
-◌ʼ,附加符号,喷音,ejective,U+02BC
-◌˞,附加符号,r音色,rhoticity,U+02DE
-◌ˠ,附加符号,软腭化,velarized,U+02E0
-◌ˡ,附加符号,边除阻,lateral release,U+02E1
-◌ˤ,附加符号,咽化,pharyngealized,U+02E4
-◌̃,附加符号,鼻化,nasalized,U+0303
-◌̈,附加符号,央化,centralized,U+0308
-◌̘,附加符号,舌根偏前,advanced tongue root,U+0318
-◌̙,附加符号,舌根偏后,retracted tongue root,U+0319
-◌̚,附加符号,无闻除阻,no audible release,U+031A
-◌̜,附加符号,略展,less rounded,U+031C
-◌̝,附加符号,偏高,raised,U+031D
-◌̞,附加符号,偏低,lowered,U+031E
-◌̟,附加符号,偏前,advanced,U+031F
-◌̠,附加符号,偏后,retracted,U+0320
-◌̤,附加符号,气声性,breathy voiced,U+0324
-◌̥,附加符号,清化,voiceless,U+0325
-◌̩,附加符号,成音节,syllabic,U+0329
-◌̪,附加符号,齿化,dental,U+032A
-◌̬,附加符号,浊化,voiced,U+032C
-◌̯,附加符号,不成音节,non-syllabic,U+032F
-◌̰,附加符号,嘎裂声性,creaky voiced,U+0330
-◌̴,附加符号,软腭化或咽化,velarized or pharyngealized,U+0334
-◌̹,附加符号,更圆,more rounded,U+0339
-◌̺,附加符号,舌尖性,apical,U+033A
-◌̻,附加符号,舌叶性,laminal,U+033B
-◌̼,附加符号,舌唇,linguolabial,U+033C
-◌̽,附加符号,中央化,mid-centralized,U+033D
-◌ⁿ,附加符号,鼻除阻,nasal release,U+207F
-\,附加符号(ExtIPA),重复发音,reiteration,U+005C
-↓,附加符号(ExtIPA),吸气音,ingressive airflow,U+2193
-◌͇,附加符号(ExtIPA),龈化,alveolarized,U+0347
-◌͈,附加符号(ExtIPA),强式发音,strong articulation,U+0348
-◌͉,附加符号(ExtIPA),弱式发音,weak articulation,U+0349
-◌͊,附加符号(ExtIPA),去鼻化,denasal,U+034A
-◌͋,附加符号(ExtIPA),带摩擦的鼻漏气,fricative nasal escape,U+034B
-◌͌,附加符号(ExtIPA),腭咽摩擦,velopharyngeal friction,U+034C
-◌͍,附加符号(ExtIPA),展唇,labial spreading,U+034D
-◌͎,附加符号(ExtIPA),哨音,whistled articulation,U+034E
-◌͔,附加符号(ExtIPA),主音姿右偏,main gesture offset right,U+0354
-◌͕,附加符号(ExtIPA),主音姿左偏,main gesture offset left,U+0355
-◌͢◌,附加符号(ExtIPA),滑动发音,sliding articulation,U+0362
-◌𐞐,附加符号(ExtIPA),腭咽摩擦,velopharyngeal friction,U+10790
+(()),节奏、不确定音等(ExtIPA),无关发音,extraneous noise,,0028 0028 0029 0029
+(),节奏、不确定音等(ExtIPA),静默发音,silent articulation,,0028 0029
+(.),节奏、不确定音等(ExtIPA),短停顿,short pause,,0028 002E 0029
+(..),节奏、不确定音等(ExtIPA),中停顿,medium pause,,0028 002E 002E 0029
+(...),节奏、不确定音等(ExtIPA),长停顿,long pause,,0028 002E 002E 002E 0029
+*,其他音(ExtIPA),无可用符号的音,sound with no available symbol,,002A
+.,超音段,音节间隔,syllable break,,002E
+\,附加符号(ExtIPA),重复发音,reiteration,,005C
+a,元音,开前不圆唇元音,open front unrounded vowel,,0061
+allegro,节奏、不确定音等(ExtIPA),快速言语,fast speech,,0061 006C 006C 0065 0067 0072 006F
+b,辅音,双唇浊爆发音,voiced bilabial plosive,,0062
+C,发声类型(VoQS),嘎裂,creak,,0043
+c,辅音,硬腭清爆发音,voiceless palatal plosive,,0063
+C!,发声类型(VoQS),糙嘎裂,harsh creak,,0043 0021
+d,辅音,齿/龈浊爆发音,voiceed dental/alveolar plosive,,0064
+e,元音,半闭前不圆唇元音,close-mid front unrounded vowel,,0065
+F,发声类型(VoQS),假声,falsetto,,0046
+f,辅音,唇齿清擦音,voiceless labiodental fricative,,0066
+F!,发声类型(VoQS),糙假声,harsh falsetto,,0046 0021
+F̣,发声类型(VoQS),耳语假声,whispery falsetto,,0046 0323
+F̰,发声类型(VoQS),嘎裂假声,creaky falsetto,,0046 0330
+F̰̣,发声类型(VoQS),耳语嘎裂假声,whispery creaky falsetto,,0046 0330 0323
+F̰̣!,发声类型(VoQS),糙耳语嘎裂假声,harsh whispery creaky falsetto,,0046 0330 0323 0021
+g,辅音,软腭浊爆发音,voiced velar plosive,ɡ,0067
+h,辅音,喉清擦音,voiceless glottal fricative,,0068
+i,元音,闭前不圆唇元音,close front unrounded vowel,,0069
+j,辅音,硬腭浊近音,voiced palatal approximant,,006A
+J̝,喉上形态：颌和舌的形态(VoQS),颌位偏闭声,close-jaw voice ,,004A 031D
+J̞,喉上形态：颌和舌的形态(VoQS),颌位偏开声,open-jaw voice,,004A 031E
+J̟,喉上形态：颌和舌的形态(VoQS),颌位突出声,protruded-jaw voice,,004A 031F
+J͔,喉上形态：颌和舌的形态(VoQS),颌位偏右声,right offset-jaw voice,,004A 0354
+J͕,喉上形态：颌和舌的形态(VoQS),颌位偏左声,left offset-jaw voice ,,004A 0355
+k,辅音,软腭清爆发音,voiceless velar plosive,,006B
+kʼ,辅音(非肺部气流),软腭喷音,velar ejective,,006B 02BC
+l,辅音,齿/龈边浊近音,voiced dental/alveolar lateral approximant,,006C
+L̝,喉位高度(VoQS),喉位偏高声,raised-larynx voice,,004C 031D
+L̞,喉位高度(VoQS),喉位偏低声,lowered-larynx voice,,004C 031E
+m,辅音,双唇浊鼻音,voiced bilabial nasal,,006D
+n,辅音,齿/龈浊鼻音,voiced dental/alveolar nasal,,006E
+o,元音,半闭后圆唇元音,close-mid back rounded vowel,,006F
+p,辅音,双唇清爆发音,voiceless bilabial plosive,,0070
+pʼ,辅音(非肺部气流),双唇喷音,bilabial ejective,,0070 02BC
+q,辅音,小舌清爆发音,voiceless uvular plosive,,0071
+r,辅音,齿/龈浊颤音,voiced dental/alveolar trill,,0072
+s,辅音,龈清擦音,voiceless alveolar fricative,,0073
+sʼ,辅音(非肺部气流),龈擦喷音,alveolar fricative ejective,,0073 02BC
+t,辅音,齿/龈清爆发音,voiceless dental/alveolar plosive,,0074
+tʼ,辅音(非肺部气流),齿/龈喷音,dental/alveolar ejective,,0074 02BC
+u,元音,闭后圆唇元音,close back rounded vowel,,0075
+V,发声类型(VoQS),常态浊声,modal voice,,0056
+v,辅音,唇齿浊擦音,voiced labiodental fricative,,0076
+V!,发声类型(VoQS),糙声,harsh voice,,0056 0021
+Vʲ,喉上形态：舌部形态(VoQS),腭化声,palatalized voice,,0056 02B2
+Vʶ,喉上形态：舌部形态(VoQS),小舌化声,uvularized voice,,0056 02B6
+Vʷ,喉上形态：唇部形态(VoQS),唇化声（闭圆唇）,labialized voice (close rounded) ,,0056 02B7
+V˞ ,喉上形态：舌部形态(VoQS),卷舌声,retroflex voice,,0056 02DE 0020
+Vˠ,喉上形态：舌部形态(VoQS),软腭化声,velarized voice ,,0056 02E0
+Vˤ,喉上形态：舌部形态(VoQS),咽化声,pharyngealized voice ,,0056 02E4
+V̙ˤ,喉上形态：舌部形态(VoQS),喉–咽化声,laryngo-pharyngealized voice,,0056 0319 02E4
+V̤,发声类型(VoQS),气声,breathy voice,,0056 0324
+V̪,喉上形态：舌部形态(VoQS),齿化声,dentalized voice ,,0056 032A
+V̬‼,发声类型(VoQS),复音,diplophonia,,0056 032C 203C
+V̰,发声类型(VoQS),嘎裂声,creaky voice,,0056 0330
+V̰!,发声类型(VoQS),糙嘎裂声,harsh creaky voice,,0056 0330 0021
+V̰̣,发声类型(VoQS),耳语嘎裂声,whispery creaky voice,,0056 0330 0323
+V̰̣!,发声类型(VoQS),糙耳语嘎裂声,harsh whispery creaky voice,,0056 0330 0323 0021
+V̺,喉上形态：舌部形态(VoQS),舌尖化声,linguo-apicalized voice,,0056 033A
+V̻,喉上形态：舌部形态(VoQS),舌叶化声,linguo-laminalized voice ,,0056 033B
+V͇,喉上形态：舌部形态(VoQS),龈化声,alveolarized voice,,0056 0347
+V͇ʲ,喉上形态：舌部形态(VoQS),腭–龈化声,palato-alveolarized voice ,,0056 0347 02B2
+V͈,发声类型(VoQS),挤喉发声/紧声,pressed phonation/tight voice,,0056 0348
+V͉,发声类型(VoQS),弛/松声,slack/lax voice,,0056 0349
+V͊,喉上形态：软腭状态(VoQS),去鼻化声,denasalized voice ,,0056 034A
+V͍,喉上形态：唇部形态(VoQS),展唇声,spread-lip voice,,0056 034D
+Vᶹ,喉上形态：唇部形态(VoQS),唇齿化声,labio-dentalized voice ,,0056 1DB9
+V‼,发声类型(VoQS),室襞性发声,ventricular phonation,,0056 203C
+Vꟸ,喉上形态：舌部形态(VoQS),咽门化声,faucalized voice ,,0056 A7F8
+Vꟹ,喉上形态：唇部形态(VoQS),唇化声（开圆唇）,labialized voice (open rounded),,0056 A7F9
+V𐞀,发声类型(VoQS),杓状会厌襞性发声,aryepiglottic phonation,,0056 10780
+W,发声类型(VoQS),耳语,whisper,,0057
+w,辅音(其他符号),唇-软腭浊近音,voiced labial-velar approximant,,0077
+x,辅音,软腭清擦音,voiceless velar fricative,,0078
+y,元音,闭前圆唇元音,close front rounded vowel,,0079
+z,辅音,龈浊擦音,voiced alveolar fricative,,007A
+{accelerando accelerando},节奏、不确定音等(ExtIPA),渐快言语,accelerando speech,,007B 0061 0063 0063 0065 006C 0065 0072 0061 006E 0064 006F 0020 0061 0063 0063 0065 006C 0065 0072 0061 006E 0064 006F 007D
+{crescendo crescendo},节奏、不确定音等(ExtIPA),渐强言语,crescendo speech,,007B 0063 0072 0065 0073 0063 0065 006E 0064 006F 0020 0063 0072 0065 0073 0063 0065 006E 0064 006F 007D
+{diminuendo diminuendo},节奏、不确定音等(ExtIPA),渐弱言语,diminuendo speech,,007B 0064 0069 006D 0069 006E 0075 0065 006E 0064 006F 0020 0064 0069 006D 0069 006E 0075 0065 006E 0064 006F 007D
+{f f},节奏、不确定音等(ExtIPA),大声言语,loud speech,,007B 0066 0020 0066 007D
+{ff ff},节奏、不确定音等(ExtIPA),更大声言语,louder speech,,007B 0066 0066 0020 0066 0066 007D
+{lento lento},节奏、不确定音等(ExtIPA),慢速言语,slow speech,,007B 006C 0065 006E 0074 006F 0020 006C 0065 006E 0074 006F 007D
+{p p},节奏、不确定音等(ExtIPA),小声言语,quiet speech,,007B 0070 0020 0070 007D
+{pp pp},节奏、不确定音等(ExtIPA),更小声言语,quieter speech,,007B 0070 0070 0020 0070 0070 007D
+{ralentando ralentando},节奏、不确定音等(ExtIPA),渐慢言语,ralentando speech,,007B 0072 0061 006C 0065 006E 0074 0061 006E 0064 006F 0020 0072 0061 006C 0065 006E 0074 0061 006E 0064 006F 007D
+|,超音段,小(音步)组块,minor (foot) group,,007C
+¡,辅音(其他音，ExtIPA),舌叶下-下龈碰击音,sublaminal lower alveolar percussive,,00A1
+²,声调(非官方),低平调(数字式声调),low level tone (Numeric Tone),,00B2
+³,声调(非官方),中平调(数字式声调),mid level tone (Numeric Tone),,00B3
+³⁴²,声调(非官方),升降调(数字式声调),rising-falling contour tone (Numeric Tone),,00B3 2074 00B2
+³⁵,声调(非官方),高升调(数字式声调),high-rising contour tone (Numeric Tone),,00B3 2075
+¹,声调(非官方),超低平调(数字式声调),extra low level tone (Numeric Tone),,00B9
+¹³,声调(非官方),低升调(数字式声调),low rising contour tone (Numeric Tone),,00B9 00B3
+¹⁵,声调(非官方),升调(数字式声调),rising contour tone (Numeric Tone),,00B9 2075
+æ,元音,次开前不圆唇元音,near-open front unrounded vowel,,00E6
+ç,辅音,硬腭清擦音,voiceless palatal fricative,,00E7
+ð,辅音,齿浊擦音,voiced dental fricative,,00F0
+ø,元音,半闭前圆唇元音,close-mid front rounded vowel,,00F8
+ħ,辅音,咽清擦音,voiceless pharyngeal fricative,,0127
+ŋ,辅音,软腭浊鼻音,voiced velar nasal,,014B
+œ,元音,半开前圆唇元音,open-mid front rounded vowel,,0153
+Œ,气流类型(VoQS),食管气流,œsophageal airstream,,0152
+ƈ,辅音(非官方),硬腭清内爆音,voiceless palatal implosive,ʄ̥,0188
+ƙ,辅音(非官方),软腭清内爆音,voiceless velar implosive,ɠ̥,0199
+ƥ,辅音(非官方),双唇清内爆音,voiceless bilabial implosive,ɓ̥,01A5
+ƫ,辅音(已弃用),腭化的齿/龈清爆发音,palatalized voiceless dental/alveolar plosive,tʲ,01AB
+ƭ,辅音(非官方),齿/龈清内爆音,voiceless dental/alveolar implosive,ɗ̥,01AD
+ǀ,辅音(非肺部气流),齿啧音,dental click,,01C0
+ǁ,辅音(非肺部气流),龈边啧音,alveolar lateral click,,01C1
+ǂ,辅音(非肺部气流),腭龈啧音,palatoalveolar click,,01C2
+ǃ,辅音(非肺部气流),龈(后)啧音,(post)alveolar click,,01C3
+ȡ,辅音(非官方),龈-腭浊爆发音,voiced alveolo-palatal plosive,,0221
+ȵ,辅音(非官方),龈-腭浊鼻音,voiced alveolo-palatal nasal,,0235
+ȶ,辅音(非官方),龈-腭清爆发音,voiceless alveolo-palatal plosive,,0236
+ɐ,元音,次开央元音,near-open central vowel,,0250
+ɑ,元音,开后不圆唇元音,open back unrounded vowel,,0251
+ɒ,元音,开后圆唇元音,open back rounded vowel,,0252
+ɓ,辅音(非肺部气流),双唇浊内爆音,voiced bilabial implosive,,0253
+ɔ,元音,半开后圆唇元音,open-mid back rounded vowel,,0254
+ɕ,辅音(其他符号),龈-腭清擦音,voiceless alveolo-palatal fricative,,0255
+ɖ,辅音,卷舌浊爆发音,voiced retroflex plosive,,0256
+ɗ,辅音(非肺部气流),齿/龈浊内爆音,voiced dental/alveolar implosive,,0257
+ɘ,元音,半闭央不圆唇元音,close-mid central unrounded vowel,,0258
+ə,元音,中央元音,mid central vowel(schwa),,0259
+ɚ,元音,r音色的中央元音,rhoticity mid central vowel,,025A
+ɛ,元音,半开前不圆唇元音,open-mid front unrounded vowel,,025B
+ɜ,元音,半开央不圆唇元音,open-mid central unrounded vowel,,025C
+ɝ,元音,r音色的半开央不圆唇元音,rhoticity open-mid central unrounded vowel,,025D
+ɞ,元音,半开央圆唇元音,open-mid central rounded vowel,,025E
+ɟ,辅音,硬腭浊爆发音,voiced palatal plosive,,025F
+ɠ,辅音(非肺部气流),软腭浊内爆音,voiced velar implosive,,0260
+ɡ,辅音,软腭浊爆发音,voiced velar plosive,,0261
+ɢ,辅音,小舌浊爆发音,voiced uvular plosive,,0262
+ɣ,辅音,软腭浊擦音,voiced velar fricative,,0263
+ɤ,元音,半闭后不圆唇元音,close-mid back unrounded vowel,,0264
+ɥ,辅音(其他符号),唇-硬腭浊近音,voiced labial-palatal approximant,,0265
+ɦ,辅音,喉浊擦音,voiced glottal fricative,,0266
+ɧ,辅音(其他符号),龈后-软腭清擦音,voiceless postalveolar-velar fricative,,0267
+ɨ,元音,闭央不圆唇元音,close central unrounded vowel,,0268
+ɪ,元音,次闭次前不圆唇元音,near-close near-front unrounded vowel,,026A
+ɫ,辅音,软腭化或咽化的齿/龈边浊近音,velarized or pharyngealized voiced dental/alveolar lateral approximant, ,026B
+ɬ,辅音,齿/龈边清擦音,voiceless dental/alveolar lateral fricative,,026C
+ɭ,辅音,卷舌边浊近音,voiced retroflex lateral approximant,,026D
+ɮ,辅音,齿/龈边浊擦音,voiced dental/alveolar lateral fricative,,026E
+ɯ,元音,闭后不圆唇元音,close back unrounded vowel,,026F
+ɰ,辅音,软腭浊近音,voiced velar approximant,,0270
+ɱ,辅音,唇齿浊鼻音,voiced labiodental nasal,,0271
+ɲ,辅音,硬腭浊鼻音,voiced palatal nasal,,0272
+ɳ,辅音,卷舌浊鼻音,voiced retroflex nasal,,0273
+ɴ,辅音,小舌浊鼻音,voiced uvular nasal,,0274
+ɵ,元音,半闭央圆唇元音,close-mid central rounded vowel,,0275
+ɶ,元音,开前圆唇元音,open front rounded vowel,,0276
+ɸ,辅音,双唇清擦音,voiceless bilabial fricative,,0278
+ɹ,辅音,齿/龈浊近音,voice dental/alveolar approximant,,0279
+ɺ,辅音(其他符号),龈边浊闪音,voiced alveolar lateral flap,,027A
+ɻ,辅音,卷舌浊近音,voiced retroflex approximant,,027B
+ɼ,辅音(已弃用),浊擦颤音,voiced fricative trill,,027C
+ɽ,辅音,卷舌浊闪音,voiced retroflex flap,,027D
+ɾ,辅音,齿/龈浊拍音,voiced dental/alveolar tap,,027E
+ɿ,辅音(非官方),成音节齿/龈浊近音(舌尖前不圆唇元音),syllabic voiced dental/alveolar approximant,,027F
+ʀ,辅音,小舌浊颤音,voiced uvular trill,,0280
+ʁ,辅音,小舌浊擦音,voiced uvular fricative,,0281
+ʂ,辅音,卷舌清擦音,voiceless retroflex fricative,,0282
+ʃ,辅音,龈后清擦音,voiceless postalveolar fricative,,0283
+ʄ,辅音(非肺部气流),硬腭浊内爆音,voiced palatal implosive,,0284
+ʅ,辅音(非官方),舌尖后不圆唇元音,syllabic voiced retroflex approximant,,0285
+ʆ,辅音(已弃用),腭化的龈后清擦音,palatalized voiceless postalveolar fricative,ʃʲ,0286
+ʈ,辅音,卷舌清爆发音,voicless retroflex plosive,,0288
+ʉ,元音,闭央圆唇元音,close central rounded vowel,,0289
+ʊ,元音,次闭次后圆唇元音,near-close near-back rounded vowel,,028A
+ʋ,辅音,唇齿浊近音,voiced labiodental approximant,,028B
+ʌ,元音,半开后不圆唇元音,open-mid back unrounded vowel,,028C
+ʍ,辅音(其他符号),唇-软腭清擦音,voiceless labial-velar fricative,,028D
+ʎ,辅音,硬腭边浊近音,voiced palatal lateral approximant,,028E
+ʏ,元音,次闭次前圆唇元音,near-close near-front rounded vowel,,028F
+ʐ,辅音,卷舌浊擦音,voiced retroflex fricative,,0290
+ʑ,辅音(其他符号),龈-腭浊擦音,voiced alveolo-palatal fricative,,0291
+ʒ,辅音,龈后浊擦音,voiced postalveolar fricative,,0292
+ʓ,辅音(已弃用),腭化的龈后浊擦音,palatalized voiced postalveolar fricative,ʒʲ,0293
+ʔ,辅音,喉爆发音,glottal plosive,,0294
+ʕ,辅音,咽浊擦/近音,voiced pharyngeal fricative/approximant,,0295
+ʘ,辅音(非肺部气流),双唇啧音,bilabial click,,0298
+ʙ,辅音,双唇浊颤音,voiced bilabial trill,,0299
+ʛ,辅音(非肺部气流),小舌浊内爆音,voiced uvular implosive,,029B
+ʜ,辅音(其他符号),会厌清擦音,voiceless epiglottal fricative,,029C
+ʝ,辅音,硬腭浊擦音,voiced palatal fricative,,029D
+ʟ,辅音,软腭边浊近音,voiced velar lateral approximant,,029F
+ʠ,辅音(非官方),双唇清内爆音,voiceless uvular implosive,ʛ̥,02A0
+ʡ,辅音(其他符号),会厌爆发音,epiglottal plosive,,02A1
+ʢ,辅音(其他符号),会厌浊擦/近音,voiced epiglottal fricative/approximant,,02A2
+ʣ,辅音(非官方),龈浊塞擦音,voiced alveolar affricate,dz/d͜z/d͡z,02A3
+ʤ,辅音(非官方),龈后浊塞擦音,voiced postalveolar affricate,dʒ/d͡ʒ/d͜ʒ,02A4
+ʥ,辅音(非官方),龈-腭浊塞擦音,voiced alveolo-palatal affricate,dʑ/d͜ʑ/d͡ʑ,02A5
+ʦ,辅音(非官方),龈清塞擦音,voiceless alveolar affricate,ts/t͜s/t͡s,02A6
+ʧ,辅音(非官方),龈后清塞擦音,voiceless postalveolar affricate,tʃ/t͡ʃ/t͜ʃ,02A7
+ʨ,辅音(非官方),龈-腭清塞擦音,voiceless alveolo-palatal affricate,tɕ/t͜ɕ/t͡ɕ,02A8
+ʩ,辅音(ExtIPA),腭咽清擦音,voiceless velo-pharyngeal fricative,,02A9
+ʪ,辅音(ExtIPA),龈边央清擦音,voiceless alveolar lateral and median fricative,,02AA
+ʫ,辅音(ExtIPA),龈边央浊擦音,voiced alveolar lateral and median fricative,,02AB
+ʬ,辅音(ExtIPA),双唇清碰击音,voiceless bilabial percussive,,02AC
+ʭ,辅音(ExtIPA),双齿清碰击音,voiceless bidental percussive,,02AD
+ʮ,辅音(非官方),舌尖前圆唇元音,syllabic labialized voiced dental/alveolar approximant,ɹ̩ʷ/ɹ̟̍ʷ/ɿʷ,02AE
+ʯ,辅音(非官方),舌尖后圆唇元音,syllabic labialized voiced retroflex approximant,ɻ̍ʷ/ʅʷ,02AF
+ʰ◌,清浊与送气(ExtIPA),前送气,pre-aspiration,,02B0
+ˈ,超音段,重音,primary stress,,02C8
+ˌ,超音段,次重音,secondary stress,,02CC
+ː,超音段,长,long,,02D0
+ˑ,超音段,半长,half-lang,,02D1
+˥,声调与词重调,超高平调(赵元任声调),extra high level tone (Chao Letter),,02E5
+˥˩,声调与词重调,降调(赵元任声调),falling contour tone (Chao Letter),,02E5 02E9
+˦,声调与词重调,高平调(赵元任声调),high level tone (Chao Letter),,02E6
+˧,声调与词重调,中平调(赵元任声调),mid level tone (Chao Letter),,02E7
+˧˥,声调与词重调,高升调(赵元任声调),high rising contour tone (Chao Letter),,02E7 02E5
+˧˦˨,声调与词重调,升降调(赵元任声调),rising-falling contour tone (Chao Letter),,02E7 02E6 02E8
+˨,声调与词重调,低平调(赵元任声调),low level tone (Chao Letter),,02E8
+˩,声调与词重调,超低平调(赵元任声调),extra low level tone (Chao Letter),,02E9
+˩˥,声调与词重调,升调(赵元任声调),rising contour tone (Chao Letter),,02E9 02E5
+˩˧,声调与词重调,低升调(赵元任声调),low rising contour tone (Chao Letter),,02E9 02E7
+ˬ◌,清浊与送气(ExtIPA),前浊化,pre-voicing,,02EC
+β,辅音,双唇浊擦音,voiced bilabial,,03B2
+Θ,喉上形态：颌和舌的形态(VoQS),舌突出声,protruded-tongue voice,,0398
+θ,辅音,齿清擦音,voiceless dental fricative,,03B8
+χ,辅音,小舌清擦音,voiceless uvular fricative,,03C7
+И,发声类型(VoQS),电子喉发声,electrolarynx phonation,,0418
+Ю,气流类型(VoQS),气管–食管言语,tracheo-œsophageal speech,,042E
+ᴀ,元音(非官方),开央不圆唇元音,open central unrounded vowel,ä/ɐ̞,1D00
+ᴇ,元音(非官方),中前不圆唇元音,mid front unrounded vowel,e̞,1D07
+ᵭ,辅音(已弃用),软腭化或咽化的齿/龈浊爆发音,velarized or pharyngealized voiced dental/alveolar plosive,,1D6D
+ᵶ,辅音(已弃用),软腭化或咽化的龈浊擦音,velarized or pharyngealized voiced alveolar fricative,,1D76
+ᶁ,辅音(已弃用),腭化的齿/龈浊爆发音,palatalized voiced dental/alveolar plosive,dʲ,1D81
+Ṽ,喉上形态：软腭状态(VoQS),鼻化声,nasalized voice,,1E7C
+Ṿ,发声类型(VoQS),耳语声,whispery voice,,1E7E
+Ṿ!,发声类型(VoQS),糙耳语声,harsh whispery voice,,1E7E 0021
+Ṿ‼,发声类型(VoQS),耳语室襞性发声,whispery ventricular phonation,,1E7E 203C
+‖,超音段,大(语调)组块,major (intonation) group,,2016
+⁴,声调(非官方),高平调(数字式声调),high level tone (Numeric Tone),,2074
+⁵,声调(非官方),超高平调(数字式声调),extra high level tone (Num,,2075
+⁵¹,声调(非官方),降调(数字式声调),rising contour tone,,2075 00B9
+ↀ,气流类型(VoQS),颊气流,buccal airstream,,2180
+↓,附加符号(ExtIPA),吸气音,ingressive airflow,,2193
+↗,声调与词重调,整体上升,global rise,,2197
+↘,声调与词重调,整体下降,global fall,,2198
+Ⓒ,节奏、不确定音等(ExtIPA),不确定的辅音,indeterminate consonant,,24B8
+Ⓕ,节奏、不确定音等(ExtIPA),不确定的擦音,indeterminate fricative,,24BB
+Ⓖ,节奏、不确定音等(ExtIPA),不确定的滑音,indeterminate glide,,24BC
+Ⓛ,节奏、不确定音等(ExtIPA),不确定的流音,indeterminate liquid,,24C1
+Ⓝ,节奏、不确定音等(ExtIPA),不确定的鼻音,indeterminate nasal,,24C3
+Ⓟ,节奏、不确定音等(ExtIPA),不确定的爆发音,indeterminate plosive,,24C5
+Ⓡ,节奏、不确定音等(ExtIPA),不确定的r类音或共鸣音,indeterminate rhotic/resonant,,24C7
+Ⓢ,节奏、不确定音等(ExtIPA),不确定的咝音,indeterminate sibilant,,24C8
+Ⓣ,节奏、不确定音等(ExtIPA),不确定的声调,indeterminate tone,,24C9
+Ⓥ,节奏、不确定音等(ExtIPA),不确定的元音,indeterminate vowel,,24CB
+○,节奏、不确定音等(ExtIPA),不确定的音,indeterminate sound,,25CB
+◌ʰ,附加符号,送气,aspirated,,02B0
+◌ʲ,附加符号,腭化,palatalized,,02B2
+◌ʷ,附加符号,唇化,labialized,,02B7
+◌ʻ,附标(已弃用),送气,aspirated,◌ʰ,02BB
+◌ʼ,附加符号,喷音,ejective,,02BC
+◌˞,附加符号,r音色,rhoticity,,02DE
+◌ˠ,附加符号,软腭化,velarized,,02E0
+◌ˡ,附加符号,边除阻,lateral release,,02E1
+◌ˤ,附加符号,咽化,pharyngealized,,02E4
+◌ˬ,清浊与送气(ExtIPA),后浊化,post-voicing,,02EC
+◌˭,清浊与送气(ExtIPA),不送气,unaspirated,,02ED
+◌̀,声调与词重调,低平调(附标式声调),low level tone (Accent Mark),,0300
+◌́,声调与词重调,高平调(附标式声调),high level tone (Accent Mark),,0301
+◌̂,声调与词重调,降调(附标式声调),rising contour tone (Accent Mark),,0302
+◌̃,附加符号,鼻化,nasalized,,0303
+◌̄,声调与词重调,中平调(附标式声调),mid level tone (Accent Mark),,0304
+◌̆,超音段,超短,extra-short,,0306
+◌̈,附加符号,央化,centralized,,0308
+◌̋,声调与词重调,超高平调(附标式声调),extra high level tone (Accent Mark),,030B
+◌̌,声调与词重调,升调(附标式声调),rising contour tone (Accent Mark),,030C
+◌̏,声调与词重调,超低(附标式声调),extra low level tone (Accent Mark),,030F
+◌̘,附加符号,舌根偏前,advanced tongue root,,0318
+◌̙,附加符号,舌根偏后,retracted tongue root,,0319
+◌̚,附加符号,无闻除阻,no audible release,,031A
+◌̜,附加符号,略展,less rounded,,031C
+◌̝,附加符号,偏高,raised,,031D
+◌̞,附加符号,偏低,lowered,,031E
+◌̟,附加符号,偏前,advanced,,031F
+◌̠,附加符号,偏后,retracted,,0320
+◌̤,附加符号,气声性,breathy voiced,,0324
+◌̥,附加符号,清化,voiceless,,0325
+◌̩,附加符号,成音节,syllabic,,0329
+◌̪,附加符号,齿化,dental,,032A
+◌̬,附加符号,浊化,voiced,,032C
+◌̯,附加符号,不成音节,non-syllabic,,032F
+◌̰,附加符号,嘎裂声性,creaky voiced,,0330
+◌̴,附加符号,软腭化或咽化,velarized or pharyngealized,,0334
+◌̹,附加符号,更圆,more rounded,,0339
+◌̺,附加符号,舌尖性,apical,,033A
+◌̻,附加符号,舌叶性,laminal,,033B
+◌̼,附加符号,舌唇,linguolabial,,033C
+◌̽,附加符号,中央化,mid-centralized,,033D
+◌͇,附加符号(ExtIPA),龈化,alveolarized,,0347
+◌͈,附加符号(ExtIPA),强式发音,strong articulation,,0348
+◌͉,附加符号(ExtIPA),弱式发音,weak articulation,,0349
+◌͊,附加符号(ExtIPA),去鼻化,denasal,,034A
+◌͋,附加符号(ExtIPA),带摩擦的鼻漏气,fricative nasal escape,,034B
+◌͌,附加符号(ExtIPA),腭咽摩擦,velopharyngeal friction,,034C
+◌͍,附加符号(ExtIPA),展唇,labial spreading,,034D
+◌͎,附加符号(ExtIPA),哨音,whistled articulation,,034E
+◌͔,附加符号(ExtIPA),主音姿右偏,main gesture offset right,,0354
+◌͕,附加符号(ExtIPA),主音姿左偏,main gesture offset left,,0355
+◌͜◌,其他符号,下连音符,tie bar (below),,035C
+◌͡◌,其他符号,上连音符,tie bar (above),,0361
+◌͢◌,附加符号(ExtIPA),滑动发音,sliding articulation,,0362
+◌᪽̥,清浊与送气(ExtIPA),部分清化,partial devoicing,,1ABD 0325
+◌᪽̬,清浊与送气(ExtIPA),部分浊化,partial voicing,,1ABD 032C
+◌᫃̥,清浊与送气(ExtIPA),头部清化,initial partial devoicing,,1AC3 0325
+◌᫃̬,清浊与送气(ExtIPA),头部浊化,initial partial voicing,,1AC3 032C
+◌᫄̥,清浊与送气(ExtIPA),尾部清化,final partial devoicing,,1AC4 0325
+◌᫄̬,清浊与送气(ExtIPA),尾部浊化,final partial voicing,,1AC4 032C
+◌᷄,声调与词重调,高升调(附标式声调),high rising contour tone (Accent Mark),,1DC4
+◌᷅,声调与词重调,低升调(附标式声调),low rising contour tone (Accent Mark),,1DC5
+◌᷈,声调与词重调,升降调(附标式声调),rising-falling contour tone (Accent Mark),,1DC8
+◌‿◌,超音段,连接(间隔不出现),linking (absence of break),,203F
+◌ⁿ,附加符号,鼻除阻,nasal release,,207F
+◌𐞐,附加符号(ExtIPA),腭咽摩擦,velopharyngeal friction,,10790
+ⱱ,辅音,唇齿浊闪音,voiced labiodental flap,,2C71
+中,调音部位,,mid,,4E2D
+会厌,调音部位,舌根+会厌,epiglottal,,4F1A 538C
+元音,调音方式,发音时气流在声道不受到阻碍的音，与“辅音”相对,vowel,,5143 97F3
+内爆音,调音方式,,implosive,,5185 7206 97F3
+前,调音部位,,front,,524D
+半开,调音部位,,open-mid,,534A 5F00
+半闭,调音部位,,close-mid,,534A 95ED
+卷舌,调音部位,舌冠+硬腭,retroflex,,5377 820C
+双唇,调音部位,下唇+上唇,bilabial,,53CC 5507
+双齿,调音部位(ExtIPA),下齿+上齿,bidental,,53CC 9F7F
+后,调音部位,,back,,540E
+咽,调音部位,舌根+咽,pharyngeal,,54BD
+唇齿,调音部位,下唇+上齿,labiodental,,5507 9F7F
+唇龈,调音部位(ExtIPA),下唇+上龈,labioalveolar,,5507 9F88
+啧音,调音方式,,click,,5567 97F3
+喉,调音部位,喉,glottal,,5589
+喷音,调音方式,,ejective,,55B7 97F3
+塞擦音,调音方式,发音时，气流在声道的某个部位先完全阻塞，随机打开一条缝隙，让气流摩擦而过,affricate,,585E 64E6 97F3
+央,调音部位,,central,,592E
+小舌,调音部位,舌体+小舌,uvular,,5C0F 820C
+开,调音部位,,open,,5F00
+拍音,调音方式,发音时，一主动发音器官快速碰触一下另一发音器官，且两器官垂直,tap,,62CD 97F3
+擦音,调音方式,发音时，气流在声道的某个部位受到不完全阻塞，只是通道变窄，气流摩擦而过,fricative,,64E6 97F3
+次前,调音部位,,near-front,,6B21 524D
+次后,调音部位,,near-back,,6B21 540E
+次开,调音部位,,near-open,,6B21 5F00
+次闭,调音部位,,near-close,,6B21 95ED
+爆发音,调音方式,发音时，气流在声道的某个部位受到完全阻塞，经过短暂保持，阻塞部位突然松开，气流冲出口腔。包含成阻、持阻、除阻三个过程。,plosive,,7206 53D1 97F3
+硬腭,调音部位,舌体+硬腭,palatal,,786C 816D
+舌唇,调音部位(ExtIPA),舌冠+上唇,linguolabial,,820C 5507
+软腭,调音部位,舌体+软腭,velar,,8F6F 816D
+辅音,调音方式,发音时气流在声道受到阻碍的音，与“元音”相对,consonant,,8F85 97F3
+近音,调音方式,发音时阻碍较小，不足以形成摩擦噪声，但发音阻碍比元音要大,approximant,,8FD1 97F3
+通音,调音方式,发音时，气流在声道不受到完全阻塞，包含擦音、近音和元音,continuant,,901A 97F3
+闪音,调音方式,发音时，一主动发音器官快速碰触一下另一发音器官，且两器官平行,flap,,95EA 97F3
+闭,调音部位,,close,,95ED
+颤音,调音方式,发音时，一调音器官不断快速碰触另一发音器官,trill,,98A4 97F3
+鼻音,调音方式,发音时，气流到达口腔时，软腭下降，气流从鼻腔流出,nasal,,9F3B 97F3
+齿,调音部位,舌冠+齿,dental,,9F7F
+齿唇,调音部位(ExtIPA),下齿+上唇,dentolabial,,9F7F 5507
+齿间,调音部位(ExtIPA),舌冠+齿间,interdental,,9F7F 95F4
+龈,调音部位,舌冠+龈,alveolar,,9F88
+龈后,调音部位,舌冠+龈后,postalveolar,,9F88 540E
+ꜛ,声调与词重调,升阶,upstep,,A71B
+ꜜ,声调与词重调,降阶,downstep,,A71C
+ꞎ,辅音(ExtIPA),卷舌边清擦音,voiceless retroflex lateral fricative,,A78E
+ꞯ,辅音(ExtIPA),咽清爆发音,voiceless (upper)pharyngeal plosive,,A7AF
+ꟿ,发声类型(VoQS),痉挛性发声障碍,spasmodic dysphonia,,A7FF
+𝼀,辅音(ExtIPA),腭咽清颤音,voiceless velopharyngeal trill,,1DF00
+𝼁,辅音(其他音，ExtIPA),软腭-舌面浊塞音,voiced velodorsal stop,,1DF01
+𝼂,辅音(ExtIPA),咽浊爆发音,voiced (upper)pharyngeal plosive,,1DF02
+𝼃,辅音(其他音，ExtIPA),软腭-舌面清塞音,voiceless velodorsal stop,,1DF03
+𝼄,辅音(ExtIPA),软腭边清擦音,voiceless velar lateral fricative,,1DF04
+𝼅,辅音(ExtIPA),卷舌边浊擦音,voiced retroflex lateral fricative,,1DF05
+𝼆,辅音(ExtIPA),硬腭边清擦音,voiceless palatal lateral fricative,,1DF06
+𝼇,辅音(其他音，ExtIPA),软腭-舌面浊鼻塞音,voiced velodorsal nasal stop,,1DF07

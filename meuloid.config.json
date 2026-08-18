@@ -3,9 +3,10 @@
     "词典名称":"meuloid",
     "来源":"NaomiTheWalker",
     "q":[29723243,3285682991],
-    "词量":10
+    "词量":10,
+    "wiki":"https://meuloid.fandom.com/zh"
   },
-  "infocitiao":["词典名称","来源","词量"],
+  "infocitiao":["词典名称","来源","词量","wiki"],
   "dictatype":"cidian",
   "biaotou":[0,"颜色","生日","emoji","简介","喜欢的","讨厌的","擅长的","其它","入驻期"],
   "citiao":[0,"词典名称","颜色","生日","emoji","简介","喜欢的","讨厌的","擅长的","其它","入驻期"],

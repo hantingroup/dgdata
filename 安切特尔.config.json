@@ -1,0 +1,17 @@
+{
+  "info":{
+    "词典名称":"安切特尔",
+    "来源":"白杨",
+    "q":[2469055061],
+    "词量":10
+  },
+  "infocitiao":["词典名称","来源","词量"],
+  "dictatype":"cidian",
+  "biaotou":[0,"音标","词性","释义","备注"],
+  "citiao":[0,"词典名称","音标","词性","释义","备注"],
+  "mohu":1,
+  "fancha":1,
+  "paiming":0,
+  "word_guess_meaning":"释义",
+  "word_guess_letters":"abcdefghijlmnoprstuvwxyz"
+}
