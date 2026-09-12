@@ -112,7 +112,6 @@
 爺,ye(耶),ye
 釉,yew(又),yew
 榕,yong(容),yong
-砸,zap(同砸),zap dzap
 怎,zeem,zeem
 儘,ziin,ziin
 做,zoh,zoh zuh
@@ -124,7 +123,6 @@
 骯,ang,ang hag kag
 坳,au,au eau
 杷,ba(巴),ba bha bhah bhay
-襬,bae(同擺),bae pih bi
 爸,bah,bah bhoo
 磅,baq(謗),baq paeng pang
 鎊,baq(謗) pag(鎊上[~地]),baq pag pang
@@ -167,7 +165,6 @@
 畿,ci(基),ci gi
 几,ci(基),ci cii zhu
 糾,cieu(鳩),cieu cieo
-赳,cieu(鳩),cieu cieo
 季,cih(記),cih cuy
 捐,ciuan,ciuan yuan
 迥,ciueg,ciueg hiueg
@@ -259,7 +256,6 @@
 凹,eau,eau eap
 耳,eer,eer rii
 爾,eer(耳),eer rii
-邇,eer(耳),eer rii err
 摁,enn,enn
 刈,eqy,eqy qey
 而,er,er ri
@@ -412,7 +408,6 @@
 稍,srau,srau sraw srao
 澀,srep,srep srip
 瑟,sret,sret srit
-艘,sreu(搜),sreu sau siau
 衰,sruai,sruai trui srui
 帥,sruay,sruay sruy srut
 歲,suy,suy suey
@@ -887,7 +882,6 @@
 咍,xai,xai
 開,kai,kai
 哀,ai(埃),ai
-臺,dhai,dhai
 該,cai,cai
 裁,dzai(才),dzai dzay
 來,lai,lai
@@ -1139,7 +1133,6 @@
 蕭,siau(消),siau
 祧,,tiau
 貂,diau(刁),diau
-迢,dhiau(同條),dhiau
 驍,,ciau
 聊,liau,liau
 堯,qiau,qiau
@@ -1311,7 +1304,6 @@
 王,wang,wang waq
 央,iang,iang
 𦳝,,tyang tang
-芳,fang(方),fang
 狂,guang,guang guaq
 唐,dhang,dhang
 郎,lang,lang
@@ -1587,7 +1579,7 @@
 嫌,hiem,hiem
 鮎,niem(黏),niem
 馦,,xiem
-咸,,heam
+咸,heam,heam
 緘,ceam(監),ceam
 攕,,sram
 𤟟,,eam eamm
@@ -1877,7 +1869,6 @@
 乃,nae,nae
 改,cae,cae
 亥,hae,hae
-采,tsae(彩),tsae
 茝,,chae jii
 等,deg,deg dae
 在,dzae,dzae dzay
@@ -3333,7 +3324,6 @@
 賧,,tamm
 𪉦,,comm ceamm
 𧵊,,xomm xom
-憨,xom(同蚶),homm xom
 憺,,dhamm dhaam
 暫,dzamm,dzamm
 豔,yemm(焰),yemm
@@ -4085,7 +4075,6 @@
 荌,,onn
 洝,,onn
 胺,,onn ot
-案,onn(同按),onn
 䅁,,onn
 𡹼,,qonn
 𨲊,,qonn
@@ -4783,7 +4772,6 @@
 僰,,bhec
 䯋,,bhot kot
 馛,,bhot
-箔,bhoc(薄),bhoc
 膊,,poc
 䮀,,bhoc
 䞳,,bhec pew fuh
@@ -6810,7 +6798,7 @@
 尒,,rii eer
 尔,,rii eer
 𨒛,,rii eer
-迩,,rii eer
+迩,,eer rii err
 洱,,rih rii err eer
 珥,,rih err
 毦,,rih err
@@ -14893,7 +14881,6 @@
 鬙,,seng
 㠺,,miau
 沙,sra,sra srah
-砂,sra(同沙),sra
 剎,trat(察),trat
 挱,,so
 紗,sra(沙),sra
@@ -16869,7 +16856,6 @@
 罻,,uy
 衞,wey,wey
 鮇,,vuy
-謂,wuy(爲),wuy
 濊,,xuey xuot uey
 𤀷,,wuy
 螱,,uy
@@ -19919,7 +19905,6 @@
 蘊,,iun iuun
 韻,yunn(運),yunn
 𧞢,,cuun
-匝,zap(精母覃攝入聲),zap
 迊,,zap
 𠯗,,zap
 沞,,zap
@@ -22259,3 +22244,20 @@
 左轉,,zoo dyuaan
 作爲,,zoc wui
 塢,,uu
+憨,,homm xom
+采,,tsae
+案,,onn
+砂,,sra
+砸,,zap dzap
+匝,,zap
+箔,,bhoc
+臺,,dhai
+艘,,"sreu sau siau
+"
+芳,,fang
+襬,,bae pih bi
+謂,,wuy
+谓,,wuy
+赳,,cieu cieo
+迢,,dhiau
+邇,,eer rii err
