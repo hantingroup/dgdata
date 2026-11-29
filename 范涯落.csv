@@ -1,41 +1,68 @@
+.-tua,suff.形容词/副词化后缀
+.-tui,suff.动词化后缀
 ...sa...ie,v.phr.是否
-a,pref.们 集合 泛指 概数前缀
-a-PRON,pref.们
-aca,n.我们
+a-,pref.们 集合 泛指 概数前缀
+aca,pron.我们
 aco,n.卫星
-ado,n.他们
+ado,pron.他们 她们 它们
+aduaxa,n.历史
+aduaxarialo,n.历史观
+aduaxarialo quilata,n.phr.荆棘史观
+aduazo,n.过去
+age,n.社会
+agegle,n.社会学
+agelo,n.社会主义
+agerialo,n.社会观
 ageve,n.权力
 aha,n.艺术
 aju,n.交通
-ake,n.你们
+ake,pron.你们
 ala,n.世界 行星
+alarialo,n.世界观(念)
 ame,n.动物
 anipu,n.书 著作
+anipujuase,n.书签
+apo,n.空气
+asiota,n.花园
+asla,n.市场
+aslami,n.资本
+aslamilo,n.资本主义
 ata,n.森林
 au,a.互相 交叉的
+aublui,v.比赛
 aublui boju,v.phr.赛艇
 aublui kia,v.phr.竞走
 aublui loju,v.phr.赛车
 aublui mei,v.phr.赛跑
 aubluiju,n.赛车
+auqo,n.消息 信息
+ause,n.网
 ausequtoflo,n.篮球
 ausetoflo,n.网球
+aviuta,n.草坪
 aviutatoflo,n.高尔夫球
 awa,num.一些
 awo,n.情感
+axuazo,n.未来
 azo,n.恒星 星星
 ba,n.好 善 num.百
 bai,v.修理 修缮
 baslui,v.奖
+basluiglu,n.礼物
 bau,a.好 正面的
 be,n.鱼 水生动物
 befi,n.鱼 水生动物肉
 bei,vi.游 泳
 bemi,n.鱼 水生动物卵
+bepu,n.鳞
 bi,n.前面 腹部 胸(breast)
 bia,vi.前进
 bio,a.潮湿 随意 自由 随和的
 bioame,n.两栖动物
+biohi,n.糊体 膏状物
+biohisui,v.粘贴
+biola,n.泥土
+biolazo,n.泥日(闰日 荆时第六日)
 biqume,n.袋鼠
 biu,a.前面 先锋的
 bixo,n.胸(chest)
@@ -77,16 +104,19 @@ bomo,n.湖
 bomu,n.汤
 bopa,n.海
 Bopaala,prop.n.海王星
+bopafu,n.海滩 海边
 bopapauname,n.海豚
 bopatazuame,n.海豹
 bopiglei,vi.浮
 boquimimu,n.饺子
 bosepikia,v.冲浪运动
 botoflo,n.水球
+bovui,v.炖 炆
 boxio,a.浅
 bozo,n.旬二 水曜日
 bu,n.蓝 青
 bua,a.蓝 青 哀伤的
+buasiota,n.兰花
 buatui,v.愁于 忧于
 Buavurala,prop.n.(Iueria)燐星
 buavuzo,n.旬七 燐曜日
@@ -97,15 +127,22 @@ buvo,n.紫
 ca,pron.我
 ce,conj.虽然 虽
 ci,n.女人 女性 雌性 女
+cido,pron.她
 cio,a.阴暗的
 ciu,a.女性 雌性的
+ciziwi,n.第四爱
 co,n.月亮 月份 月
 coi,vi.变暗
 coxu,n.夜
+coxuflioqoxe,n.夜莺
+coxumu,n.晚餐
+coze,n.银色
+cozie,a.银色的
+coziegle,n.银
 cu,n.雪 絮状物
 cua,a.寒冷 严肃的
 cuaju,n.北
-cuamutamu,n.色拉
+cuamutamu,n.沙拉 色拉
 cuco,n.雪月(公历一月)
 cui,v.冷却 冻
 cuimuqu,n.电冰箱
@@ -115,9 +152,9 @@ cume viu,n.phr.小羊
 cumefi,n.羊肉
 cumu,n.冰淇淋
 cupikia,v.滑雪
+cusiota,n.梅花
 cuxu,n.冬
 da,n.数 量 次 pref.序数前缀
-da-NUM,pref.第
 dafaco/'faco,n.十月
 dafafluco/'fafluco,n.十二月
 dafawaco/'fawaco,n.十一月
@@ -161,35 +198,52 @@ dua,adj./adv.过去 早的 adv.此前 之前
 duacoxu,n.晚上
 duacuco,n.早雪月(公历十二月)
 dualaiboco,n.早雨月(公历六月)
+dualoi,v.准备
 duamico,n.早谷月(公历九月)
 duasiotaco,n.早花月(公历三月)
+duawici,n.女暗恋对象
+duawiki,n.暗恋对象
+duawizi,n.男暗恋对象
+duaxa,n.故事
 duaxu,n.上午
+duazo,n.昨日 昨天
 dui,vt.关闭 停止 v.part.中断体助动词
-e,pref.被动态前缀
-e-V,pref.被
+e-,pref.被动态前缀
 eblai,v.伤
 ebloi,v.病
 egui,v.存在于
 eguila,n.位置 处所
 ekai,v.被允许 被接受 modal.v.可能 请 求
+emautui,v.震惊
 fa,num.十
+fafluto,n.十二面体
 fai,v.更新 整理
+fasi,n.十边形
 fau,a.新 新鲜 下一个的
 fauco,n.新月 朔
+faula,n.新年
+faulazo,n.元旦
+fauta,n.芽
+fautazo,n.芽日(荆时第二日)
+fazoxu,n.旬
 fe,prep.关于
 fei,v.剩余 留下
 fi,n.水果 结果 果
 fia,v.寻找 收集 狩猎 猎 觅
+fibiohi,n.果冻
 fibo,n.果汁
 fie,a.剩余 其他的 另
+fiezo,n.闰日
 fimubo,n.果酱
 fio,a.尖端 尖锐 进步的
 fiokiufi,n.菠萝
 fiosiofi,n.荔枝
 fiovuajuxe,n.企鹅
 fiu,a.结果 现象的
+fizo,n.果日(荆时第五日)
 fla,n.耳朵
 flai,v.听
+flaitua,a.听起来
 flau,a.安静 平静 冷静的
 flautui,v.平静于
 fle,n.虫 无脊椎动物
@@ -199,15 +253,18 @@ flei tau,v.phr.跳远
 flei wei bo,v.phr.跳水
 flei xio,v.phr.跳高
 flemi,n.虫 无脊椎动物卵
-fli,pref.再 回 倍数前缀
+fli-,pref.再 回 倍数前缀
 flia,v.反复 乘以
 flie,a.慢的
+fliepovui,v.烘
 fliniaslo,n.复印机
 flio,a.圆形 球状 弯的
 fliofolaxe,n.鹅
 flioqoi,v.唱
 fliqoixe,n.鹦鹉
 fliu,adj./adv.反复 来回的 adv.也 甚至
+fliuvui,v.炒
+fliviute,n.孙辈亲属
 fliviuteci,n.孙女 外孙女
 fliviutezi,n.孙子 外孙
 fliwoi,v.忆
@@ -218,15 +275,18 @@ flomimu bomi,n.phr.花卷
 flose,n.弧
 flu,num.二
 flua,adj./adv.重复 再次的 adv.再 又 还
-flucozo,n.旬一 双月曜日
+flucozo,n.旬一 朋曜日
+flufato,n.二十面体
 flufloju,n.自行车
 flui,v.重复 强调 复
 fluname,n.骆驼
 flupomimu,n.汉堡包
+flusepa,n.秋千
+flutimuslo,n.筷子
 fluwa,num.三
 fluwasi,n.三角形
 fluwasimu,n.三明治
-fluwato,n.三棱锥
+fluwiki,n.情侣
 fo,n.头 尖端
 fobi,n.面 脸
 foglo,n.角
@@ -236,6 +296,7 @@ foglomefi,n.牛肉
 foi,v.带领 控制 领导
 foibliju,n.警车
 foibliki,n.警察
+foiki,n.领导人
 fola,n.颈 脖子
 folapuse,n.领带
 folasesu,n.围巾
@@ -244,6 +305,7 @@ fosefle,n.虱
 fowo,n.脑
 fu,n.边 侧
 fua,a.伴随 侧邻的
+fuaki,n.朋友
 fuakoi,v.帮助
 fuasu,n.衬衫
 fuasu ciu,n.phr.女衬衫
@@ -255,6 +317,7 @@ ga,n.虚伪
 gai,v.欺骗 伪装
 gau,a.虚假的
 gaulafi,n.柚子
+gauqo,n.谎言
 gausai,v.疑
 ge,n.团体 群体 一群人
 gei,v.等于
@@ -268,10 +331,10 @@ gieloju flupa,n.phr.双层公共汽车
 gifi,n.肉
 gifi nusio,n.phr.咸肉
 gifita,n.蘑菇
-gimi,n.子宫
 ginazui,vi.肿
 gini,n.名字 名称
 gipo,n.精神 灵魂
+giqua,a.胖的
 giti,n.骨
 giu,a.重 重要 主要的
 giuda,n.重量
@@ -279,6 +342,7 @@ giusu,n.大衣
 giuve,n.重力
 giwe,n.腰
 giyu,n.关节
+giyua,a.瘦的
 gla,pron.谁 哪个
 glada,pron.多少
 glai,v.问
@@ -288,15 +352,19 @@ glami,pron.为什么
 glasi,pron.哪些
 glau,a.疑问 好奇的
 glausai,v.猜
-glauxa,n.问题
+glauxa,n.问题(question)
 glaxa,pron.什么
 glaxu,pron.何时
 gle,n.金属 规律
+glecozie,a.银熠熠的
 gleglipuse,n.磁带
 glegliqu,n.磁盘
 glei,v.具有 保持 携带 携
+gleniati,n.钢笔
+glezodiu,a.金灿灿的
 gli,n.石 岩 固体
 glia,vt.等待 vi.坐
+gliapa,n.椅
 glie,a.固定 规律的
 gliebo,n.冰
 Glieboala,prop.n.(Iueria)冰星
@@ -304,7 +372,8 @@ gliebopikia,v.滑冰
 gliebopikia siqau,v.phr.花样滑冰
 gliebotoflo,n.冰球
 gliebozo,n.旬三 冰曜日
-glieplioju,n.吉普车
+gliupiloju,n.吉普车
+gliepu,n.卡片 卡牌
 glieziebo,n.奶酪 乳酪
 gliflia,v.磨
 glio,a.分裂 断开的
@@ -316,8 +385,10 @@ glocofi,n.香蕉
 glocohifi,n.豌豆
 glocota,n.茄子
 gloi,v.分裂 断开 除以 切 分
+gloniati,n.铅笔
 gloslibe,n.龙虾
 gloslilauame,n.螃蟹
+glotita,n.荆棘
 glovatifle,n.蝎子
 glu,n.物质 材料 物
 glua,a.具体 客观的
@@ -334,32 +405,49 @@ goxu,pron.某时
 gu,prep.在 于
 gua,a.真实的
 guasai,v.信
+gubi,prep.在…方位前
+guflo,prep.在…周围
+gufu,prep.在…旁边
 gui,v.存在 有
-guwe,prep.在...里
+gula,prep.在…下/时间后
+guno,prep.在(两个或多个)…之间
+gupi,prep.在…外
+guva,prep.在…方位后
+guwe,prep.在...内/中/期间
+guxo,prep.在…上/时间前
 ha,n.乐趣 娱乐
 habo,n.饮料
+haglu,n.玩具
+hagluto,n.玩具店
 hai,v.玩
 hako,n.游戏
+hala,n.游乐场
+hasuage,n.派对 联欢会
 hau,a.快乐的
 hautui,v.乐于
+havublaihi,n.鞭炮 爆竹
 he,n.声音 声
 hei,vt.弄响 演奏 vi.发声 喊叫
 hequ,n.铃
 hi,n.沙 粒 点状物
+hibofu,n.沙滩
 hie,a.响 喧的
 hiefle,n.蝉
 hifi,n.豆
 hifi dibua,n.phr.青豆
 hifle,n.蚂蚁
 hiu,a.滑的
+hiubo,n.油
+hiubovui,v.炸
 hiuziebo,n.奶油 黄油
 hivu,n.火花
 hivublai,v.爆炸
 hivusiota,n.菊花
+hizuavui,v.爆
 ho,conj.或 否则
 hu,n.颜色 色
 hua,a.多色 多彩的
-huasioxe,n.凤凰
+huasioxe,n.凤
 huaslipufle,n.蝴蝶
 huavatixe,n.孔雀
 huaxoxu,n.傍晚
@@ -368,9 +456,13 @@ i,n.目 眼
 ia,v.看 见 注意 视
 iafua,a.冷漠
 iahuaslo,n.万花筒 万华镜
+ialo,n.观念
 iane,int.再见
 ianieslo,n.望远镜
+iatua,a.看起来
 iaya,int.你好 大家好 欢迎
+ibo,n.眼泪
+ibolai,v.哭泣
 ibota,n.洋葱
 ie,int.是非疑问/请求叹词
 io,int.感叹/命令/建议叹词
@@ -383,6 +475,7 @@ jafia,v.营救 救援
 jafiaju,n.救护车
 jafiaki,n.救援者
 jai,vi.活
+jarialo,n.人生观
 jau,a.有生命力 活泼 灵动的
 je,prep.向 到 对 至
 jei,v.面对 朝向
@@ -396,14 +489,19 @@ jogi,n.腿
 jogiflo,n.膝盖
 jogimu,n.火腿
 joi,v.结束 终止
+jokui,v.踢
 josu,n.短袜
 joti,n.脚趾
 jotoflo,n.足球
 ju,n.方向 载具
 jua,adj./adv.现在 进行的 adv.此时 同时
+juawici,n.女朋友 女性恋人
+juawizi,n.男朋友 男性恋人
 juawo,n.情绪
 juaxu,n.现
+juazo,n.今日 今天
 jui,v.去 走向
+jukia,v.骑 驾驶
 jume,n.马
 ka,conj.若 如果
 kai,vt.允许 接受 modal.v.能够 可
@@ -414,19 +512,25 @@ ki,n.人
 kia,vi.走 移动 行
 kio,a.人工 人造的
 kioglu,n.产品
+kioki,n.机器人 人造人
 kiouve,n.人工智能
+kioxepu,n.风筝
 kiu,a.类人 拟人的
+kiucu,n.雪人
 kiufi,n.梨
+kiuki,n.人偶
 kiume,n.大猩猩
 ko,n.工作 活动
 koi,v.做 干 建 制
 koibliki,n.犯人
-koifua,a.热心
+koifua,a.热心 友好的
+koki,n.工人
 kola,n.工地 工场
 kolo li kui,n.phr.武术
 koqau,a.勤劳
 koto,n.工厂
 kotola,n.城市
+kozo,n.工作日
 ku,n.斗争 战争
 kua,a.斗争 好战的
 kublui,v.胜
@@ -437,8 +541,10 @@ Laala,prop.n.土星
 lai,vt.降低 落下 vi.躺 落 卧
 laibo,n.雨
 laiboco,n.雨月(公历七月)
+laiboqau,a.多雨的
 laibosu,n.雨衣
 laiboxu,n.夏
+laimolo,n.滑梯
 laju,n.西
 lamobo,n.矿泉水
 lapatoflo,n.保龄球
@@ -469,15 +575,22 @@ loflufloju,n.摩托车
 loi,v.计划 规范
 loigi,n.运动
 loigisu,n.运动衫
+loislo,n.尺子
 loju,n.汽车
 lonovuju,n.无轨电车
 lu,n.地区 国家
 ma,n.父母 神明
 maci,n.母 妈妈
+mafoici,n.女王
+mafoiki,n.国王
 mai,v.尊重 向...致敬
+Malixilo,n.马克思主义
+mate,n.父辈旁系亲属
 mateci,n.伯/舅/婶/姑母
 matezi,n.伯/舅/叔/姑父
 mau,a.奇迹 超自然 惊讶的
+maulo,n.魔法
+maulogle,n.魔法学
 mazi,n.父 爸爸
 me,n.哺乳动物
 mefi,n.哺乳动物肉
@@ -487,6 +600,8 @@ mia,vi.生长
 mibliebo,n.啤酒
 mico,n.谷月(公历十月)
 mie,a.快的
+mienei,v.逃跑
+miki,n.农民
 mila,n.田地 田野
 mio,a.孔 洞 坑状的
 mise,n.面条
@@ -513,33 +628,48 @@ moi,vi.呼吸
 mokoi,v.挖
 molo,n.渠道
 molomuta,n.韭菜
+monai,v.尝
+monubio,a.口渴的
 mopi,n.唇
 mopia,v.吐
 mopu,n.舌头
+mosio,a.美味的
 motua,a.凹
 movua,a.辣
 mowei,v.吸
+mowo,n.口味 口感
+mowosoi,v.提鲜
 moxoi,v.笑
 mu,n.食物
 mua,a.可食用的
+mubo,n.酱料
+mubovui,v.烩 熘
 mui,v.吃 喝 消费 食
+muitua,a.尝起来 吃起来
+mupauqu,n.盘子 碟子
 mupia,v.呕吐
+muqu,n.碗
+musuage,n.宴会
 muta,n.蔬菜
+muto,n.餐馆 饭店
 na,n.山 鼻 突起物
 nablio,a.臭
 nacuxe,n.山羊
 nafua,a.斜
 naglome,n.犀牛
 nai,v.嗅 闻
+naitua,a.闻起来
 namoxeme,n.蝙蝠
 nasio,a.香
 natauflame,n.野兔
 natomome,n.狼
 natua,a.凸
 nau,a.短 暂 年幼的
+naubovui,v.灼 焯
+naubovui ye mowosoi sle hiubo vua,v.phr.炝
 naulausu,n.短裤
 nauniyu,n.段
-nawo,n.味
+nawo,n.气味
 ne,n.长度 距离 v.part.完成体助动词
 nei,vt.缺少 离开 vi.消失
 neibliu,a.安
@@ -547,12 +677,16 @@ neitua,a.缺
 nesiuvisi,n.菱形
 ni,n.字 词 符号
 nia,v.书写 书
+niapa,n.桌
+niati,n.笔
 nie,a.远的
 Nieco,prop.n.(Iueria)远月
+niia,v.阅读
 niju,n.右
 nio,adj./adv.空 没有 虚无的 adv.无 未
 nipu,n.信 文章
 nipuslo,n.电报机
+niqoi,v.朗读
 niu,a.字面 标准的
 niyu,n.节
 no,n.无 间隔 num.零 pron.无 没 pref.无 不前缀
@@ -562,20 +696,24 @@ nobioto,n.监狱
 noda,pron.毫无
 noeuiki,n.陌生人
 noi,v.清空 归零
+noibiohi,n.橡皮
 nojofle,n.蛇
 noku,n.和平
 nola,pron.无处
 nolo,pron.无法
 nomi,pron.无故
 nosi,pron.无一种
+novuimu,n.生食
 novuju,n.火车(电力)
 noxa,pron.无事
 noxu,pron.从不
 nu,n.否定 相反 pref.反 倒前缀
 nua,adj./adv.相反 逆的 adv.不 别
 nua...sa...,v.phr.非
+nua…io,v.phr.不要 别
 nubio,a.干
 nubiopaumu,n.饼干
+nubiovui,v.煸 煎
 nubloi,v.愈
 nubloiki,n.医生
 nudau,a.复杂 混乱 无序的
@@ -592,17 +730,18 @@ nuyobo,n.咖啡
 nuyohifi,n.咖啡豆
 nuyoi,vi.醒
 nuyoya,n.理想
-o,pref.使动态 及物化前缀
-o-V,pref.令
-obia,v.推
+o-,pref.使动态 及物化前缀
+obia,v.推 使前进
 odei,v.杀
 odeivuju,n.消防车
 odeivuki,n.消防员
+oglauxa,n.问题(problem)
 onei,v.扔
 onufloi,v.摔跤
-ovai,v.拉
+ovai,v.拉 使后退
 ovai xoi gi,v.phr.引体向上
-oxei,v.射击
+owosiu,a.可怜的
+oxei,v.射击 放
 oyai,v./modal.v.须 需
 pa,n.平台 平面物
 pafua,a.横
@@ -615,9 +754,13 @@ paumu,n.薄饼
 paumu li pavui,n.phr.烙饼
 pauname,n.猪
 paunamefi,n.猪肉
+pavui,v.烙
 paxetoflo,n.乒乓球
 pe,n.风景 图画 自然 环境
+pegle,n.自然规律
 pei,v.绘制
+pelogle,n.科学
+pepiuhe,n.旁白 画外音
 peslose,n.胶卷
 pi,n.表面 外部 皮肤 皮 外
 pia,v.移出
@@ -626,6 +769,7 @@ piaheslo sua,n.phr.组合音响
 piape,n.电影
 piapeslo,n.放映机 电影机
 pie,a.自然 先天的
+pikia,v.滑
 pio,a.气态 轻的
 Pioboala,prop.n.(Iueria)汽星
 piobozo,n.旬九 汽曜日
@@ -634,7 +778,7 @@ piu,a.表面 外部的
 piusu,n.外衣
 piusu nau,n.phr.短外套
 pizuamu,n.比萨饼
-po,n.空气 风
+po,n.风 气体
 Poala,prop.n.(Iueria)风星
 pobo,n.苏打水
 pobome,n.金鱼
@@ -649,17 +793,27 @@ pomimu timi,n.phr.窝头
 poqu,n.肺
 poslo,n.风扇
 povuhi,n.烟
+povuhivui,v.燻 烟熏
+povui,v.烤
 poxei,v.吹
 pozo,n.旬八 风曜日
 pu,n.叶 纸 片状物
 pua,a.片状 薄的
+pufloi,v.折
 puflosu,n.连衣裙
+puslai,v.采摘
+puzo,n.叶日(荆时第三日)
 qa,num.七
 qaflu,num.九
+qaflusi,n.九边形
 qai,v.增多 添加
+qasi,n.七边形
 qau,adj./adv.多 多次的 adv.很 非常
 qawa,num.八
 qawajofle,n.蜘蛛
+qawasi,n.八边形
+qawato,n.八面体
+qazoxu,n.周
 qe,n.黑
 qei,vi.变黑
 qi,n.性
@@ -670,55 +824,83 @@ qiepobo,n.可乐
 qiexe,n.乌鸦
 qieziejume,n.斑马
 qieziesesume,n.熊猫
+qieziexe,n.鹤
 qio,a.口头 言语的
 qiu,a.性感 色情的
 qo,n.语言 话语
+qogle,n.语法
 qoi,v.说 讲 谈 唱 言
 qoslo,n.电话
+qoxati,n.逻辑
 qu,n.容器
 qua,a.满 宽 广的
 quaco,n.满月 望
 qui,v.容下 覆盖 包含 含
-quijopi,
+quifosube,n.水母
+quijopi,n.鞋
+quilata,n.苔藓
+quilataxu,n.荆时(晚雪月后年末补充日)
 quimimu,n.包子
 quimuta,n.卷心菜
 quipaumu,n.馅饼
+quivui,v.焖 蒸
 quloju,n.卡车
+qumuslo,n.匙 勺子
 sa,v.link.系动词 是
 sai,v.认为 确认
 sau,a.正确的 对
 sauve,n.权利
 se,n.线 绳 丝状物 毛
 secobe,n.虾
+seflei,v.跳绳
 senau,a.紧
 sesu,n.毛衣
-sesui,v.系
+sesuatilo,n.法西斯主义
+sesufoglome,n.牦牛
+sesui,v.系 绑
 sesume,n.熊
 setau,a.松
+sewie,a.中间的
 si,n.模样 形状 种类
 sia,v.作为 充当 作
 sie,a.柔软 丝状的
 sio,a.甜 美 年青的
+sioci,n.少女
 siofi,n.樱桃
+siofisiota,n.樱花
+sioki,n.年轻人 青少年
 siota,n.花
 siotaco,n.花月(公历四月)
+siotacu,n.雪花
 siotahivu,n.烟花
+siotala,n.花田
 siotaxu,n.春
+siotaxuzo,n.春节
+siotazo,n.花日(荆时第四日)
+siozi,n.少年
 siu,a.相同 相似 平等 像...一样的
+siuciwi,n.女同性恋
+siuqiwi,n.同性恋
 siuyuta,n.芦笋
+siuziwi,n.男同性恋
 sla,n.财产 货币
 slai,v.拿取 获得 拿 得
+slami,n.价值
+slamiialo,n.价值观
+slamiqau,a.有价值的
 slapia,v.花费
 slapialoju,n.出租车
-slau,
+slau,adj./adv.近的 adv.几乎
 Slauco,prop.n.(Iueria)近月
 slawei,v.收取
 sle,prep.以
 sli,n.手
 slia,v.触 碰
+sliatua,a.摸起来
 sligi,n.手臂
 sligiflo,n.肘 手腕
 sligixo,n.肩
+slijokia,v.爬
 slio,a.有用的
 slipiaheslo,n.收音机
 sliqoslo,n.手机
@@ -726,6 +908,7 @@ slisu,n.手套
 sliti,n.手指
 slitipu,n.指甲
 slitoflo,n.手球
+slixuslo,n.手表
 slo,n.工具 器械
 sloi,v.使用
 slu,prep.为了
@@ -739,10 +922,12 @@ soi,v.美化 提升
 sopobo,n.汽水
 su,n.衣 布
 sua,a.聚合的
+suage,n.聚会
 suaslikui,v.拳击
 suboju,n.帆船
 suflia,v.擦
 sui,v.聚合 连接 联系
+suqu,n.包
 suslo,n.洗衣机
 susui,v.缝
 ta,n.树 木 植物
@@ -752,7 +937,9 @@ tai,v.种植
 tajo,n.根
 takiume,n.猴子
 tami,n.种子
+tamizo,n.种日(荆时第一日)
 tapi,n.树皮
+taqu,n.盒子 箱子
 taqua,a.粗
 tatonome,n.狐狸
 tau,a.长 久 年老的
@@ -762,10 +949,12 @@ tauflame,n.兔
 taufolame,n.长颈鹿
 tauhau,a.乐观
 taujosu,n.长裤
+tauma,n.祖辈亲属
 taumaci,n.奶奶 外婆
 taumazi,n.爷爷 外公
 tauname,n.大象
 tauniyu,n.章
+tauvui,v.煨
 tayua,a.细
 tazo,n.旬五 木曜日
 tazuame,n.豹
@@ -793,14 +982,17 @@ tobioame,n.乌龟
 tobioame bopa,n.phr.海龟
 tofle,n.蜗牛
 toflo,n.正球体 球类运动
+tofualo,n.街道
 toglei,v.住 居
 tohifi,n.花生
 tomome,n.狗
 tomome vua,n.phr.热狗
+topia,v.外出
+topimo,n.窗户
+towie,a.内部的
+toyu,n.房间
 tu,pron.这 那 此 suff.名词化后缀
-tua,suff.形容词/副词化后缀
 tuda,pron.这么多 那么多
-tui,suff.动词化后缀
 tula,pron.这里 那里
 tulo,pron.这样 那样
 tumi,pron.因此
@@ -812,6 +1004,9 @@ ua,a.聪明 智慧的
 udaislo,n.电脑
 ui,v.懂得 知晓 知
 unipuslo,n.传真机
+uto,n.学校
+utoyu,n.教室
+utoyuki,n.同班同学
 uve,n.智力
 uwei,v.学习
 va,n.后面 背部 背 后
@@ -822,6 +1017,7 @@ vau,a.后面 恐惧的
 vautui,v.惧于
 ve,n.力量 本领 程度
 vei,v.增强 充实
+venio,a.疲倦 疲劳的
 vevia,vi.疲
 vi,num.四
 via,v.缩小 减少
@@ -835,6 +1031,8 @@ vie,a.强壮 活泼的
 viemuta,n.菠菜
 viexe,n.鹰
 viflu,num.六
+viflusi,n.六边形
+vifluto,n.六面体
 vio,a.红的
 viobo,n.血
 viobofi,n.西瓜
@@ -843,21 +1041,30 @@ vioboqu,n.肝脏
 viofi,n.苹果
 vioflofi,n.柿子
 vioflota,n.番茄 西红柿
+vioki,n.婴幼儿
 violaxe,n.火鸡
 viomoxe,n.天鹅
-vioxoxu,n.清晨
+vioxoxu,n.清晨 早上
+vioxoxumu,n.早餐
 visi,n.四边形
 vitimuta,n.芹菜
-vito,n.四棱锥
+vito,n.四面体
 viu,adj./adv.小 少的 adv.有点
+viuci,n.女孩
 viugieloju,n.小公共汽车
 viuki,n.孩
 viulauame,n.蜥蜴
+viumu,n.小吃 点心
+viumuto,n.小吃店 小卖部
 viupeslo,n.电视
 viuta,n.草
+viutala,n.草原
+viute,n.子辈亲属
 viuteci,n.女儿
 viutezi,n.儿子
+viuzi,n.男孩
 viwa,num.五
+viwasi,n.五边形
 vo,n.红
 vodi,n.橙
 vodibu,n.棕
@@ -874,6 +1081,7 @@ vuata dibua,n.phr.青椒
 vuatui,v.怒于
 vuave,n.热力
 vuaveto,n.温室
+vuavetola,n.大棚
 vublaihi,n.炸药
 vuboju,n.汽船
 vuhi,n.灰
@@ -888,6 +1096,7 @@ vuzo,n.旬六 火曜日
 wa,num.一
 wai,v.统一 合并
 waislitoflo,n.排球
+wajoflei,v.单脚跳
 wau,adj./adv.单独 一次的 adv.只 唯
 we,n.胃 肚 内部 中间 中 内
 wegloi,v.刺
@@ -910,10 +1119,13 @@ wievua,a.温 暖的
 wiexu,n.中午
 wiexu dua/w.d.,n.正午前(a.m.)
 wiexu xua/w.x.,n.正午后(p.m.)
+wiexumu,n.午餐
+wiki,n.恋人
 wio,a.抽象 主观的
 wiu,a.可爱的
 wizi,n.丈夫
 wo,n.心 感觉 心情
+wobui,v.感动
 wogau,a.奸诈
 wogie,a.无私
 wogua,a.诚实
@@ -925,10 +1137,13 @@ wolau,a.谦虚
 wolo,n.思想
 womie,a.冲动
 woni,n.意思
+wonitua,a.有趣的
 wopie,a.天真
 woqua,a.宽容
 woquatui,v.满意于
+wosiu,a.同情的
 wovai,v.怕
+wovui,v.鼓舞
 wowio,a.自私
 woxio,a.骄傲
 woyua,a.小气
@@ -940,11 +1155,12 @@ xati,n.结构
 xe,n.鸟 飞行动物
 xefi,n.鸟 飞行动物肉
 xei,vi.飞 翔
+xeiti,n.箭
 xeju,n.飞机
 xemi,n.鸟 飞行动物卵 蛋
 xemimu,n.蛋糕
+xepu,n.羽
 xesli,n.翅
-xeslipu,n.羽
 xetoflo,n.羽毛球
 xi,pron.每 全 任 num.千
 xia,v.完成 实现
@@ -955,17 +1171,26 @@ ximi,pron.为一切理由
 xio,a.顶部 上方 高的
 xisi,pron.每种
 xiu,adj./adv.完整 所有 全的 adv.最 极
+xiufafluto,n.正十二面体
+xiuflufato,n.正二十面体
+xiuqawato,n.正八面体
 xiusu,n.套装
+xiuvifluto,n.正六面体 正方形
 xiuvisi,n.正方形
+xiuvito,n.正四面体
 xiuyu foglomefi,n.phr.牛排
 xixa,pron.一切
 xixu,pron.总是
 xo,n.天空 顶部 上方 天 空 上
 Xoala,prop.n.天王星
 xocu,n.云
+xocuqau,a.多云的
 xoglo,n.雷
 xoi,vt.升高 上升 vi.站立 站 立
 xoi giuglu,n.举重
+xoilaipa,n.跷跷板
+xolauame,n.龙
+xowo,n.天气
 xu,n.时间 状态 小时
 xua,adj./adv.将来 晚的 adv.此后 然后
 xuacoxu,n.后半夜
@@ -973,12 +1198,18 @@ xuacuco,n.晚雪月(公历二月)
 xualaiboco,n.晚雨月(公历八月)
 xuamico,n.晚谷月(公历十一月)
 xuasiotaco,n.晚花月(公历五月)
+xuawici,n.未婚妻
+xuawizi,n.未婚夫
 xuaxu,n.下午
+xuaxumu,n.下午茶
+xuazo,n.明日 明天
+xugle,n.历法
 xui,v.经过 经历 穿透
 xuiwebo,n.尿 小便
 xuiwemu,n.粪 大便
 xuiweto,n.厕所 卫生间
 xuixu,int.祝愿(你/他/她们)
+xuslo,n.钟表
 ya,n.希望 意愿 v.part.将行体助动词
 yai,vt.想要 modal.v.愿意 欲
 yanei,vi.失望
@@ -986,8 +1217,12 @@ yau,a.想要 愿意的
 ye,prep.同 随 且 与 conj.和 int.不客气 没关系 祝愿
 yo,n.睡眠 休息
 yoi,vi.睡觉 休息 睡 眠
+yoipa,n.床
+yoixocu,n.枕头
 yoqau,a.懒惰
 yoya,n.梦 幻想
+yoyotoflo,n.悠悠球 溜溜球
+yozo,n.假日 休息日
 yu,n.部分 节段 一半
 yua,a.部分 窄 狭的
 yuakia,v.挤
@@ -995,6 +1230,7 @@ yui,vi.继续 接续 v.part.继续体助动词
 za,prep.从 conj.因为
 zai,vt.打开 发生 出现 开始 v.part.起始体助动词
 zaijai,vi.诞
+zaijaizo,n.生日
 ze,n.白
 zei,vi.变白
 zeqe,n.灰
@@ -1003,6 +1239,8 @@ zevio,a.粉红
 zeviofi,n.桃子
 zevo,n.粉红
 zi,n.男人 男性 雄性 男
+ziciwi,n.异性恋
+zido,pron.他
 zie,a.白的
 ziebo foglome,n.phr.牛奶
 ziehiviofi,n.草莓
@@ -1010,10 +1248,17 @@ ziexe,n.鸽子
 zio,a.明亮的
 ziu,a.男性 雄性的
 zo,n.太阳 日期 日
+zoboi,v.照
 zobualausu,n.牛仔裤
+zodi,n.金色
+zodiu,a.金色的
+zodiugle,n.金
 Zodiugleala,prop.n.金星
 zoi,vi.变亮
 zose,n.光
+zoseqau,a.阳光明媚的
+zosiota,n.向日葵
+zovui,v.晒
 zoxu,n.昼
 zozo,n.旬十 日曜日
 zu,n.大小 尺寸
@@ -1029,4 +1274,3 @@ zuiico,n.粗上弦月
 zuimoco,n.盈凸月
 zuiseco,n.细蛾眉月
 zuiyuco,n.上弦月
-adj./adv.近的 adv.几乎,
