@@ -14,8 +14,10 @@ agegle,n.社会学
 agelo,n.社会主义
 agerialo,n.社会观
 ageve,n.权力
+ageyu,n.社区
 aha,n.艺术
 aju,n.交通
+ajusla,n.经济 经济基础
 ake,pron.你们
 ala,n.世界 行星
 alarialo,n.世界观(念)
@@ -35,10 +37,12 @@ aublui kia,v.phr.竞走
 aublui loju,v.phr.赛车
 aublui mei,v.phr.赛跑
 aubluiju,n.赛车
+auoxui,v.交流
 auqo,n.消息 信息
 ause,n.网
 ausequtoflo,n.篮球
 ausetoflo,n.网球
+auslui,v.交换
 aviuta,n.草坪
 aviutatoflo,n.高尔夫球
 awa,num.一些
@@ -50,6 +54,7 @@ bai,v.修理 修缮
 baslui,v.奖
 basluiglu,n.礼物
 bau,a.好 正面的
+baxi,num.十万
 be,n.鱼 水生动物
 befi,n.鱼 水生动物肉
 bei,vi.游 泳
@@ -62,14 +67,16 @@ bioame,n.两栖动物
 biohi,n.糊体 膏状物
 biohisui,v.粘贴
 biola,n.泥土
-biolazo,n.泥日(闰日 荆时第六日)
+biolazo,n.泥日 闰日 荆时第六日
 biqume,n.袋鼠
 biu,a.前面 先锋的
 bixo,n.胸(chest)
 bla,n.错误 困难 痛苦
 blai,v.毁坏 伤害 破坏
 blaiba,int.抱歉 对不起
+blaive,n.暴力
 blau,a.错误 困难 痛苦的
+blauveko,n.暴行
 ble,n.复杂 混乱 怪异
 blei,vi.变杂 乱 怪
 bli,n.坏 恶
@@ -113,13 +120,13 @@ bosepikia,v.冲浪运动
 botoflo,n.水球
 bovui,v.炖 炆
 boxio,a.浅
-bozo,n.旬二 水曜日
+bozo,n.旬二 秋历水曜日
 bu,n.蓝 青
 bua,a.蓝 青 哀伤的
 buasiota,n.兰花
 buatui,v.愁于 忧于
 Buavurala,prop.n.(Iueria)燐星
-buavuzo,n.旬七 燐曜日
+buavuzo,n.旬七 秋历燐曜日
 bui,vi.变蓝 变青
 buvio,a.紫
 buviofi,n.葡萄
@@ -129,13 +136,13 @@ ce,conj.虽然 虽
 ci,n.女人 女性 雌性 女
 cido,pron.她
 cio,a.阴暗的
+ciowei,v.隐藏
 ciu,a.女性 雌性的
 ciziwi,n.第四爱
 co,n.月亮 月份 月
 coi,vi.变暗
 coxu,n.夜
 coxuflioqoxe,n.夜莺
-coxumu,n.晚餐
 coze,n.银色
 cozie,a.银色的
 coziegle,n.银
@@ -143,7 +150,7 @@ cu,n.雪 絮状物
 cua,a.寒冷 严肃的
 cuaju,n.北
 cuamutamu,n.沙拉 色拉
-cuco,n.雪月(公历一月)
+cuco,n.雪月 秋历十一月
 cui,v.冷却 冻
 cuimuqu,n.电冰箱
 cuiposlo,n.空调
@@ -153,6 +160,7 @@ cumefi,n.羊肉
 cumu,n.冰淇淋
 cupikia,v.滑雪
 cusiota,n.梅花
+cuvuibiola,n.瓷
 cuxu,n.冬
 da,n.数 量 次 pref.序数前缀
 dafaco/'faco,n.十月
@@ -169,8 +177,10 @@ daqaco/'qaco,n.七月
 daqafluco/'qafluco,n.九月
 daqawaco/'qawaco,n.八月
 daqazo/'qazo,n.星期日
+daslo,n.量具
 dau,a.简单 有序 易...的
 daugiti,n.排骨
+dauloi,v.设计
 dausu,n.背心
 davico/'vico,n.四月
 davifluco/'vifluco,n.六月
@@ -196,11 +206,11 @@ do,pron.他 她 它
 du,conj.所以
 dua,adj./adv.过去 早的 adv.此前 之前
 duacoxu,n.晚上
-duacuco,n.早雪月(公历十二月)
-dualaiboco,n.早雨月(公历六月)
+duacuco,n.早雪月 秋历十月
+dualaiboco,n.早雨月 秋历四月
 dualoi,v.准备
-duamico,n.早谷月(公历九月)
-duasiotaco,n.早花月(公历三月)
+duamico,n.早谷月 秋历七月
+duasiotaco,n.早花月 秋历一月
 duawici,n.女暗恋对象
 duawiki,n.暗恋对象
 duawizi,n.男暗恋对象
@@ -216,6 +226,15 @@ eguila,n.位置 处所
 ekai,v.被允许 被接受 modal.v.可能 请 求
 emautui,v.震惊
 fa,num.十
+fa-flu,num.十二
+fa-fluwa,n.十三
+fa-qa,num.十七
+fa-qaflu,num.十九
+fa-qawa,num.十八
+fa-vi,num.十四
+fa-viflu,num.十六
+fa-viwa,num.十五
+fa-wa,num.十一
 fafluto,n.十二面体
 fai,v.更新 整理
 fasi,n.十边形
@@ -224,12 +243,15 @@ fauco,n.新月 朔
 faula,n.新年
 faulazo,n.元旦
 fauta,n.芽
-fautazo,n.芽日(荆时第二日)
+fautazo,n.芽日 荆时第二日
+faxi,num.万
 fazoxu,n.旬
 fe,prep.关于
 fei,v.剩余 留下
 fi,n.水果 结果 果
 fia,v.寻找 收集 狩猎 猎 觅
+fiajaju,n.救护车
+fiajaki,n.救援者
 fibiohi,n.果冻
 fibo,n.果汁
 fie,a.剩余 其他的 另
@@ -240,7 +262,7 @@ fiokiufi,n.菠萝
 fiosiofi,n.荔枝
 fiovuajuxe,n.企鹅
 fiu,a.结果 现象的
-fizo,n.果日(荆时第五日)
+fizo,n.果日 荆时第五日
 fla,n.耳朵
 flai,v.听
 flaitua,a.听起来
@@ -261,6 +283,8 @@ fliniaslo,n.复印机
 flio,a.圆形 球状 弯的
 fliofolaxe,n.鹅
 flioqoi,v.唱
+fliotui,v.弯曲
+flipepa,n.镜子
 fliqoixe,n.鹦鹉
 fliu,adj./adv.反复 来回的 adv.也 甚至
 fliuvui,v.炒
@@ -275,7 +299,8 @@ flomimu bomi,n.phr.花卷
 flose,n.弧
 flu,num.二
 flua,adj./adv.重复 再次的 adv.再 又 还
-flucozo,n.旬一 朋曜日
+flucozo,n.旬一 秋历朋曜日
+flufa,num.二十
 flufato,n.二十面体
 flufloju,n.自行车
 flui,v.重复 强调 复
@@ -283,6 +308,7 @@ fluname,n.骆驼
 flupomimu,n.汉堡包
 flusepa,n.秋千
 flutimuslo,n.筷子
+fluvewie,a.中立的
 fluwa,num.三
 fluwasi,n.三角形
 fluwasimu,n.三明治
@@ -306,7 +332,9 @@ fowo,n.脑
 fu,n.边 侧
 fua,a.伴随 侧邻的
 fuaki,n.朋友
-fuakoi,v.帮助
+fuano,n.边界
+fuanotui,v.限制
+fuasoi,v.帮助
 fuasu,n.衬衫
 fuasu ciu,n.phr.女衬衫
 Fuayala,prop.n.范涯落
@@ -316,7 +344,6 @@ fuibliu,a.危
 ga,n.虚伪
 gai,v.欺骗 伪装
 gau,a.虚假的
-gaulafi,n.柚子
 gauqo,n.谎言
 gausai,v.疑
 ge,n.团体 群体 一群人
@@ -357,8 +384,10 @@ glaxa,pron.什么
 glaxu,pron.何时
 gle,n.金属 规律
 glecozie,a.银熠熠的
+glegli,n.磁石
 gleglipuse,n.磁带
 glegliqu,n.磁盘
+gleglivugle,n.磁铁
 glei,v.具有 保持 携带 携
 gleniati,n.钢笔
 glezodiu,a.金灿灿的
@@ -371,8 +400,8 @@ Glieboala,prop.n.(Iueria)冰星
 gliebopikia,v.滑冰
 gliebopikia siqau,v.phr.花样滑冰
 gliebotoflo,n.冰球
-gliebozo,n.旬三 冰曜日
-gliupiloju,n.吉普车
+gliebozo,n.旬三 秋历冰曜日
+glielo,n.法律
 gliepu,n.卡片 卡牌
 glieziebo,n.奶酪 乳酪
 gliflia,v.磨
@@ -380,6 +409,7 @@ glio,a.分裂 断开的
 gliovatixe,n.燕子
 gliu,a.坚硬 厚的
 gliupi,n.壳
+gliupiloju,n.吉普车
 glo,n.刀 锐器
 glocofi,n.香蕉
 glocohifi,n.豌豆
@@ -429,6 +459,7 @@ havublaihi,n.鞭炮 爆竹
 he,n.声音 声
 hei,vt.弄响 演奏 vi.发声 喊叫
 hequ,n.铃
+heslo,n.乐器
 hi,n.沙 粒 点状物
 hibofu,n.沙滩
 hie,a.响 喧的
@@ -443,14 +474,16 @@ hiuziebo,n.奶油 黄油
 hivu,n.火花
 hivublai,v.爆炸
 hivusiota,n.菊花
+hixu,n.秒
 hizuavui,v.爆
 ho,conj.或 否则
 hu,n.颜色 色
 hua,a.多色 多彩的
-huasioxe,n.凤
-huaslipufle,n.蝴蝶
+huasioxe,n.凤凰
 huavatixe,n.孔雀
+huaxepufle,n.蝴蝶
 huaxoxu,n.傍晚
+huaxoxumu,n.晚餐
 hui,v.给...上色
 i,n.目 眼
 ia,v.看 见 注意 视
@@ -468,20 +501,23 @@ ie,int.是非疑问/请求叹词
 io,int.感叹/命令/建议叹词
 iu,a.干净 清晰的
 Iueria,prop.n.釉叶雅世界
+iuvugle,n.钢
+ixuipepa,n.眼镜
 ja,n.生命 生活
 jablie,a.奢侈
 jadau,a.俭朴
 jafia,v.营救 救援
-jafiaju,n.救护车
-jafiaki,n.救援者
 jai,vi.活
 jarialo,n.人生观
 jau,a.有生命力 活泼 灵动的
+jausi,n.生态
 je,prep.向 到 对 至
 jei,v.面对 朝向
 ji,n.区别 差异
 jia,v.改变 修改
 jiaju,n.趋势
+jigloi,v.区分 划分
+jiia,v.认出 辨别
 jio,a.末尾 落后的
 jiu,a.不同 特别的
 jo,n.足 脚 末尾
@@ -513,6 +549,7 @@ kia,vi.走 移动 行
 kio,a.人工 人造的
 kioglu,n.产品
 kioki,n.机器人 人造人
+kiopu,n.纸
 kiouve,n.人工智能
 kioxepu,n.风筝
 kiu,a.类人 拟人的
@@ -520,12 +557,13 @@ kiucu,n.雪人
 kiufi,n.梨
 kiuki,n.人偶
 kiume,n.大猩猩
+kiuvodiufi,n.柚子
 ko,n.工作 活动
 koi,v.做 干 建 制
 koibliki,n.犯人
-koifua,a.热心 友好的
 koki,n.工人
 kola,n.工地 工场
+kolo,n.技术
 kolo li kui,n.phr.武术
 koqau,a.勤劳
 koto,n.工厂
@@ -540,7 +578,7 @@ la,n.土地 场所 下方 年 地 处所 岁 下
 Laala,prop.n.土星
 lai,vt.降低 落下 vi.躺 落 卧
 laibo,n.雨
-laiboco,n.雨月(公历七月)
+laiboco,n.雨月 秋历五月
 laiboqau,a.多雨的
 laibosu,n.雨衣
 laiboxu,n.夏
@@ -565,7 +603,7 @@ laxe viu,n.phr.小鸡
 laxe ziu,n.phr.公鸡
 laxefi,n.鸡肉
 laxemi,n.鸡蛋
-lazo,n.旬四 土曜日
+lazo,n.旬四 秋历土曜日
 lazuame,n.猎豹
 le,conj.但是
 li,part.结构助词
@@ -576,6 +614,8 @@ loi,v.计划 规范
 loigi,n.运动
 loigisu,n.运动衫
 loislo,n.尺子
+loixa,n.目的 目标
+loixala,n.目的地
 loju,n.汽车
 lonovuju,n.无轨电车
 lu,n.地区 国家
@@ -595,10 +635,10 @@ mazi,n.父 爸爸
 me,n.哺乳动物
 mefi,n.哺乳动物肉
 mei,vi.跑 奔
-mi,n.谷物 原因 目的
+mi,n.谷物 原因
 mia,vi.生长
 mibliebo,n.啤酒
-mico,n.谷月(公历十月)
+mico,n.谷月 秋历八月
 mie,a.快的
 mienei,v.逃跑
 miki,n.农民
@@ -703,6 +743,7 @@ nola,pron.无处
 nolo,pron.无法
 nomi,pron.无故
 nosi,pron.无一种
+notui,v.间隔
 novuimu,n.生食
 novuju,n.火车(电力)
 noxa,pron.无事
@@ -736,12 +777,15 @@ odei,v.杀
 odeivuju,n.消防车
 odeivuki,n.消防员
 oglauxa,n.问题(problem)
+ojai,v.激活
 onei,v.扔
 onufloi,v.摔跤
 ovai,v.拉 使后退
 ovai xoi gi,v.phr.引体向上
 owosiu,a.可怜的
 oxei,v.射击 放
+oxui,v.引导 传导
+oxuixogloglu,n.导体
 oyai,v./modal.v.须 需
 pa,n.平台 平面物
 pafua,a.横
@@ -757,26 +801,28 @@ paunamefi,n.猪肉
 pavui,v.烙
 paxetoflo,n.乒乓球
 pe,n.风景 图画 自然 环境
-pegle,n.自然规律
+pegle,n.科学
 pei,v.绘制
-pelogle,n.科学
 pepiuhe,n.旁白 画外音
 peslose,n.胶卷
+pewoi,v.想象
 pi,n.表面 外部 皮肤 皮 外
 pia,v.移出
 piaheslo,n.音响
 piaheslo sua,n.phr.组合音响
 piape,n.电影
 piapeslo,n.放映机 电影机
+piaslaloju,n.出租车
 pie,a.自然 先天的
 pikia,v.滑
 pio,a.气态 轻的
 Pioboala,prop.n.(Iueria)汽星
-piobozo,n.旬九 汽曜日
+piobozo,n.旬九 秋历汽曜日
 pipuse,n.皮带
 piu,a.表面 外部的
 piusu,n.外衣
 piusu nau,n.phr.短外套
+pizio,a.公开的
 pizuamu,n.比萨饼
 po,n.风 气体
 Poala,prop.n.(Iueria)风星
@@ -796,13 +842,13 @@ povuhi,n.烟
 povuhivui,v.燻 烟熏
 povui,v.烤
 poxei,v.吹
-pozo,n.旬八 风曜日
+pozo,n.旬八 秋历风曜日
 pu,n.叶 纸 片状物
 pua,a.片状 薄的
 pufloi,v.折
 puflosu,n.连衣裙
 puslai,v.采摘
-puzo,n.叶日(荆时第三日)
+puzo,n.叶日 荆时第三日
 qa,num.七
 qaflu,num.九
 qaflusi,n.九边形
@@ -826,9 +872,11 @@ qieziejume,n.斑马
 qieziesesume,n.熊猫
 qieziexe,n.鹤
 qio,a.口头 言语的
+qiomai,v.赞美 褒扬
 qiu,a.性感 色情的
 qo,n.语言 话语
-qogle,n.语法
+qogle,n.语言学
+qoglielo,n.语法
 qoi,v.说 讲 谈 唱 言
 qoslo,n.电话
 qoxati,n.逻辑
@@ -861,6 +909,7 @@ sesui,v.系 绑
 sesume,n.熊
 setau,a.松
 sewie,a.中间的
+sexu,n.分钟
 si,n.模样 形状 种类
 sia,v.作为 充当 作
 sie,a.柔软 丝状的
@@ -870,13 +919,13 @@ siofi,n.樱桃
 siofisiota,n.樱花
 sioki,n.年轻人 青少年
 siota,n.花
-siotaco,n.花月(公历四月)
+siotaco,n.花月 秋历二月
 siotacu,n.雪花
 siotahivu,n.烟花
 siotala,n.花田
 siotaxu,n.春
 siotaxuzo,n.春节
-siotazo,n.花日(荆时第四日)
+siotazo,n.花日 荆时第四日
 siozi,n.少年
 siu,a.相同 相似 平等 像...一样的
 siuciwi,n.女同性恋
@@ -885,11 +934,11 @@ siuyuta,n.芦笋
 siuziwi,n.男同性恋
 sla,n.财产 货币
 slai,v.拿取 获得 拿 得
+slaju,n.经济
 slami,n.价值
 slamiialo,n.价值观
 slamiqau,a.有价值的
 slapia,v.花费
-slapialoju,n.出租车
 slau,adj./adv.近的 adv.几乎
 Slauco,prop.n.(Iueria)近月
 slawei,v.收取
@@ -903,13 +952,15 @@ sligixo,n.肩
 slijokia,v.爬
 slio,a.有用的
 slipiaheslo,n.收音机
+slipu,n.指甲
+slipuflia,v.挠
 sliqoslo,n.手机
 slisu,n.手套
 sliti,n.手指
-slitipu,n.指甲
 slitoflo,n.手球
 slixuslo,n.手表
 slo,n.工具 器械
+slodai,v.测量
 sloi,v.使用
 slu,prep.为了
 slui,v.发 放置 安排 给 置
@@ -919,6 +970,7 @@ sobome,n.猫
 soboxe,n.猫头鹰
 sofle,n.蜜蜂
 soi,v.美化 提升
+soifua,a.热心 友好的
 sopobo,n.汽水
 su,n.衣 布
 sua,a.聚合的
@@ -927,6 +979,7 @@ suaslikui,v.拳击
 suboju,n.帆船
 suflia,v.擦
 sui,v.聚合 连接 联系
+suislui,v.传递
 suqu,n.包
 suslo,n.洗衣机
 susui,v.缝
@@ -937,7 +990,7 @@ tai,v.种植
 tajo,n.根
 takiume,n.猴子
 tami,n.种子
-tamizo,n.种日(荆时第一日)
+tamizo,n.种日 荆时第一日
 tapi,n.树皮
 taqu,n.盒子 箱子
 taqua,a.粗
@@ -956,7 +1009,7 @@ tauname,n.大象
 tauniyu,n.章
 tauvui,v.煨
 tayua,a.细
-tazo,n.旬五 木曜日
+tazo,n.旬五 秋历木曜日
 tazuame,n.豹
 te,n.兄 弟 姊 妹 亲人
 Teala,prop.n.地球 现实世界
@@ -971,11 +1024,11 @@ tie,a.亲爱的
 tieto,n.家庭
 tietoge,n.家族
 tifoglome,n.鹿
-tipuflia,v.挠
 tisifle,n.蜻蜓
 tisisu,n.T恤衫
 titoflo,n.棒球
 tiu,a.棒状 直的
+tiutui,v.展直 变直
 tiuvisi,n.矩形 长方形
 to,n.房屋 建筑 空间
 tobioame,n.乌龟
@@ -1029,6 +1082,9 @@ viayuco,n.下弦月
 vicoxu,n.季
 vie,a.强壮 活泼的
 viemuta,n.菠菜
+vieoja,n.刺激
+vieojai,v.刺激
+vieojau,a.刺激的
 viexe,n.鹰
 viflu,num.六
 viflusi,n.六边形
@@ -1071,6 +1127,7 @@ vodibu,n.棕
 vodibua,a.棕
 vodiu,a.橙
 vodiufi,n.橙子
+vodiugle,n.铜
 voi,vi.变红
 vu,n.火
 vua,a.热 愤怒的
@@ -1084,21 +1141,26 @@ vuaveto,n.温室
 vuavetola,n.大棚
 vublaihi,n.炸药
 vuboju,n.汽船
-vuhi,n.灰
+vugle,n.铁
+vuhi,n.灰 烬
 vui,v.燃烧 加热 烹煮 烧
+vuibiola,n.陶
 vuimuqu,n.烤箱
 vuimuqu viubose,n.phr.微波炉
 vuipubo,n.茶
 vuju,n.火车(蒸汽/内燃)
+vukuigli,n.打火石
+vumigli,n.燧石
 vuqu,n.灯
 Vurala,prop.n.火星
-vuzo,n.旬六 火曜日
+vuzo,n.旬六 秋历火曜日
 wa,num.一
 wai,v.统一 合并
 waislitoflo,n.排球
 wajoflei,v.单脚跳
 wau,adj./adv.单独 一次的 adv.只 唯
 we,n.胃 肚 内部 中间 中 内
+wecio,a.隐藏的 暗面的
 wegloi,v.刺
 wei,v.移入
 weiheslo,n.录音机
@@ -1112,6 +1174,7 @@ wenio,a.饥
 wesefi,n.丝瓜
 wi,n.爱
 wia,v.喜欢 爱
+wiaugle,n.哲学
 wici,n.妻子
 wie,a.内部 中间 中等的
 wiecoxu,n.半夜
@@ -1137,6 +1200,7 @@ wolau,a.谦虚
 wolo,n.思想
 womie,a.冲动
 woni,n.意思
+wonipia,v.表达
 wonitua,a.有趣的
 wopie,a.天真
 woqua,a.宽容
@@ -1169,6 +1233,8 @@ xila,pron.到处
 xilo,pron.以一切方式
 ximi,pron.为一切理由
 xio,a.顶部 上方 高的
+xiotomi,n.政治
+xiotomigle,n.政治学
 xisi,pron.每种
 xiu,adj./adv.完整 所有 全的 adv.最 极
 xiufafluto,n.正十二面体
@@ -1180,6 +1246,7 @@ xiuvisi,n.正方形
 xiuvito,n.正四面体
 xiuyu foglomefi,n.phr.牛排
 xixa,pron.一切
+xixi,num.百万
 xixu,pron.总是
 xo,n.天空 顶部 上方 天 空 上
 Xoala,prop.n.天王星
@@ -1194,17 +1261,19 @@ xowo,n.天气
 xu,n.时间 状态 小时
 xua,adj./adv.将来 晚的 adv.此后 然后
 xuacoxu,n.后半夜
-xuacuco,n.晚雪月(公历二月)
-xualaiboco,n.晚雨月(公历八月)
-xuamico,n.晚谷月(公历十一月)
-xuasiotaco,n.晚花月(公历五月)
+xuacuco,n.晚雪月 秋历十二月
+xualaiboco,n.晚雨月 秋历六月
+xuamico,n.晚谷月 秋历九月
+xuasiotaco,n.晚花月 秋历三月
 xuawici,n.未婚妻
 xuawizi,n.未婚夫
 xuaxu,n.下午
 xuaxumu,n.下午茶
 xuazo,n.明日 明天
 xugle,n.历法
+xugle Glotita,prop.n.秋第他历法
 xui,v.经过 经历 穿透
+xuipepa,n.玻璃
 xuiwebo,n.尿 小便
 xuiwemu,n.粪 大便
 xuiweto,n.厕所 卫生间
@@ -1227,6 +1296,7 @@ yu,n.部分 节段 一半
 yua,a.部分 窄 狭的
 yuakia,v.挤
 yui,vi.继续 接续 v.part.继续体助动词
+yuoxuixogloglu,n.半导体
 za,prep.从 conj.因为
 zai,vt.打开 发生 出现 开始 v.part.起始体助动词
 zaijai,vi.诞
@@ -1246,6 +1316,7 @@ ziebo foglome,n.phr.牛奶
 ziehiviofi,n.草莓
 ziexe,n.鸽子
 zio,a.明亮的
+ziopia,v.公开
 ziu,a.男性 雄性的
 zo,n.太阳 日期 日
 zoboi,v.照
@@ -1260,7 +1331,7 @@ zoseqau,a.阳光明媚的
 zosiota,n.向日葵
 zovui,v.晒
 zoxu,n.昼
-zozo,n.旬十 日曜日
+zozo,n.旬十 秋历日曜日
 zu,n.大小 尺寸
 zua,a.大 基本的
 zuagieloju,n.长途公共汽车
