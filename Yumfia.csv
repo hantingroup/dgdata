@@ -50,13 +50,13 @@ tim,ち͐ㇺ,v,知道,know,,,,tim,知る
 sim,し͐ㇺ,v,喜欢,like,,,,sim,好き
 moh,もʊ,v,想,"think,miss",,,,moh,思う
 el,えʓ,v,说,say,,,,el,言う
-mim,みㇺ,v,看,"see,look",見る,,,mim,見る
+tsam,つぁㇺ,v,看,"see,look",,,,tsam,見る
 lom,ろㇺ,v,听,listen,,,,lom,聞く
 hej,へၬﾞ,v,来,come,,,,hej,くる
-yuj,ゆၬﾞ,v,去,go,,,,yuj,行く
+sej,せɩﾞ,v,去,go,,,,sej,行く
 lao,らお,adj,好的,good,,,,la,良い
 ato,あと,adj,大的,big,,,,at,大きい、大きな
-chizuo,ちずお,adj,小的,small,,,,chiz,小さい、小さな
+tsizuo,つぃずお,adj,小的,small,,,,tsiz,小さい、小さな
 wabio,わびお,adj,长的,long,,,,bi,ながい
 wibuo,ゐぶお,adj,短的,short,,,,buw,みじかい
 mewano,めわの,adj,可爱的,cute,,,,meu,かわいい
@@ -212,7 +212,7 @@ memi,めみ,n,女,female,,,,me,
 fia,ゐ°あ,n,纸等等材质的文本或图画,paper(or something similar) with texts or pictures,,,,fia,紙などの素材に書いたまたは印刷した文字や絵の総称
 tijba,ち͐ㇱ゙ば,n,走路人，行者,walker,tij-ba走路-人,,,,
 loy,ろぃ,v,听见,hear,,,,loy,聞こえる
-miy,みぃ,v,看见,see,見える,,,miy,見える
+tsay,つぁぃ,v,看见,see,,,,tsay,見える
 falu,わ°る,n,诗,poem,,,,fyar,
 zuser,ずさ͐,n,故事,story,,,,serz,物語
 jerzuser,し゚ゃ͐ずさ͐,n,童话,fairy tale,jer-zuser儿童-故事,,,,おとぎ話、童話
@@ -253,7 +253,7 @@ Hasuleyu,はすれゆ,地名,时海,,,Yumshi国第二大城市,,,
 Yumshi,ゆㇺし,地名,,,,Halader地区的岛国，Mana的故乡,,,
 Muhamohsili,むはもʊし͐り,地名,月思川,,,Yumshi国最有名的河,,,
 Someha Halumi,そめは はるみ,人名,初蓝Harumi,,,Yumfia语作者,,,
-aem,あえㇺ,v,爱,love,爱,,,em,愛する
+mem,めㇺ,v,爱,love,,,,mem,愛する
 uzu,うず,n,之间,,,,,u,あいだ
 yahao,やはお,adj,蓝色的,blue,,,,ha,青い
 azio,あじ͐お,adj,红色的,red,,,,az,赤い
@@ -370,3 +370,4 @@ phukushum,ふくす゚ㇺ,v,,,phuku-shum灰色/深-抑压,,,,心の中には自�
 syot'sigurpawu,すょ𞥔し͐ぐʓぱう͐,n,象征微弱的存在感与被忽略的温度,Symbolizing a faint presence and an overlooked warmth,"东世语「燈絲映水」,syot-si-gur-paw-u灯-丝/线-水-映-名词化后缀",,,,微弱な存在感と無視された温もりを象徴している
 kunuphej,くぬふぇɩﾞ,v,影逝；身影散去；消失、悄无声息地离开,The figure faded away.,"东世语「影逝」,kunu-phej影子-离去",,,,影身が散り行く
 pulupulu,ぷるぷる,,,,ぷるぷる,,,,①ぷるぷる(オノマトペ)②ぷるみめが思うままにぷるぷる語を話してるときの縛られず、プリンのように自分のままでいられて、輝いてるような様子を表す語
+hum,ふ͐ㇺ,v,感觉,feel,,,,hum,感じる
